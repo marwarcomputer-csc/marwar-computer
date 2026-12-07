@@ -7,16 +7,33 @@ window.initPortalModules = async function(user){
   const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const money=n=>new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR'}).format(Number(n||0));
   const statusText=s=>({received:'प्राप्त',in_progress:'काम जारी',completed:'पूरा',rejected:'अस्वीकृत',cancelled:'रद्द'}[s]||s||'प्राप्त');
-  const {data:profile,error:profileError}=await client.from('portal_profiles').select('display_name,role,requested_role,approval_status').eq('user_id',user.id).maybeSingle();
-  const {data:isAdmin}=await client.rpc('portal_is_admin');
-  const {data:wallet}=await client.from('portal_wallet_accounts').select('id,currency,status').eq('user_id',user.id).maybeSingle();
+  // Never leave the dashboard stuck forever if a database request is slow.
+  const withTimeout=(promise,label)=>Promise.race([
+    promise,
+    new Promise((_,reject)=>setTimeout(()=>reject(new Error(label+' में जवाब नहीं मिला। इंटरनेट जाँचकर दोबारा प्रयास करें।')),12000))
+  ]);
+  let profile=null, profileError=null, isAdmin=false, wallet=null;
+  try {
+    const result=await withTimeout(client.from('portal_profiles').select('display_name,role,requested_role,approval_status').eq('user_id',user.id).maybeSingle(),'प्रोफाइल');
+    profile=result.data; profileError=result.error;
+  } catch(error) { profileError=error; }
+  try {
+    const result=await withTimeout(client.rpc('portal_is_admin'),'एडमिन जाँच');
+    isAdmin=!!result.data;
+  } catch(error) { console.warn('Admin check:',error); }
+  try {
+    const result=await withTimeout(client.from('portal_wallet_accounts').select('id,currency,status').eq('user_id',user.id).maybeSingle(),'वॉलेट');
+    wallet=result.data;
+  } catch(error) { console.warn('Wallet load:',error); }
   const name=(profile&&profile.display_name)||user.user_metadata?.full_name||user.email||'ग्राहक';
   const role=profile?.role==='admin'?'एडमिन':profile?.role==='operator'?'ऑपरेटर':'ग्राहक';
   const approval=profile?.approval_status==='pending'?'ऑपरेटर अनुरोध मंजूरी के लिए लंबित':profile?.approval_status==='blocked'?'अकाउंट फिलहाल रोक दिया गया है':'अकाउंट सक्रिय';
   let txRows=[];
   if(wallet?.id){
-    const {data:tx}=await client.from('portal_wallet_transactions').select('amount,transaction_type,description,status,created_at').eq('wallet_account_id',wallet.id).order('created_at',{ascending:false}).limit(15);
-    txRows=tx||[];
+    try {
+      const result=await withTimeout(client.from('portal_wallet_transactions').select('amount,transaction_type,description,status,created_at').eq('wallet_account_id',wallet.id).order('created_at',{ascending:false}).limit(15),'वॉलेट लेन-देन');
+      txRows=result.data||[];
+    } catch(error) { console.warn('Wallet transactions:',error); }
   }
   root.innerHTML=`
     <div class="panel" style="margin-top:16px"><h2>मेरा अकाउंट</h2><p class="muted">${esc(name)} • ${role} • ${approval}</p></div>
