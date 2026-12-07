@@ -17,6 +17,24 @@ header{background:linear-gradient(120deg,#0c2d50,#1769aa);color:#fff;padding:18p
 label{display:block;font-weight:700;font-size:13px;margin:12px 0 6px}input,select{width:100%;border:1px solid #cbd7e3;border-radius:8px;padding:12px;font:inherit;background:#fff;color:var(--ink)}.btn{width:100%;margin-top:16px}.msg{min-height:22px;margin:12px 0 0;color:#9b2634;font-size:13px}.hidden{display:none!important}
 .feature{display:grid;gap:10px;margin-top:15px}.feature article{padding:13px;border:1px solid var(--line);border-radius:10px;background:#fbfcfe}.feature b{display:block;color:var(--navy);margin-bottom:3px}.feature span{font-size:12px;color:var(--muted)}
 .dashboard{padding-bottom:40px}.welcome{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.smallbtn{background:#edf2f8;color:var(--navy);border:0;border-radius:8px;padding:9px 12px;font-weight:800;cursor:pointer}.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.tile{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}.tile strong{display:block;color:var(--navy);font-size:16px;margin-bottom:5px}.tile p{font-size:12px;color:var(--muted);margin:0;line-height:1.5}.notice{border-left:4px solid #e2ae37;background:#fff9e8;padding:13px 15px;border-radius:8px;color:#70551b;font-size:13px;line-height:1.6}
+
+.module-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.module-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}
+.module-card h3{color:var(--navy);margin:0 0 6px;font-size:17px}
+.module-card p{font-size:12px;color:var(--muted);line-height:1.5;margin:0 0 12px}
+.module-card button,.module-card a,.action-btn{display:inline-block;background:var(--blue);color:#fff;border:0;border-radius:8px;padding:10px 13px;font:inherit;font-weight:700;cursor:pointer}
+.module-card button.secondary,.action-btn.secondary{background:#edf2f8;color:var(--navy)}
+.module-panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;margin:14px 0}
+.module-panel h3{margin:0 0 12px;color:var(--navy)}
+.module-panel input,.module-panel select,.module-panel textarea{width:100%;border:1px solid #cbd7e3;border-radius:8px;padding:11px;font:inherit;margin:5px 0 10px}
+.module-panel textarea{min-height:90px;resize:vertical}
+.module-panel label{margin:8px 0 3px}
+.module-list{display:grid;gap:9px;margin-top:12px}
+.module-row{border:1px solid var(--line);border-radius:9px;padding:12px;background:#fbfcfe;font-size:13px}
+.status-pill{display:inline-block;padding:3px 8px;border-radius:20px;background:#edf2f8;color:var(--navy);font-size:11px;font-weight:700}
+.module-message{font-size:13px;margin:8px 0;color:#1769aa}
+@media(max-width:760px){.module-grid{grid-template-columns:1fr}}
+
 footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
 @media(max-width:760px){.layout{grid-template-columns:1fr}.tiles{grid-template-columns:1fr}.panel{padding:17px}.hero{padding-top:24px}}
 </style>
@@ -46,29 +64,26 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
 </section>
 <section id="dashboardView" class="dashboard hidden">
 <div class="panel welcome"><div><div class="eyebrow">ACCOUNT DASHBOARD</div><h2 id="welcomeTitle">स्वागत है</h2><div class="muted" id="accountMeta"></div></div><button class="smallbtn" id="logoutBtn" type="button">लॉगआउट</button></div>
-<div class="tiles">
-<div class="tile"><strong>मेरा वॉलेट</strong><p>वॉलेट बैलेंस और सुरक्षित लेन-देन सुविधा अगले चरण में डेटाबेस लेजर से जोड़ी जाएगी।</p></div>
-<div class="tile"><strong>सेवा अनुरोध</strong><p>CSC सेवाओं के आवेदन और उनकी स्थिति देखने का मॉड्यूल तैयार किया जा रहा है।</p></div>
-<div class="tile"><strong>प्रिंट ऑर्डर</strong><p>PVC कार्ड, Farmer ID और अन्य प्रिंट ऑर्डर मॉड्यूल अगले चरण में जोड़े जाएंगे।</p></div>
-</div>
+
 <div id="portalModules"></div>
 <div class="notice"><b>महत्वपूर्ण:</b> आपका अकाउंट Supabase Authentication से जुड़ता है। वॉलेट में अभी कोई रकम जमा/कटौती नहीं होती। वॉलेट चालू करने से पहले सर्वर-साइड लेजर, Row Level Security और भुगतान सत्यापन सेटअप किया जाएगा।</div>
 </section>
 </main>
 <footer>© Marwar Computer E-Mitra & CSC • बुड़किया, भोपालगढ़, जोधपुर</footer>
+<script src="dashboard.js"></script>
 <script>
 const SUPABASE_URL='https://kyzewvwfqtcsgfsnhuhm.supabase.co';
 const SUPABASE_KEY='sb_publishable_J1mCSKF7wzSGdihIph6ENA_ZfbEpeQW';
-const sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
+const sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);window.portalSupabase=sb;
 const $=id=>document.getElementById(id);let mode='login';
 function setMode(next){mode=next;$('loginTab').classList.toggle('active',mode==='login');$('signupTab').classList.toggle('active',mode==='signup');$('nameWrap').classList.toggle('hidden',mode!=='signup');$('typeWrap').classList.toggle('hidden',mode!=='signup');$('fullName').required=mode==='signup';$('submitBtn').textContent=mode==='login'?'लॉगिन करें':'रजिस्ट्रेशन करें';$('authMsg').textContent='';}
 $('loginTab').addEventListener('click',()=>setMode('login'));$('signupTab').addEventListener('click',()=>setMode('signup'));
-function showDashboard(user){$('authView').classList.add('hidden');$('dashboardView').classList.remove('hidden');const meta=user.user_metadata||{};$('welcomeTitle').textContent='नमस्कार, '+(meta.full_name||user.email||'उपयोगकर्ता');$('accountMeta').textContent='ईमेल: '+(user.email||'')+' • अकाउंट: '+(meta.account_type==='partner'?'सेवा पार्टनर':'ग्राहक');}
+function showDashboard(user){$('authView').classList.add('hidden');$('dashboardView').classList.remove('hidden');const meta=user.user_metadata||{};$('welcomeTitle').textContent='नमस्कार, '+(meta.full_name||user.email||'उपयोगकर्ता');$('accountMeta').textContent='ईमेल: '+(user.email||'')+' • अकाउंट: '+(meta.account_type==='partner'?'सेवा पार्टनर':'ग्राहक');if(window.initPortalModules)window.initPortalModules(user);}
 function showAuth(message=''){$('dashboardView').classList.add('hidden');$('authView').classList.remove('hidden');if(message)$('authMsg').textContent=message;}
 $('authForm').addEventListener('submit',async e=>{e.preventDefault();const btn=$('submitBtn');btn.disabled=true;$('authMsg').textContent=mode==='login'?'लॉगिन जांच रहे हैं...':'अकाउंट बनाया जा रहा है...';try{let result;if(mode==='login'){result=await sb.auth.signInWithPassword({email:$('email').value.trim(),password:$('password').value});}else{result=await sb.auth.signUp({email:$('email').value.trim(),password:$('password').value,options:{data:{full_name:$('fullName').value.trim(),account_type:$('accountType').value}}});}if(result.error)throw result.error;if(mode==='signup'&&!result.data.session){$('authMsg').textContent='रजिस्ट्रेशन सफल। कृपया अपने ईमेल में आए लिंक से अकाउंट की पुष्टि करें, फिर लॉगिन करें।';}else if(result.data.user){showDashboard(result.data.user);}}catch(err){$('authMsg').textContent='समस्या: '+(err.message||'कृपया दोबारा प्रयास करें।');}finally{btn.disabled=false;}});
 $('logoutBtn').addEventListener('click',async()=>{const {error}=await sb.auth.signOut();if(error)alert(error.message);else showAuth('आप लॉगआउट हो गए हैं।');});
 sb.auth.getSession().then(({data,error})=>{if(!error&&data.session)showDashboard(data.session.user);});
 sb.auth.onAuthStateChange((_event,session)=>{if(session)showDashboard(session.user);});
 </script>
-<script src="dashboard.js"></script>
+
 </body></html>
