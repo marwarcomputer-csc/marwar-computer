@@ -51,6 +51,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
 <div class="tile"><strong>सेवा अनुरोध</strong><p>CSC सेवाओं के आवेदन और उनकी स्थिति देखने का मॉड्यूल तैयार किया जा रहा है।</p></div>
 <div class="tile"><strong>प्रिंट ऑर्डर</strong><p>PVC कार्ड, Farmer ID और अन्य प्रिंट ऑर्डर मॉड्यूल अगले चरण में जोड़े जाएंगे।</p></div>
 </div>
+<div id="portalModules"></div>
 <div class="notice"><b>महत्वपूर्ण:</b> आपका अकाउंट Supabase Authentication से जुड़ता है। वॉलेट में अभी कोई रकम जमा/कटौती नहीं होती। वॉलेट चालू करने से पहले सर्वर-साइड लेजर, Row Level Security और भुगतान सत्यापन सेटअप किया जाएगा।</div>
 </section>
 </main>
@@ -69,4 +70,5 @@ $('logoutBtn').addEventListener('click',async()=>{const {error}=await sb.auth.si
 sb.auth.getSession().then(({data,error})=>{if(!error&&data.session)showDashboard(data.session.user);});
 sb.auth.onAuthStateChange((_event,session)=>{if(session)showDashboard(session.user);});
 </script>
+<script src="dashboard.js"></script>
 </body></html>
