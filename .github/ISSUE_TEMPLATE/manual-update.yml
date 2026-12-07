@@ -1,7 +1,6 @@
 name: Publish a manual update
 description: Add a verified vacancy, result, admit card, scheme or government news item.
 title: "[Manual Update] "
-labels: ["manual-update"]
 body:
   - type: markdown
     attributes:
