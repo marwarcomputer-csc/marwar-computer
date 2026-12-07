@@ -156,7 +156,7 @@ document.getElementById('customer-service-form').addEventListener('submit',async
   if(error)throw error;
   const msg='नमस्ते मारवाड़ कम्प्यूटर ई-मित्र एण्ड CSC! मेरी वेबसाइट सेवा अनुरोध की जानकारी:\n\nनाम: '+name+'\nमोबाइल: '+phone+'\nसेवा: '+service+'\nगांव/शहर: '+(village||'नहीं बताया')+'\nजानकारी: '+(details||'कोई अतिरिक्त जानकारी नहीं')+'\n\nकृपया मुझसे संपर्क करें।';
   alert('आपका अनुरोध सफलतापूर्वक दर्ज हो गया है। अब WhatsApp खुलेगा।');
-  window.open('https://wa.me/918209468490?text='+encodeURIComponent(msg),'_blank','noopener');
+  window.location.href='https://wa.me/918209468490?text='+encodeURIComponent(msg);
   this.reset();
  }catch(err){console.error(err);alert('अनुरोध सेव नहीं हो पाया। कृपया इंटरनेट जांचें या सीधे 8209468490 पर कॉल करें।');}
  finally{button.disabled=false;button.textContent='WhatsApp पर अनुरोध भेजें';}
