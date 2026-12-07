@@ -17,9 +17,18 @@ footer{background:#0a2039;color:#c3d2e1;padding:22px 0;font-size:13px}
 @media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:540px){.grid{grid-template-columns:1fr}.navlinks{gap:12px}.tools input,.tools select{min-width:100%}}
 </style></head>
 <body>
-<header><div class="container nav"><a class="brand" href="index.html">MARWAR COMPUTER<small>E-MITRA • CSC • DIGITAL SERVICE CENTRE</small></a><nav class="navlinks"><a href="index.html">होम / Home</a><a href="#jobs">भर्ती / Jobs</a><a href="#results">रिजल्ट / Results</a><a href="#schemes">योजनाएं / Schemes</a></nav></div></header>
+<header><div class="container nav"><a class="brand" href="index.html">MARWAR COMPUTER<small>E-MITRA • CSC • DIGITAL SERVICE CENTRE</small></a><nav class="navlinks"><a href="index.html">होम / Home</a><a href="#jobs">भर्ती / Jobs</a><a href="#results">रिजल्ट / Results</a><a href="#schemes">योजनाएं / Schemes</a><a href="https://github.com/marwarcomputer-csc/marwar-computer/issues/new?template=manual-update.yml" target="_blank" rel="noopener">+ नया अपडेट / Add Update</a></nav></div></header>
 <section class="hero"><div class="container"><div class="eyebrow">MARWAR COMPUTER • INFORMATION DESK</div><h1>सरकारी अपडेट, रिजल्ट और योजनाएं<br>News, Results & Government Schemes</h1><p>भर्ती, एडमिट कार्ड, परीक्षा परिणाम और सरकारी योजनाओं के लिए उपयोगी आधिकारिक वेबसाइटों के सीधे लिंक। आवेदन या फीस जमा करने से पहले संबंधित विभाग की वेबसाइट पर जानकारी अवश्य जांचें।</p><div class="tools"><input id="search" type="search" placeholder="खोजें / Search jobs, results, schemes…"><select id="category"><option value="all">सभी श्रेणियां / All categories</option><option value="jobs">भर्ती / Jobs</option><option value="results">रिजल्ट व एडमिट कार्ड / Results</option><option value="schemes">योजनाएं / Schemes</option><option value="info">सरकारी जानकारी / Information</option></select></div></div></section>
 <main class="container">
+<section id="latest-updates" style="margin-bottom:38px">
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+    <div><h2 class="section-title">ताज़ा सरकारी अपडेट | Latest Government Updates</h2><p class="intro">आधिकारिक RSS स्रोतों और Marwar Computer के मैनुअल अपडेट। किसी भी आवेदन से पहले मूल नोटिफिकेशन देखें।</p></div>
+    <a class="btn" style="background:#1769aa;color:#fff;padding:10px 14px;border-radius:9px;font-weight:700" href="https://github.com/marwarcomputer-csc/marwar-computer/issues/new?template=manual-update.yml" target="_blank" rel="noopener">+ नया अपडेट जोड़ें / Add Update</a>
+  </div>
+  <p id="feed-status" class="intro" aria-live="polite">अपडेट लोड हो रहे हैं… / Loading updates…</p>
+  <div id="feed-grid" class="grid"></div>
+  <div id="feed-empty" class="empty">अभी कोई नया अपडेट उपलब्ध नहीं है। / No updates available yet.</div>
+</section>
 <section id="jobs"><h2 class="section-title">भर्ती और रोजगार | Jobs & Recruitment</h2><p class="intro">सरकारी नौकरी, आवेदन और रोजगार सेवाओं के आधिकारिक पोर्टल।</p><div class="grid">
 <article class="card" data-category="jobs"><span class="tag">RAJASTHAN • RECRUITMENT</span><h3>Rajasthan Public Service Commission (RPSC)</h3><p>राजस्थान राज्य सेवाओं की भर्ती, विज्ञप्ति, आवेदन और परीक्षा संबंधी सूचनाएं।</p><a href="https://rpsc.rajasthan.gov.in/" target="_blank" rel="noopener">Official RPSC Website ↗</a></article>
 <article class="card" data-category="jobs"><span class="tag">RAJASTHAN • RECRUITMENT</span><h3>Rajasthan Staff Selection Board (RSSB)</h3><p>राजस्थान कर्मचारी चयन बोर्ड की भर्तियां, नोटिफिकेशन और उम्मीदवार अपडेट।</p><a href="https://rssb.rajasthan.gov.in/" target="_blank" rel="noopener">Official RSSB Website ↗</a></article>
@@ -46,6 +55,39 @@ footer{background:#0a2039;color:#c3d2e1;padding:22px 0;font-size:13px}
 <footer><div class="container">© <span id="year"></span> Marwar Computer E-Mitra & CSC Centre • Budkiya, Bhopalgarh, Jodhpur</div></footer>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
+
+const feedGrid=document.getElementById('feed-grid');
+const feedStatus=document.getElementById('feed-status');
+const feedEmpty=document.getElementById('feed-empty');
+const categoryNames={jobs:'भर्ती / Jobs',results:'रिजल्ट / Results','admit-card':'एडमिट कार्ड / Admit Card',schemes:'योजनाएं / Schemes',news:'सरकारी समाचार / News'};
+function safeText(value){return String(value||'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));}
+function validHttps(value){try{const u=new URL(value);return u.protocol==='https:'?u.href:'';}catch(e){return '';}}
+function renderFeed(data){
+ const items=Array.isArray(data.items)?data.items:[];
+ feedGrid.innerHTML='';
+ items.slice(0,60).forEach(item=>{
+   const url=validHttps(item.url); if(!url||!item.title)return;
+   const card=document.createElement('article');card.className='card';
+   const date=item.publishedAt?new Date(item.publishedAt):null;
+   const dateText=date&&!isNaN(date.getTime())?date.toLocaleDateString('hi-IN',{day:'2-digit',month:'short',year:'numeric'}):'';
+   const kind=item.kind==='manual'?'मैनुअल / Manual':'ऑटोमैटिक / Automatic';
+   card.innerHTML='<span class="tag">'+safeText(categoryNames[item.category]||'सरकारी अपडेट')+' • '+safeText(kind)+'</span>'+
+     '<h3>'+safeText(item.title)+'</h3>'+
+     '<p>'+safeText(item.summary||'')+'</p>'+
+     '<p style="font-size:12px;margin:0 0 12px">स्रोत: '+safeText(item.source||'Official source')+(dateText?' • '+safeText(dateText):'')+(item.lastDate?' • अंतिम तिथि: '+safeText(item.lastDate):'')+'</p>'+
+     '<a href="'+url+'" target="_blank" rel="noopener noreferrer">आधिकारिक जानकारी देखें / View official notice ↗</a>';
+   feedGrid.appendChild(card);
+ });
+ feedEmpty.style.display=items.length?'none':'block';
+ const updated=data.updatedAt?new Date(data.updatedAt):null;
+ feedStatus.textContent=(items.length?items.length+' अपडेट उपलब्ध / updates available':'कोई अपडेट उपलब्ध नहीं / No updates')+
+   (updated&&!isNaN(updated.getTime())?' • आखिरी जाँच / Last checked: '+updated.toLocaleString('hi-IN'):'');
+}
+fetch('data/updates.json?ts='+Date.now(),{cache:'no-store'})
+ .then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
+ .then(renderFeed)
+ .catch(()=>{feedStatus.textContent='अपडेट फीड अभी लोड नहीं हो सकी। कृपया थोड़ी देर बाद पुनः प्रयास करें। / Update feed could not be loaded.';feedEmpty.style.display='block';});
+
 const search=document.getElementById('search'),category=document.getElementById('category'),cards=[...document.querySelectorAll('.card')],empty=document.getElementById('empty');
 function filter(){const q=search.value.trim().toLowerCase(),c=category.value;let count=0;cards.forEach(card=>{const ok=(c==='all'||card.dataset.category===c)&&card.innerText.toLowerCase().includes(q);card.style.display=ok?'flex':'none';if(ok)count++});empty.style.display=count?'none':'block'}
 search.addEventListener('input',filter);category.addEventListener('change',filter);
