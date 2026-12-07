@@ -1,0 +1,55 @@
+name: Publish a manual update
+description: Add a verified vacancy, result, admit card, scheme or government news item.
+title: "[Manual Update] "
+labels: ["manual-update"]
+body:
+  - type: markdown
+    attributes:
+      value: "यह फॉर्म Marwar Computer वेबसाइट पर सीधे अपडेट प्रकाशित करता है। केवल आधिकारिक/विश्वसनीय स्रोत की जानकारी दें।"
+  - type: input
+    id: item_title
+    attributes:
+      label: Update title
+      description: Short headline in Hindi or English.
+      placeholder: Rajasthan recruitment notification
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - jobs
+        - results
+        - admit-card
+        - schemes
+        - news
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Official source URL
+      description: Use the official government/department link.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Short details
+      description: Add dates and important details. Verify them before submitting.
+    validations:
+      required: true
+  - type: input
+    id: last_date
+    attributes:
+      label: Last date (optional)
+      placeholder: DD-MM-YYYY
+  - type: input
+    id: source_name
+    attributes:
+      label: Source department
+      placeholder: RSSB / RPSC / UPSC
+    validations:
+      required: true
