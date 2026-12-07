@@ -157,7 +157,8 @@ document.getElementById('customer-service-form').addEventListener('submit',async
  if(!/^[6-9][0-9]{9}$/.test(phone)){alert('कृपया सही 10 अंकों का मोबाइल नंबर लिखें।');return;}
  button.disabled=true;button.textContent='अनुरोध सेव हो रहा है...';
  try{
-  const {data:trackingCode,error}=await dbClient.rpc('create_service_request',{p_customer_name:name,p_mobile:phone,p_service_name:service,p_village:village||null,p_details:details||null});
+  const trackingCode=crypto.randomUUID();
+  const {error}=await dbClient.rpc('create_service_request',{p_tracking_code:trackingCode,p_customer_name:name,p_mobile:phone,p_service_name:service,p_village:village||null,p_details:details||null});
   if(error)throw error;
   const msg='नमस्ते मारवाड़ कम्प्यूटर ई-मित्र एण्ड CSC! मेरा सेवा अनुरोध दर्ज हो गया है।\\nTracking ID: '+trackingCode+'\\nनाम: '+name+'\\nमोबाइल: '+phone+'\\nसेवा: '+service+'\\nगांव/शहर: '+(village||'नहीं बताया')+'\\nजानकारी: '+(details||'कोई अतिरिक्त जानकारी नहीं')+'\\nकृपया मुझसे संपर्क करें।';
   alert('आपका अनुरोध दर्ज हो गया है। आपकी Tracking ID: '+trackingCode+'\\nइस ID को संभालकर रखें।');
