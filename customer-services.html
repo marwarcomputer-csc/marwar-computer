@@ -4,13 +4,13 @@
 <section class="panel"><h2>आवेदन / क्वेरी फॉर्म भरें</h2><p class="muted">आप PAN Card, पहचान पत्र, Farmer ID या कोई भी अन्य सेवा चुन सकते हैं। यदि आपकी सेवा सूची में नहीं है तो “अन्य सेवा” चुनकर उसका नाम लिखें।</p>
 <form id="applyForm"><div class="grid">
 <div class="section">आपकी जानकारी / Customer Details</div>
-<div class="field"><label>पूरा नाम *</label><input name="पूरा नाम" required maxlength="100" autocomplete="name"></div>
+<div class="field"><label>पूरा नाम *</label><input name="पूरा नाम" required maxlength="80" autocomplete="name"></div>
 <div class="field"><label>मोबाइल नंबर *</label><input name="मोबाइल नंबर" type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" required autocomplete="tel"></div>
 <div class="field"><label>ईमेल आईडी</label><input name="ईमेल आईडी" type="email" autocomplete="email"></div>
 <div class="field"><label>आवेदन का प्रकार *</label><select name="आवेदन का प्रकार" required><option value="">चुनें</option><option>नया आवेदन</option><option>पुराने आवेदन में सुधार</option><option>जानकारी / क्वेरी</option><option>शिकायत</option><option>फीडबैक / सुझाव</option><option>अन्य सहायता</option></select></div>
 <div class="section">किस काम के लिए आवेदन है? / Service Details</div>
 <div class="field"><label>सेवा चुनें *</label><select name="सेवा श्रेणी" required><option value="">सेवा चुनें</option><option>PAN Card / पैन कार्ड</option><option>पहचान पत्र / Identity Card</option><option>Farmer ID / किसान पहचान</option><option>आधार / जन आधार सहायता</option><option>जाति / मूल निवास / आय प्रमाण पत्र</option><option>राशन कार्ड</option><option>पेंशन / वार्षिक सत्यापन</option><option>मजदूर कार्ड</option><option>ड्राइविंग लाइसेंस</option><option>फसल बीमा / किसान सेवा</option><option>बैंकिंग / DigiPay</option><option>RS-CIT / कंप्यूटर कोर्स</option><option>अन्य सेवा</option></select></div>
-<div class="field"><label>आपको कौन-सा काम करवाना है? *</label><input name="काम का नाम" required maxlength="150" placeholder="जैसे नया PAN कार्ड, Farmer ID आदि"></div>
+<div class="field"><label>आपको कौन-सा काम करवाना है? *</label><input name="काम का नाम" required maxlength="120" placeholder="जैसे नया PAN कार्ड, Farmer ID आदि"></div>
 <div class="field"><label>गांव / शहर *</label><input name="गांव / शहर" required maxlength="100"></div>
 <div class="field"><label>तहसील</label><input name="तहसील" maxlength="100"></div>
 <div class="field"><label>जिला</label><input name="जिला" maxlength="100" value="जोधपुर"></div>
