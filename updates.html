@@ -67,7 +67,7 @@ function renderFeed(data){
  feedGrid.innerHTML='';
  items.slice(0,60).forEach(item=>{
    const url=validHttps(item.url); if(!url||!item.title)return;
-   const card=document.createElement('article');card.className='card';
+   const card=document.createElement('article');card.className='card';card.dataset.category=item.category||'info';
    const date=item.publishedAt?new Date(item.publishedAt):null;
    const dateText=date&&!isNaN(date.getTime())?date.toLocaleDateString('hi-IN',{day:'2-digit',month:'short',year:'numeric'}):'';
    const kind=item.kind==='manual'?'मैनुअल / Manual':'ऑटोमैटिक / Automatic';
@@ -88,7 +88,7 @@ fetch('data/updates.json?ts='+Date.now(),{cache:'no-store'})
  .then(renderFeed)
  .catch(()=>{feedStatus.textContent='अपडेट फीड अभी लोड नहीं हो सकी। कृपया थोड़ी देर बाद पुनः प्रयास करें। / Update feed could not be loaded.';feedEmpty.style.display='block';});
 
-const search=document.getElementById('search'),category=document.getElementById('category'),cards=[...document.querySelectorAll('.card')],empty=document.getElementById('empty');
-function filter(){const q=search.value.trim().toLowerCase(),c=category.value;let count=0;cards.forEach(card=>{const ok=(c==='all'||card.dataset.category===c)&&card.innerText.toLowerCase().includes(q);card.style.display=ok?'flex':'none';if(ok)count++});empty.style.display=count?'none':'block'}
+const search=document.getElementById('search'),category=document.getElementById('category'),empty=document.getElementById('empty');
+function filter(){const q=search.value.trim().toLowerCase(),c=category.value;let count=0;document.querySelectorAll('.card').forEach(card=>{const ok=(c==='all'||card.dataset.category===c)&&card.innerText.toLowerCase().includes(q);card.style.display=ok?'flex':'none';if(ok)count++});empty.style.display=count?'none':'block'}
 search.addEventListener('input',filter);category.addEventListener('change',filter);
 </script></body></html>
