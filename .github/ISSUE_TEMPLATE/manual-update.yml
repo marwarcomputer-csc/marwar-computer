@@ -4,7 +4,7 @@ title: "[Manual Update] "
 body:
   - type: markdown
     attributes:
-      value: "यह फॉर्म Marwar Computer वेबसाइट पर सीधे अपडेट प्रकाशित करता है। केवल आधिकारिक/विश्वसनीय स्रोत की जानकारी दें।"
+      value: "यह फॉर्म केवल Repository Owner के GitHub अकाउंट से जमा होने पर वेबसाइट पर प्रकाशित होगा। अन्य लोगों की submissions प्रकाशित नहीं होंगी। GitHub Issue सार्वजनिक दिख सकता है—इसमें कभी password, OTP, token या निजी जानकारी न लिखें। केवल आधिकारिक/विश्वसनीय स्रोत की जानकारी दें।"
   - type: input
     id: item_title
     attributes:
