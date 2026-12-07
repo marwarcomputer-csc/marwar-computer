@@ -1,0 +1,72 @@
+name: Publish manual website update
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  publish:
+    if: contains(github.event.issue.labels.*.name, 'manual-update') && github.event.issue.user.login == github.repository_owner
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out website
+        uses: actions/checkout@v4
+      - name: Read submitted update and publish JSON
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_URL: ${{ github.event.issue.html_url }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+        run: |
+          python - <<'PY'
+          import json, os, re, hashlib
+          from datetime import datetime, timezone
+          from pathlib import Path
+          body = os.environ.get("ISSUE_BODY", "")
+          def field(label):
+              match = re.search(r"### " + re.escape(label) + r"\\s*\\n+(.+?)(?=\\n### |\\Z)", body, re.S)
+              return match.group(1).strip() if match else ""
+          title = field("Update title")
+          category = field("Category")
+          url = field("Official source URL")
+          summary = field("Short details")
+          last_date = field("Last date (optional)")
+          source = field("Source department")
+          if not title or not summary or not url.startswith("https://"):
+              raise SystemExit("Required fields missing or source URL is not HTTPS.")
+          if category not in {"jobs","results","admit-card","schemes","news"}:
+              raise SystemExit("Invalid category.")
+          issue_number = os.environ["ISSUE_NUMBER"]
+          item = {
+              "id": "manual-" + hashlib.sha256(issue_number.encode()).hexdigest()[:16],
+              "title": title[:240], "summary": summary[:1000],
+              "url": url, "source": source[:120], "category": category,
+              "publishedAt": datetime.now(timezone.utc).isoformat(),
+              "kind": "manual", "lastDate": last_date[:40],
+              "submittedBy": os.environ["ISSUE_AUTHOR"],
+              "issueUrl": os.environ["ISSUE_URL"]
+          }
+          path = Path("data/updates.json")
+          data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"items":[]}
+          items = [x for x in data.get("items",[]) if x.get("id") != item["id"]]
+          items.insert(0,item)
+          data["items"] = items[:250]
+          data["updatedAt"] = datetime.now(timezone.utc).isoformat()
+          path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+          PY
+      - name: Commit published update
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/updates.json
+          git commit -m "content: publish manual government update"
+          git push
+      - name: Close published submission
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue close "${{ github.event.issue.number }}" --comment "Published to the Marwar Computer updates page."
