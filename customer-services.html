@@ -32,9 +32,9 @@ el('requestForm').addEventListener('submit',async e=>{
  const name=el('name').value.trim(),mobile=el('mobile').value.trim(),service=el('service').value,village=el('village').value.trim(),details=el('details').value.trim();
  if(!/^[6-9][0-9]{9}$/.test(mobile)){alert('सही 10 अंकों का मोबाइल नंबर लिखें।');btn.disabled=false;btn.textContent='अनुरोध जमा करें / Submit Request';return;}
  try{
-  const {data,error}=await db.rpc('create_service_request',{p_customer_name:name,p_mobile:mobile,p_service_name:service,p_village:village||null,p_details:details||null});
+  const code=crypto.randomUUID();
+  const {error}=await db.rpc('create_service_request',{p_tracking_code:code,p_customer_name:name,p_mobile:mobile,p_service_name:service,p_village:village||null,p_details:details||null});
   if(error)throw error;
-  const code=String(data);
   el('requestResult').innerHTML='<div class="result"><div>आपका अनुरोध दर्ज हो गया है। आपकी Tracking ID:</div><div class="code">'+escapeHtml(code)+'</div><button type="button" id="copyCode" class="green">Tracking ID Copy करें</button><p class="note">इस ID को सुरक्षित रखें। इसी से आवेदन का स्टेटस देख सकेंगे।</p></div>';
   el('copyCode').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(code);el('copyCode').textContent='कॉपी हो गया';}catch(_){el('copyCode').textContent='ID को ऊपर से कॉपी करें';}});
   const msg='नमस्ते Marwar Computer E-Mitra & CSC! मेरा सेवा अनुरोध दर्ज हो गया है।\nTracking ID: '+code+'\nनाम: '+name+'\nमोबाइल: '+mobile+'\nसेवा: '+service+'\nगांव/शहर: '+(village||'नहीं बताया')+'\nविवरण: '+(details||'नहीं दिया')+'\nकृपया आगे की जानकारी दें।';
