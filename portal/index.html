@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123b67">
+<title>Marwar CSC Portal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.89.0/dist/umd/supabase.min.js"></script>
+<style>
+:root{--navy:#123b67;--blue:#1769aa;--green:#16834a;--ink:#17283d;--muted:#68778a;--line:#dce5ef;--bg:#f3f6fa}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px Inter,Hind,Arial,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,94%);margin:auto}
+header{background:linear-gradient(120deg,#0c2d50,#1769aa);color:#fff;padding:18px 0;border-bottom:4px solid #e7bd55}.head{display:flex;justify-content:space-between;align-items:center;gap:14px}.brand{font-weight:800;font-size:clamp(18px,3vw,25px)}.sub{font-size:12px;color:#dbe9f7;margin-top:3px}.head a{font-size:13px;font-weight:700;border:1px solid #ffffff55;border-radius:8px;padding:9px 12px}
+.hero{padding:32px 0 22px;text-align:center}.eyebrow{color:var(--green);font-weight:800;font-size:12px;letter-spacing:1px}.hero h1{font-size:clamp(26px,5vw,39px);color:var(--navy);margin:8px 0}.hero p{max-width:690px;margin:0 auto;color:var(--muted);line-height:1.7}
+.layout{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;align-items:start;padding-bottom:38px}.panel{background:#fff;border:1px solid var(--line);border-radius:15px;padding:22px;box-shadow:0 8px 24px #123b670c}.panel h2{margin:0 0 6px;color:var(--navy);font-size:21px}.muted{color:var(--muted);font-size:13px;line-height:1.6}
+.tabs{display:flex;gap:7px;margin:17px 0}.tabs button,.btn{border:0;border-radius:8px;padding:11px 15px;font:inherit;font-weight:800;cursor:pointer}.tabs button{background:#edf2f8;color:var(--navy);flex:1}.tabs button.active,.btn{background:var(--blue);color:white}
+label{display:block;font-weight:700;font-size:13px;margin:12px 0 6px}input,select{width:100%;border:1px solid #cbd7e3;border-radius:8px;padding:12px;font:inherit;background:#fff;color:var(--ink)}.btn{width:100%;margin-top:16px}.msg{min-height:22px;margin:12px 0 0;color:#9b2634;font-size:13px}.hidden{display:none!important}
+.feature{display:grid;gap:10px;margin-top:15px}.feature article{padding:13px;border:1px solid var(--line);border-radius:10px;background:#fbfcfe}.feature b{display:block;color:var(--navy);margin-bottom:3px}.feature span{font-size:12px;color:var(--muted)}
+.dashboard{padding-bottom:40px}.welcome{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.smallbtn{background:#edf2f8;color:var(--navy);border:0;border-radius:8px;padding:9px 12px;font-weight:800;cursor:pointer}.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.tile{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}.tile strong{display:block;color:var(--navy);font-size:16px;margin-bottom:5px}.tile p{font-size:12px;color:var(--muted);margin:0;line-height:1.5}.notice{border-left:4px solid #e2ae37;background:#fff9e8;padding:13px 15px;border-radius:8px;color:#70551b;font-size:13px;line-height:1.6}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.tiles{grid-template-columns:1fr}.panel{padding:17px}.hero{padding-top:24px}}
+</style>
+</head>
+<body>
+<header><div class="wrap head"><div><div class="brand">MARWAR COMPUTER E-MITRA & CSC</div><div class="sub">DIGITAL SERVICE & PRINT PORTAL</div></div><a href="../index.html">← मुख्य वेबसाइट</a></div></header>
+<main class="wrap">
+<section class="hero"><div class="eyebrow">MARWAR DIGITAL SERVICES</div><h1>आपका CSC एवं प्रिंट सर्विस पोर्टल</h1><p>ग्राहक और सेवा पार्टनर के लिए एक ही जगह पर अकाउंट, ऑनलाइन सेवाओं और प्रिंट ऑर्डर की सुविधा। मोबाइल और कंप्यूटर दोनों पर उपयोग करें।</p></section>
+<section id="authView" class="layout">
+<div class="panel">
+<h2>पोर्टल में लॉगिन / रजिस्ट्रेशन</h2><p class="muted">पहले से अकाउंट है तो लॉगिन करें। नए ग्राहक या सेवा पार्टनर अपना अकाउंट बना सकते हैं।</p>
+<div class="tabs"><button id="loginTab" class="active" type="button">लॉगिन</button><button id="signupTab" type="button">नया रजिस्ट्रेशन</button></div>
+<form id="authForm">
+<div id="nameWrap" class="hidden"><label for="fullName">पूरा नाम</label><input id="fullName" autocomplete="name" placeholder="अपना नाम लिखें"></div>
+<div id="typeWrap" class="hidden"><label for="accountType">अकाउंट का प्रकार</label><select id="accountType"><option value="customer">ग्राहक / Customer</option><option value="partner">सेवा पार्टनर / Operator</option></select></div>
+<label for="email">ईमेल आईडी</label><input id="email" type="email" autocomplete="email" required placeholder="name@example.com">
+<label for="password">पासवर्ड</label><input id="password" type="password" minlength="8" autocomplete="current-password" required placeholder="कम से कम 8 अक्षर">
+<button class="btn" id="submitBtn" type="submit">लॉगिन करें</button><p id="authMsg" class="msg" role="status"></p>
+</form>
+</div>
+<aside class="panel"><h2>पोर्टल में क्या मिलेगा?</h2><div class="feature">
+<article><b>ग्राहक अकाउंट</b><span>सेवा अनुरोध, प्रिंट ऑर्डर और आवेदन की स्थिति देखने की सुविधा।</span></article>
+<article><b>ऑपरेटर अकाउंट</b><span>सेवाओं के अनुरोध और ऑर्डर मैनेज करने के लिए अलग डैशबोर्ड।</span></article>
+<article><b>वॉलेट व्यवस्था</b><span>ग्राहक वॉलेट और ऑपरेटर वॉलेट — सुरक्षित लेन-देन रिकॉर्ड के साथ।</span></article>
+<article><b>प्रिंट पोर्टल</b><span>PVC कार्ड, Farmer ID और अन्य प्रिंट सेवाओं के लिए ऑर्डर वर्कफ़्लो।</span></article>
+</div></aside>
+</section>
+<section id="dashboardView" class="dashboard hidden">
+<div class="panel welcome"><div><div class="eyebrow">ACCOUNT DASHBOARD</div><h2 id="welcomeTitle">स्वागत है</h2><div class="muted" id="accountMeta"></div></div><button class="smallbtn" id="logoutBtn" type="button">लॉगआउट</button></div>
+<div class="tiles">
+<div class="tile"><strong>मेरा वॉलेट</strong><p>वॉलेट बैलेंस और सुरक्षित लेन-देन सुविधा अगले चरण में डेटाबेस लेजर से जोड़ी जाएगी।</p></div>
+<div class="tile"><strong>सेवा अनुरोध</strong><p>CSC सेवाओं के आवेदन और उनकी स्थिति देखने का मॉड्यूल तैयार किया जा रहा है।</p></div>
+<div class="tile"><strong>प्रिंट ऑर्डर</strong><p>PVC कार्ड, Farmer ID और अन्य प्रिंट ऑर्डर मॉड्यूल अगले चरण में जोड़े जाएंगे।</p></div>
+</div>
+<div id="portalModules"></div>
+<div class="notice"><b>महत्वपूर्ण:</b> आपका अकाउंट Supabase Authentication से जुड़ता है। वॉलेट में अभी कोई रकम जमा/कटौती नहीं होती। वॉलेट चालू करने से पहले सर्वर-साइड लेजर, Row Level Security और भुगतान सत्यापन सेटअप किया जाएगा।</div>
+</section>
+</main>
+<footer>© Marwar Computer E-Mitra & CSC • बुड़किया, भोपालगढ़, जोधपुर</footer>
+<script>
+const SUPABASE_URL='https://kyzewvwfqtcsgfsnhuhm.supabase.co';
+const SUPABASE_KEY='sb_publishable_J1mCSKF7wzSGdihIph6ENA_ZfbEpeQW';
+const sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
+const $=id=>document.getElementById(id);let mode='login';
+function setMode(next){mode=next;$('loginTab').classList.toggle('active',mode==='login');$('signupTab').classList.toggle('active',mode==='signup');$('nameWrap').classList.toggle('hidden',mode!=='signup');$('typeWrap').classList.toggle('hidden',mode!=='signup');$('fullName').required=mode==='signup';$('submitBtn').textContent=mode==='login'?'लॉगिन करें':'रजिस्ट्रेशन करें';$('authMsg').textContent='';}
+$('loginTab').addEventListener('click',()=>setMode('login'));$('signupTab').addEventListener('click',()=>setMode('signup'));
+function showDashboard(user){$('authView').classList.add('hidden');$('dashboardView').classList.remove('hidden');const meta=user.user_metadata||{};$('welcomeTitle').textContent='नमस्कार, '+(meta.full_name||user.email||'उपयोगकर्ता');$('accountMeta').textContent='ईमेल: '+(user.email||'')+' • अकाउंट: '+(meta.account_type==='partner'?'सेवा पार्टनर':'ग्राहक');}
+function showAuth(message=''){$('dashboardView').classList.add('hidden');$('authView').classList.remove('hidden');if(message)$('authMsg').textContent=message;}
+$('authForm').addEventListener('submit',async e=>{e.preventDefault();const btn=$('submitBtn');btn.disabled=true;$('authMsg').textContent=mode==='login'?'लॉगिन जांच रहे हैं...':'अकाउंट बनाया जा रहा है...';try{let result;if(mode==='login'){result=await sb.auth.signInWithPassword({email:$('email').value.trim(),password:$('password').value});}else{result=await sb.auth.signUp({email:$('email').value.trim(),password:$('password').value,options:{data:{full_name:$('fullName').value.trim(),account_type:$('accountType').value}}});}if(result.error)throw result.error;if(mode==='signup'&&!result.data.session){$('authMsg').textContent='रजिस्ट्रेशन सफल। कृपया अपने ईमेल में आए लिंक से अकाउंट की पुष्टि करें, फिर लॉगिन करें।';}else if(result.data.user){showDashboard(result.data.user);}}catch(err){$('authMsg').textContent='समस्या: '+(err.message||'कृपया दोबारा प्रयास करें।');}finally{btn.disabled=false;}});
+$('logoutBtn').addEventListener('click',async()=>{const {error}=await sb.auth.signOut();if(error)alert(error.message);else showAuth('आप लॉगआउट हो गए हैं।');});
+sb.auth.getSession().then(({data,error})=>{if(!error&&data.session)showDashboard(data.session.user);});
+sb.auth.onAuthStateChange((_event,session)=>{if(session)showDashboard(session.user);});
+</script>
+<script src="dashboard.js"></script>
+</body></html>
