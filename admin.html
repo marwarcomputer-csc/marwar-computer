@@ -31,6 +31,7 @@
   <input id="completionDate" type="date">
   <label>ग्राहक के लिए संदेश / काम का विवरण</label>
   <textarea id="completionNote" rows="3" maxlength="1500" placeholder="जैसे आपका प्रमाण-पत्र बन गया है। मूल प्रति केंद्र से प्राप्त करें।"></textarea>
+  <label style="display:flex;align-items:center;gap:8px"><input id="hardCopyAvailable" type="checkbox" style="width:auto"> मूल हार्ड कॉपी केंद्र पर उपलब्ध है</label>
   <label>तैयार प्रमाण-पत्र / स्वीकृति पत्र / पूरी हुई कॉपी (PDF, JPG, PNG — अधिकतम 10 MB)</label>
   <input id="completionFile" type="file" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png">
   <p class="muted">दस्तावेज अपलोड करना वैकल्पिक है। यदि ग्राहक को डिजिटल कॉपी देनी है तो यहाँ अपलोड करें।</p>
@@ -66,7 +67,7 @@ function openCompletion(code,service){
  $('completionDate').value=new Date().toISOString().slice(0,10);
  $('completionNumber').value='';
  $('completionNote').value='';
- $('completionFile').value='';
+ $('completionFile').value='';$('hardCopyAvailable').checked=false;
  $('completionMsg').textContent='';
  $('completionEditor').classList.remove('hidden');
  $('completionEditor').scrollIntoView({behavior:'smooth',block:'start'});
@@ -77,7 +78,7 @@ async function loadRequests(){
  if(error){$('requestRows').innerHTML='<tr><td colspan="5">डेटा लोड नहीं हुआ: '+esc(error.message)+'</td></tr>';return;}
  const rows=data||[];$('totalCount').textContent=rows.length;$('pendingCount').textContent=rows.filter(x=>x.status==='Pending').length;$('processingCount').textContent=rows.filter(x=>x.status==='Processing').length;$('completedCount').textContent=rows.filter(x=>x.status==='Completed').length;
  const filter=$('statusFilter').value;const shown=filter?rows.filter(x=>x.status===filter):rows;
- $('requestRows').innerHTML=shown.length?shown.map(x=>'<tr><td>'+new Date(x.created_at).toLocaleString('hi-IN')+'</td><td><b>'+esc(x.customer_name)+'</b><br>'+esc(x.mobile)+'<br>'+esc(x.village)+'</td><td><b>'+esc(x.service_name)+'</b><br>'+detailsHtml(x.details)+'</td><td><code>'+esc(x.tracking_code)+'</code></td><td><span class="pill '+esc(x.status)+'">'+esc(x.status)+'</span></td><td><div class="actions"><button data-id="'+x.id+'" data-status="Processing">Process</button><button class="success" data-complete="'+esc(x.tracking_code)+'" data-service="'+esc(x.service_name)+'">काम पूरा करें</button><button class="success" data-id="'+x.id+'" data-status="Completed">Done</button><button class="danger" data-id="'+x.id+'" data-status="Rejected">Reject</button><button class="secondary" data-docs="'+esc(x.tracking_code)+'">Documents</button><a class="btn" style="padding:6px 9px;font-size:12px" target="_blank" rel="noopener" href="https://wa.me/91'+esc(x.mobile)+'">WhatsApp</a></div></td></tr>').join(''):'<tr><td colspan="5">अभी कोई अनुरोध नहीं है।</td></tr>';
+ $('requestRows').innerHTML=shown.length?shown.map(x=>'<tr><td>'+new Date(x.created_at).toLocaleString('hi-IN')+'</td><td><b>'+esc(x.customer_name)+'</b><br>'+esc(x.mobile)+'<br>'+esc(x.village)+'</td><td><b>'+esc(x.service_name)+'</b><br>'+detailsHtml(x.details)+'</td><td><code>'+esc(x.tracking_code)+'</code></td><td><span class="pill '+esc(x.status)+'">'+esc(x.status)+'</span></td><td><div class="actions"><button data-id="'+x.id+'" data-status="Processing">Process</button><button class="success" data-complete="'+esc(x.tracking_code)+'" data-service="'+esc(x.service_name)+'">काम पूरा करें</button><button class="danger" data-id="'+x.id+'" data-status="Rejected">Reject</button><button class="secondary" data-docs="'+esc(x.tracking_code)+'">Documents</button><a class="btn" style="padding:6px 9px;font-size:12px" target="_blank" rel="noopener" href="https://wa.me/91'+esc(x.mobile)+'">WhatsApp</a></div></td></tr>').join(''):'<tr><td colspan="5">अभी कोई अनुरोध नहीं है।</td></tr>';
  $('requestRows').querySelectorAll('button[data-id]').forEach(b=>b.addEventListener('click',async()=>{const {error}=await sb.from('service_requests').update({status:b.dataset.status,updated_at:new Date().toISOString()}).eq('id',b.dataset.id);if(error)alert(error.message);else await loadRequests();}));$('requestRows').querySelectorAll('button[data-complete]').forEach(b=>b.addEventListener('click',()=>openCompletion(b.dataset.complete,b.dataset.service)));$('requestRows').querySelectorAll('button[data-docs]').forEach(b=>b.addEventListener('click',()=>loadDocs(b.dataset.docs)));
 }
 $('completionForm').addEventListener('submit',async e=>{
@@ -104,6 +105,7 @@ $('completionForm').addEventListener('submit',async e=>{
    completion_number:$('completionNumber').value.trim()||null,
    completion_note:$('completionNote').value.trim()||null,
    completion_document_path:documentPath,
+   hard_copy_available:$('hardCopyAvailable').checked,
    completed_at:completedAt,
    updated_at:new Date().toISOString()
   }).eq('tracking_code',currentCompletionCode);
