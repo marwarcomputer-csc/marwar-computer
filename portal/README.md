@@ -1,27 +1,26 @@
-# Marwar CSC Portal — Foundation
+# Marwar CSC Portal
 
-This folder is a separate first-stage portal and does not replace the existing website files.
+A separate portal foundation under `/portal/`; the existing website files remain untouched.
 
-## Current foundation
-- Responsive Hindi-first portal landing page.
-- Supabase email/password authentication.
-- Signup metadata distinguishes `customer` and `partner` account types.
-- Session restore and logout.
-- Dashboard placeholders for customer/operator workflows, wallet and print orders.
+## Included
+- Responsive Hindi-first login and registration.
+- Supabase Auth email/password.
+- Customer and service-partner signup request selection.
+- Secure profile and wallet-ledger schema in `schema.sql`.
+- Dashboard modules for service applications, print orders and account profile.
 
-## Important implementation boundary
-Wallet balances and transactions are deliberately **not** simulated in browser storage. Before enabling either customer or operator wallets, implement a server-side ledger (append-only transactions), verified payment webhooks, authorization checks, and Supabase Row Level Security. Never let a browser client write its own wallet balance.
+## Setup required before launch
+1. In Supabase Dashboard, open **SQL Editor** and run `schema.sql`.
+2. In Authentication > URL Configuration, add the deployed portal URL to the allowed redirect URLs.
+3. Test email confirmation and login with a test customer and a test operator request.
+4. Operator registration is only a request: actual role remains `customer` until an authorized admin changes `portal_profiles.role` to `operator` and approval_status to `active`.
+5. Review all RLS policies and test with non-admin accounts.
+
+## Wallet security
+The portal wallet is a ledger, not a browser-editable balance. Browser clients can only read their own wallet and transactions. There are no client insert/update/delete policies for wallet tables. A trusted server-side function must verify payment-provider webhooks before posting credits/debits. Never put a service-role key in frontend code.
 
 ## Existing backend
-The existing site uses the Supabase project already configured in `admin.html` and `customer-services.html`. This portal currently uses the same public publishable key for authentication only. Do not place a service-role key in frontend code.
-
-## Next build stages
-1. Confirm the Supabase Auth email-confirmation and redirect settings for the new path `/portal/`.
-2. Add profile and role tables with RLS policies; do not trust editable user metadata as authorization.
-3. Implement customer/operator service dashboards and order tables.
-4. Implement wallet ledger and payment gateway only after backend policies and provider credentials are configured.
-5. Connect the print-order pipeline and PVC/Farmer ID print templates.
-6. Add a link from the main website only after reviewing this branch and testing.
+The existing site uses the Supabase project already configured in `admin.html` and `customer-services.html`. This portal uses only the public publishable key. No service-role secret is included.
 
 ## Preview
-After merging/deploying to GitHub Pages, open `/portal/` or `/portal/index.html`.
+After the pull request is reviewed and merged, visit `/portal/` or `/portal/index.html`.
