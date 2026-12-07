@@ -8,6 +8,7 @@ window.initPortalModules = async function(user){
   const money=n=>new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR'}).format(Number(n||0));
   const statusText=s=>({received:'प्राप्त',in_progress:'काम जारी',completed:'पूरा',rejected:'अस्वीकृत',cancelled:'रद्द'}[s]||s||'प्राप्त');
   const {data:profile,error:profileError}=await client.from('portal_profiles').select('display_name,role,requested_role,approval_status').eq('user_id',user.id).maybeSingle();
+  const {data:isAdmin}=await client.rpc('portal_is_admin');
   const {data:wallet}=await client.from('portal_wallet_accounts').select('id,currency,status').eq('user_id',user.id).maybeSingle();
   const name=(profile&&profile.display_name)||user.user_metadata?.full_name||user.email||'ग्राहक';
   const role=profile?.role==='admin'?'एडमिन':profile?.role==='operator'?'ऑपरेटर':'ग्राहक';
@@ -24,6 +25,7 @@ window.initPortalModules = async function(user){
       <div class="module-card"><h3>सेवा अनुरोध</h3><p>CSC सेवा के लिए नया अनुरोध भेजें और उसकी स्थिति देखें।</p><button type="button" data-open="service">सेवा अनुरोध खोलें</button></div>
       <div class="module-card"><h3>प्रिंट ऑर्डर</h3><p>PVC कार्ड, Farmer ID और अन्य प्रिंट के ऑर्डर भेजें।</p><button type="button" data-open="print">प्रिंट ऑर्डर खोलें</button></div>
     </div>
+    ${isAdmin?'<section class="module-panel"><h3>एडमिन पैनल</h3><p class="muted">यह सुविधा केवल अधिकृत एडमिन के लिए है।</p><button type="button" class="action-btn" id="openAdminPanel">एडमिन पैनल खोलें</button></section>':''}
     <div id="moduleContent" aria-live="polite"></div>
     ${profileError?'<p class="module-message">प्रोफाइल जानकारी लोड नहीं हो सकी। यदि SQL सेटअप अभी नहीं किया है तो portal/schema.sql चलाएँ।</p>':''}
   `;
@@ -63,4 +65,28 @@ window.initPortalModules = async function(user){
     box.innerHTML=data?.length?data.map(x=>`<div class="module-row"><b>${esc(x.item_type)}</b> <span class="status-pill">${esc(statusText(x.status))}</span><br><span class="muted">ऑर्डर: ${esc(x.order_number)} • मात्रा: ${esc(x.quantity)} • ${esc(new Date(x.created_at).toLocaleDateString('hi-IN'))}</span><br>${esc(x.details||'कोई अतिरिक्त विवरण नहीं')}</div>`).join(''):'<p class="muted">अभी कोई प्रिंट ऑर्डर नहीं है।</p>';
   }
   root.querySelectorAll('[data-open]').forEach(btn=>btn.addEventListener('click',()=>{const key=btn.dataset.open;if(key==='wallet')walletView();if(key==='service')serviceView();if(key==='print')printView();}));
+  if(isAdmin){
+    document.getElementById('openAdminPanel')?.addEventListener('click',adminView);
+  }
+  async function adminView(){
+    panel.innerHTML='<section class="module-panel"><h3>एडमिन पैनल</h3><p class="muted">अनुरोध और प्रिंट ऑर्डर की स्थिति यहाँ से अपडेट करें।</p><div id="adminData">रिकॉर्ड लोड हो रहे हैं...</div></section>';
+    const box=document.getElementById('adminData');
+    const [sr,po]=await Promise.all([
+      client.from('portal_service_requests').select('id,tracking_id,user_id,service_name,details,status,created_at').order('created_at',{ascending:false}).limit(100),
+      client.from('portal_print_orders').select('id,order_number,user_id,item_type,quantity,details,status,created_at').order('created_at',{ascending:false}).limit(100)
+    ]);
+    if(sr.error||po.error){box.textContent='रिकॉर्ड लोड नहीं हुए: '+(sr.error?.message||po.error?.message);return;}
+    const options='<option value="received">प्राप्त</option><option value="in_progress">काम जारी</option><option value="completed">पूरा</option><option value="rejected">अस्वीकृत</option><option value="cancelled">रद्द</option>';
+    const services=(sr.data||[]).map(x=>'<div class="module-row"><b>'+esc(x.service_name)+'</b> • '+esc(x.tracking_id)+'<br><span class="muted">ग्राहक ID: '+esc(x.user_id)+' • '+esc(new Date(x.created_at).toLocaleString('hi-IN'))+'</span><br>'+esc(x.details)+'<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:9px"><select data-admin-status="service" data-id="'+esc(x.id)+'">'+options.replace('value="'+x.status+'"','value="'+x.status+'" selected')+'</select><button class="action-btn" data-save-status="service" data-id="'+esc(x.id)+'">स्थिति सेव करें</button></div></div>').join('')||'<p class="muted">कोई सेवा अनुरोध नहीं है।</p>';
+    const prints=(po.data||[]).map(x=>'<div class="module-row"><b>'+esc(x.item_type)+'</b> • '+esc(x.order_number)+'<br><span class="muted">ग्राहक ID: '+esc(x.user_id)+' • मात्रा: '+esc(x.quantity)+' • '+esc(new Date(x.created_at).toLocaleString('hi-IN'))+'</span><br>'+esc(x.details||'कोई अतिरिक्त विवरण नहीं')+'<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:9px"><select data-admin-status="print" data-id="'+esc(x.id)+'">'+options.replace('value="'+x.status+'"','value="'+x.status+'" selected')+'</select><button class="action-btn" data-save-status="print" data-id="'+esc(x.id)+'">स्थिति सेव करें</button></div></div>').join('')||'<p class="muted">कोई प्रिंट ऑर्डर नहीं है।</p>';
+    box.innerHTML='<h3>CSC सेवा अनुरोध</h3><div class="module-list">'+services+'</div><h3 style="margin-top:22px">प्रिंट ऑर्डर</h3><div class="module-list">'+prints+'</div><p class="module-message" id="adminMsg"></p>';
+    box.querySelectorAll('[data-save-status]').forEach(btn=>btn.addEventListener('click',async()=>{
+      const kind=btn.dataset.saveStatus, id=btn.dataset.id, select=box.querySelector('select[data-admin-status="'+kind+'"][data-id="'+id+'"]');
+      btn.disabled=true;const table=kind==='service'?'portal_service_requests':'portal_print_orders';
+      const {error}=await client.from(table).update({status:select.value,updated_at:new Date().toISOString()}).eq('id',id);
+      btn.disabled=false;const msg=document.getElementById('adminMsg');
+      if(error){msg.textContent='अपडेट नहीं हुआ: '+error.message;return;}
+      msg.textContent='स्थिति सफलतापूर्वक अपडेट हो गई।';await adminView();
+    }));
+  }
 };
