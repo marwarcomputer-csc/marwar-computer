@@ -61,16 +61,20 @@ sb.auth.onAuthStateChange((_event,session)=>{if(!session)showLogin();});
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function detailsHtml(s){try{const d=JSON.parse(s);if(d&&d.fields)return Object.entries(d.fields).map(([k,v])=>'<div><b>'+esc(k)+':</b> '+esc(v)+'</div>').join('');}catch(_){}return esc(s);}
 async function loadDocs(code){const box=$('docViewer');box.classList.remove('hidden');$('docHeading').textContent='Tracking ID: '+code;$('docsList').textContent='दस्तावेज लोड हो रहे हैं...';const {data,error}=await sb.storage.from('customer-documents').list(code,{limit:30});if(error){$('docsList').textContent='दस्तावेज नहीं खुल सके: '+error.message;return;}if(!data||!data.length){$('docsList').textContent='इस आवेदन के साथ कोई दस्तावेज नहीं मिला।';return;}const links=[];for(const file of data){const {data:signed,error:signErr}=await sb.storage.from('customer-documents').createSignedUrl(code+'/'+file.name,300);if(!signErr&&signed)links.push('<p><a target="_blank" rel="noopener" href="'+esc(signed.signedUrl)+'">'+esc(file.name)+' — सुरक्षित दस्तावेज खोलें</a></p>');} $('docsList').innerHTML=links.join('')||'दस्तावेज लिंक नहीं बन सके।';box.scrollIntoView({behavior:'smooth',block:'start'});}
-function openCompletion(code,service){
+async function openCompletion(code,service){
  currentCompletionCode=code;
  $('completionHeading').textContent='Tracking ID: '+code+' · सेवा: '+service;
- $('completionDate').value=new Date().toISOString().slice(0,10);
- $('completionNumber').value='';
- $('completionNote').value='';
- $('completionFile').value='';$('hardCopyAvailable').checked=false;
- $('completionMsg').textContent='';
+ $('completionMsg').textContent='पहले से सेव विवरण लोड हो रहे हैं...';
  $('completionEditor').classList.remove('hidden');
  $('completionEditor').scrollIntoView({behavior:'smooth',block:'start'});
+ const {data:row,error}=await sb.from('service_requests').select('completion_number,completion_note,completion_document_path,completed_at,hard_copy_available').eq('tracking_code',code).maybeSingle();
+ if(error){$('completionMsg').textContent='पुराना विवरण लोड नहीं हुआ: '+error.message;return;}
+ $('completionDate').value=row?.completed_at?new Date(row.completed_at).toISOString().slice(0,10):new Date().toISOString().slice(0,10);
+ $('completionNumber').value=row?.completion_number||'';
+ $('completionNote').value=row?.completion_note||'';
+ $('completionFile').value='';
+ $('hardCopyAvailable').checked=!!row?.hard_copy_available;
+ $('completionMsg').textContent=row?.completion_document_path?'पहले से एक प्रमाण कॉपी अपलोड है। नई फाइल चुनेंगे तो पुरानी की जगह नई कॉपी दिखाई जाएगी।':'';
 }
 $('cancelCompletionBtn').addEventListener('click',()=>{$('completionEditor').classList.add('hidden');currentCompletionCode=null;});
 async function loadRequests(){
