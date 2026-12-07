@@ -30,7 +30,7 @@
     <div><div class="brand-name">MARWAR COMPUTER E-MITRA & CSC</div><div class="brand-sub">DIGITAL SERVICE CENTRE • GOVERNMENT JOBS • RESULTS</div></div>
   </div></div>
   <div class="navbar"><nav class="wrap nav" aria-label="Main navigation">
-    <a href="index.html">होम / Home</a><a href="#latest-job">Latest Job</a><a href="#admit-card">Admit Card</a><a href="#results">Results</a><a href="#admission">Admission</a><a href="#scholarship">Scholarship</a><a href="updates.html">News & Schemes</a><a href="#more">More⌄</a>
+    <a href="index.html">होम / Home</a><a href="#latest-job">Latest Job</a><a href="#admit-card">Admit Card</a><a href="#results">Results</a><a href="#admission">Admission</a><a href="#scholarship">Scholarship</a><a href="updates.html">News & Schemes</a><a href="admin.html">Admin Login</a><a href="#more">More⌄</a>
       <a href="#service-request">सेवा अनुरोध / Request Service</a>
   </nav></div>
 </header>
@@ -135,24 +135,39 @@
 <p class="service-intro" style="margin-top:16px"><strong>संचालक: प्रकाश बिश्नोई</strong> · 11+ वर्षों से आपकी सेवा में · भरोसा आपका, विश्वास हमारा!</p>
 </div></section>
 <footer>© <span id="year"></span> Marwar Computer E-mitra & CSC • Budkiya, Bhopalgarh, Jodhpur, Rajasthan • <a href="tel:+918209468490">8209468490</a><br>यह सूचना पोर्टल है। आवेदन, फीस और पात्रता की पुष्टि संबंधित आधिकारिक वेबसाइट से करें।</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.89.0/dist/umd/supabase.min.js"></script>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
-document.getElementById('customer-service-form').addEventListener('submit',function(event){
+const SUPABASE_URL='https://kyzewvwfqtcsgfsnhuhm.supabase.co';
+const SUPABASE_KEY='sb_publishable_J1mCSKF7wzSGdihIph6ENA_ZfbEpeQW';
+const dbClient=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
+document.getElementById('customer-service-form').addEventListener('submit',async function(event){
  event.preventDefault();
+ const button=this.querySelector('button[type="submit"]');
  const name=document.getElementById('cust-name').value.trim();
  const phone=document.getElementById('cust-phone').value.trim();
  const service=document.getElementById('cust-service').value;
- const village=document.getElementById('cust-village').value.trim()||'नहीं बताया';
- const details=document.getElementById('cust-details').value.trim()||'कोई अतिरिक्त जानकारी नहीं';
+ const village=document.getElementById('cust-village').value.trim();
+ const details=document.getElementById('cust-details').value.trim();
  if(!/^[6-9][0-9]{9}$/.test(phone)){alert('कृपया सही 10 अंकों का मोबाइल नंबर लिखें।');return;}
- const msg='नमस्ते मारवाड़ कम्प्यूटर ई-मित्र एण्ड CSC! मुझे आपकी वेबसाइट से सेवा का अनुरोध भेजना है।\n\nनाम: '+name+'\nमोबाइल: '+phone+'\nसेवा: '+service+'\nगांव/शहर: '+village+'\nजानकारी: '+details+'\n\nकृपया मुझसे संपर्क करें।';
- window.open('https://wa.me/918209468490?text='+encodeURIComponent(msg),'_blank','noopener');
+ button.disabled=true;button.textContent='अनुरोध सेव हो रहा है...';
+ try{
+  const {error}=await dbClient.from('service_requests').insert({customer_name:name,mobile:phone,service_name:service,village:village,details:details});
+  if(error)throw error;
+  const msg='नमस्ते मारवाड़ कम्प्यूटर ई-मित्र एण्ड CSC! मेरी वेबसाइट सेवा अनुरोध की जानकारी:\n\nनाम: '+name+'\nमोबाइल: '+phone+'\nसेवा: '+service+'\nगांव/शहर: '+(village||'नहीं बताया')+'\nजानकारी: '+(details||'कोई अतिरिक्त जानकारी नहीं')+'\n\nकृपया मुझसे संपर्क करें।';
+  alert('आपका अनुरोध सफलतापूर्वक दर्ज हो गया है। अब WhatsApp खुलेगा।');
+  window.open('https://wa.me/918209468490?text='+encodeURIComponent(msg),'_blank','noopener');
+  this.reset();
+ }catch(err){console.error(err);alert('अनुरोध सेव नहीं हो पाया। कृपया इंटरनेट जांचें या सीधे 8209468490 पर कॉल करें।');}
+ finally{button.disabled=false;button.textContent='WhatsApp पर अनुरोध भेजें';}
 });
-
-fetch('data/updates.json?ts='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(data=>{
- const items=Array.isArray(data.items)?data.items:[];
- const links=items.slice(0,12).filter(x=>x&&x.title&&x.url);
- if(links.length){const line=links.map(x=>'<a style="color:#092d76" href="'+String(x.url).replace(/&/g,'&amp;').replace(/"/g,'&quot;')+'" target="_blank" rel="noopener">'+String(x.title).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))+'</a>').join('　 ||　 ');document.getElementById('ticker').innerHTML='<strong>ताज़ा अपडेट / LATEST UPDATES:</strong> '+line;}
-}).catch(()=>{});
+async function loadPublishedUpdates(){
+ const {data,error}=await dbClient.from('news_updates').select('id,title,category,official_url').eq('published',true).order('created_at',{ascending:false}).limit(12);
+ if(error||!data||!data.length)return;
+ const ticker=document.getElementById('ticker');ticker.replaceChildren();
+ const strong=document.createElement('strong');strong.textContent='ताज़ा अपडेट / LATEST UPDATES: ';ticker.appendChild(strong);
+ data.forEach((item,index)=>{if(index)ticker.append('　 ||　 ');const a=document.createElement('a');a.style.color='#092d76';a.textContent=item.title;a.href=item.official_url||'updates.html';a.target='_blank';a.rel='noopener';ticker.appendChild(a);});
+}
+loadPublishedUpdates();
 </script>
 </body></html>
