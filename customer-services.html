@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123b67"><meta name="description" content="Marwar Computer CSC and Rajasthan e-Mitra customer services and application tracking"><title>Customer Services & Tracking | Marwar Computer</title>
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#123b67;--blue:#1769aa;--green:#16754b;--ink:#182b43;--muted:#687487;--line:#dce4ed;--bg:#f2f6fb}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px Inter,Hind,Arial,sans-serif;line-height:1.55}a{color:inherit;text-decoration:none}.wrap{width:min(1000px,94%);margin:auto}header{background:linear-gradient(115deg,#0d2d50,#174f83);color:white;border-bottom:4px solid #e6b94f;padding:17px 0}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.brand{font-weight:800;font-size:clamp(17px,3vw,23px)}.sub{color:#d8e6f4;font-size:12px}.top a{font-weight:700}.hero{text-align:center;padding:26px 0 18px}.hero h1{color:var(--navy);margin:0 0 7px;font-size:clamp(23px,4vw,31px)}.hero p{color:var(--muted);margin:0 auto;max-width:700px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:10px 0 22px}.card,.panel{background:white;border:1px solid var(--line);border-radius:12px;padding:18px;box-shadow:0 5px 18px #123b6709}.card h2,.panel h2{color:var(--navy);margin:0 0 7px;font-size:18px}.card p{margin:0 0 12px;color:var(--muted);font-size:13px}.links{display:flex;flex-wrap:wrap;gap:8px}.links a,.btn{display:inline-block;background:var(--blue);color:white;border-radius:7px;padding:9px 12px;font-weight:700;font-size:12px}.links a.green{background:var(--green)}.panel{margin:14px 0 20px}.panel>p{color:var(--muted);margin:0 0 15px;font-size:13px}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.field{display:flex;flex-direction:column;gap:5px}.field.full{grid-column:1/-1}label{font-weight:700;color:#24415f}input,select,textarea{width:100%;padding:12px;border:1px solid #cbd6e2;border-radius:7px;background:white;color:var(--ink);font:inherit}textarea{min-height:85px;resize:vertical}button{border:0;border-radius:7px;background:var(--blue);color:white;padding:12px 18px;font:inherit;font-weight:800;cursor:pointer;margin-top:14px}button:disabled{opacity:.6}.note{font-size:12px;color:var(--muted);margin-top:10px}.result{margin-top:14px;border:1px solid #b8d8c6;background:#f0faf4;border-radius:8px;padding:13px;overflow-wrap:anywhere}.code{font-weight:800;color:#075b38;font-size:17px;letter-spacing:.4px}.status{display:inline-block;border-radius:30px;padding:5px 10px;background:#fff1c9;color:#795900;font-weight:800;font-size:12px}.status.Processing{background:#e4f0ff;color:#155c9d}.status.Completed{background:#e3f6e9;color:#176c43}.status.Rejected{background:#ffe8e8;color:#a12632}.hide{display:none!important}footer{text-align:center;padding:18px 10px;background:var(--navy);color:#e2edf7;font-size:12px;margin-top:28px}@media(max-width:620px){.cards,.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.card,.panel{padding:14px}.hero{padding:20px 0 12px}}
+</style></head><body>
+<header><div class="wrap top"><div><div class="brand">MARWAR COMPUTER E-MITRA & CSC</div><div class="sub">CUSTOMER SERVICE DASHBOARD • आवेदन और स्टेटस</div></div><div class="links"><a href="index.html">मुख्य वेबसाइट</a><a href="admin.html">Admin Login</a></div></div></header>
+<main class="wrap"><section class="hero"><h1>ग्राहक सेवा केंद्र / Customer Services</h1><p>CSC और राजस्थान ई-मित्र सेवाओं के आधिकारिक पोर्टल खोलें, सेवा अनुरोध भेजें और अपनी Tracking ID से आवेदन की स्थिति देखें।</p></section>
+<section class="cards">
+<article class="card"><h2>CSC Digital Seva</h2><p>अधिकृत CSC VLE अपने पंजीकृत खाते से उपलब्ध सेवाओं में लॉगिन करें।</p><div class="links"><a href="https://digitalseva.csc.gov.in/" target="_blank" rel="noopener">CSC VLE Login ↗</a><a class="green" href="https://csc.gov.in/" target="_blank" rel="noopener">CSC Official ↗</a></div></article>
+<article class="card"><h2>Rajasthan e-Mitra</h2><p>राजस्थान ई-मित्र के नागरिक और ऑपरेटर पोर्टल पर जाएँ।</p><div class="links"><a href="https://emitra.rajasthan.gov.in/" target="_blank" rel="noopener">e-Mitra Portal ↗</a><a class="green" href="https://sso.rajasthan.gov.in/signin" target="_blank" rel="noopener">Operator SSO ↗</a></div></article>
+</section>
+<section class="panel" id="request"><h2>नई सेवा का अनुरोध / New Service Request</h2><p>फॉर्म भरें। अनुरोध सेव होने के बाद आपकी Tracking ID स्क्रीन पर दिखाई देगी।</p>
+<form id="requestForm"><div class="formgrid">
+<div class="field"><label for="name">नाम / Name *</label><input id="name" maxlength="80" autocomplete="name" required></div>
+<div class="field"><label for="mobile">मोबाइल नंबर / Mobile *</label><input id="mobile" type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" autocomplete="tel" required placeholder="10 अंक"></div>
+<div class="field"><label for="service">सेवा चुनें / Select service *</label><select id="service" required><option value="">सेवा चुनें</option><option>CSC Digital Seva सहायता</option><option>ई-मित्र सेवा</option><option>सरकारी प्रमाण पत्र</option><option>आधार सेवाएं</option><option>जन आधार सेवाएं</option><option>बिजली / पानी बिल भुगतान</option><option>RMGB बैंकिंग / DigiPay</option><option>RS-CIT कंप्यूटर कोर्स</option><option>किसान / फसल बीमा</option><option>पेंशन / वार्षिक सत्यापन</option><option>ड्राइविंग लाइसेंस</option><option>मजदूर कार्ड</option><option>अन्य सेवा</option></select></div>
+<div class="field"><label for="village">गांव / शहर</label><input id="village" maxlength="100"></div>
+<div class="field full"><label for="details">काम का विवरण</label><textarea id="details" maxlength="1000" placeholder="कृपया OTP, पासवर्ड, पूरा आधार नंबर या बैंक जानकारी न लिखें।"></textarea></div>
+</div><button id="sendRequest" type="submit">अनुरोध जमा करें / Submit Request</button><div id="requestResult" aria-live="polite"></div><p class="note">अनुरोध भेजने के बाद Tracking ID संभालकर रखें। वास्तविक सरकारी आवेदन संबंधित अधिकृत पोर्टल पर ही पूरा होगा।</p></form></section>
+<section class="panel" id="track"><h2>आवेदन की स्थिति देखें / Track Your Request</h2><p>अपनी Tracking ID डालें। यह ID अनुरोध जमा होने पर दिखाई गई थी।</p><form id="trackForm"><div class="field"><label for="trackingCode">Tracking ID</label><input id="trackingCode" required placeholder="उदाहरण: XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX"></div><button id="trackButton" type="submit">स्टेटस देखें / Check Status</button><div id="trackResult" aria-live="polite"></div></form></section>
+<div class="note" style="text-align:center">सहायता: <a href="https://wa.me/918209468490" target="_blank" rel="noopener">WhatsApp 8209468490</a> · <a href="tel:+918209468490">Call Centre</a></div>
+</main><footer>© <span id="year"></span> Marwar Computer E-Mitra & CSC • Budkiya, Bhopalgarh, Jodhpur, Rajasthan<br>सरकारी पोर्टल की उपलब्धता, शुल्क और पात्रता संबंधित विभाग के नियमों पर निर्भर है।</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.89.0/dist/umd/supabase.min.js"></script>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const db=window.supabase.createClient('https://kyzewvwfqtcsgfsnhuhm.supabase.co','sb_publishable_J1mCSKF7wzSGdihIph6ENA_ZfbEpeQW');
+const el=id=>document.getElementById(id);
+function escapeHtml(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+el('requestForm').addEventListener('submit',async e=>{
+ e.preventDefault();const btn=el('sendRequest');btn.disabled=true;btn.textContent='जमा हो रहा है...';el('requestResult').innerHTML='';
+ const name=el('name').value.trim(),mobile=el('mobile').value.trim(),service=el('service').value,village=el('village').value.trim(),details=el('details').value.trim();
+ if(!/^[6-9][0-9]{9}$/.test(mobile)){alert('सही 10 अंकों का मोबाइल नंबर लिखें।');btn.disabled=false;btn.textContent='अनुरोध जमा करें / Submit Request';return;}
+ try{
+  const {data,error}=await db.rpc('create_service_request',{p_customer_name:name,p_mobile:mobile,p_service_name:service,p_village:village||null,p_details:details||null});
+  if(error)throw error;
+  const code=String(data);
+  el('requestResult').innerHTML='<div class="result"><div>आपका अनुरोध दर्ज हो गया है। आपकी Tracking ID:</div><div class="code">'+escapeHtml(code)+'</div><button type="button" id="copyCode" class="green">Tracking ID Copy करें</button><p class="note">इस ID को सुरक्षित रखें। इसी से आवेदन का स्टेटस देख सकेंगे।</p></div>';
+  el('copyCode').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(code);el('copyCode').textContent='कॉपी हो गया';}catch(_){el('copyCode').textContent='ID को ऊपर से कॉपी करें';}});
+  const msg='नमस्ते Marwar Computer E-Mitra & CSC! मेरा सेवा अनुरोध दर्ज हो गया है।\nTracking ID: '+code+'\nनाम: '+name+'\nमोबाइल: '+mobile+'\nसेवा: '+service+'\nगांव/शहर: '+(village||'नहीं बताया')+'\nविवरण: '+(details||'नहीं दिया')+'\nकृपया आगे की जानकारी दें।';
+  const wa=document.createElement('a');wa.className='btn';wa.target='_blank';wa.rel='noopener';wa.href='https://wa.me/918209468490?text='+encodeURIComponent(msg);wa.textContent='WhatsApp पर अनुरोध भेजें';el('requestResult').querySelector('.result').appendChild(wa);
+  el('requestForm').reset();
+ }catch(err){console.error(err);el('requestResult').innerHTML='<p style="color:#a12632">अनुरोध जमा नहीं हुआ। कृपया दोबारा प्रयास करें या 8209468490 पर संपर्क करें।</p>';}
+ finally{btn.disabled=false;btn.textContent='अनुरोध जमा करें / Submit Request';}
+});
+el('trackForm').addEventListener('submit',async e=>{
+ e.preventDefault();const btn=el('trackButton');btn.disabled=true;btn.textContent='जांच हो रही है...';el('trackResult').innerHTML='';
+ const code=el('trackingCode').value.trim();
+ if(!/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(code)){el('trackResult').textContent='कृपया सही Tracking ID डालें।';btn.disabled=false;btn.textContent='स्टेटस देखें / Check Status';return;}
+ try{
+  const {data,error}=await db.rpc('get_service_request_status',{p_tracking_code:code});if(error)throw error;
+  const row=Array.isArray(data)?data[0]:data;
+  if(!row){el('trackResult').innerHTML='<p style="color:#a12632">यह Tracking ID नहीं मिली। कृपया ID जांचें।</p>';return;}
+  const date=new Date(row.created_at).toLocaleString('hi-IN');
+  el('trackResult').innerHTML='<div class="result"><b>सेवा:</b> '+escapeHtml(row.service_name)+'<br><b>स्थिति:</b> <span class="status '+escapeHtml(row.status)+'">'+escapeHtml(row.status)+'</span><br><b>अनुरोध की तारीख:</b> '+escapeHtml(date)+'<br><b>अंतिम अपडेट:</b> '+escapeHtml(new Date(row.updated_at).toLocaleString('hi-IN'))+'</div>';
+ }catch(err){console.error(err);el('trackResult').textContent='स्टेटस अभी नहीं मिल पाया। कृपया कुछ देर बाद पुनः प्रयास करें।';}
+ finally{btn.disabled=false;btn.textContent='स्टेटस देखें / Check Status';}
+});
+const params=new URLSearchParams(location.search);if(params.get('track')){el('trackingCode').value=params.get('track');el('track').scrollIntoView();}
+</script></body></html>
