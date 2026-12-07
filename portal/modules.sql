@@ -33,8 +33,8 @@ create index if not exists portal_print_orders_user_date_idx
 alter table public.portal_service_requests enable row level security;
 alter table public.portal_print_orders enable row level security;
 
-grant select, insert on public.portal_service_requests to authenticated;
-grant select, insert on public.portal_print_orders to authenticated;
+grant select, insert, update, delete on public.portal_service_requests to authenticated;
+grant select, insert, update, delete on public.portal_print_orders to authenticated;
 
 drop policy if exists "portal service requests read own or admin" on public.portal_service_requests;
 create policy "portal service requests read own or admin"
