@@ -39,6 +39,7 @@ if(row.status==='Completed'){
  if(row.completion_number)resultHtml+='<b>आवेदन / प्रमाण-पत्र संख्या:</b> '+esc(row.completion_number)+'<br>';
  if(row.completed_at)resultHtml+='<b>काम पूरा होने की तारीख:</b> '+esc(new Date(row.completed_at).toLocaleDateString('hi-IN'))+'<br>';
  if(row.completion_note)resultHtml+='<b>एडमिन का संदेश:</b> '+esc(row.completion_note)+'<br>';
+ if(row.hard_copy_available)resultHtml+='<b>मूल हार्ड कॉपी:</b> केंद्र पर उपलब्ध है। कृपया केंद्र से प्राप्त करें।<br>';
  if(row.completion_document_path){
    const {data:viewData,error:viewError}=await db.storage.from('completed-documents').createSignedUrl(row.completion_document_path,900);
    const {data:downloadData,error:downloadError}=await db.storage.from('completed-documents').createSignedUrl(row.completion_document_path,900,{download:true});
