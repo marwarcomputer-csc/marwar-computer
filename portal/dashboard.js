@@ -13,18 +13,18 @@ window.initPortalModules = async function(user){
     new Promise((_,reject)=>setTimeout(()=>reject(new Error(label+' में जवाब नहीं मिला। इंटरनेट जाँचकर दोबारा प्रयास करें।')),12000))
   ]);
   let profile=null, profileError=null, isAdmin=false, wallet=null;
-  try {
-    const result=await withTimeout(client.from('portal_profiles').select('display_name,role,requested_role,approval_status').eq('user_id',user.id).maybeSingle(),'प्रोफाइल');
-    profile=result.data; profileError=result.error;
-  } catch(error) { profileError=error; }
-  try {
-    const result=await withTimeout(client.rpc('portal_is_admin'),'एडमिन जाँच');
-    isAdmin=!!result.data;
-  } catch(error) { console.warn('Admin check:',error); }
-  try {
-    const result=await withTimeout(client.from('portal_wallet_accounts').select('id,currency,status').eq('user_id',user.id).maybeSingle(),'वॉलेट');
-    wallet=result.data;
-  } catch(error) { console.warn('Wallet load:',error); }
+  // Load independent account data together so one slow request cannot block both panels.
+  const results=await Promise.allSettled([
+    withTimeout(client.from('portal_profiles').select('display_name,role,requested_role,approval_status').eq('user_id',user.id).maybeSingle(),'प्रोफाइल'),
+    withTimeout(client.rpc('portal_is_admin'),'एडमिन जाँच'),
+    withTimeout(client.from('portal_wallet_accounts').select('id,currency,status').eq('user_id',user.id).maybeSingle(),'वॉलेट')
+  ]);
+  if(results[0].status==='fulfilled'){profile=results[0].value.data;profileError=results[0].value.error;}
+  else profileError=results[0].reason;
+  if(results[1].status==='fulfilled')isAdmin=!!results[1].value.data;
+  else console.warn('Admin check:',results[1].reason);
+  if(results[2].status==='fulfilled')wallet=results[2].value.data;
+  else console.warn('Wallet load:',results[2].reason);
   const name=(profile&&profile.display_name)||user.user_metadata?.full_name||user.email||'ग्राहक';
   const role=profile?.role==='admin'?'एडमिन':profile?.role==='operator'?'ऑपरेटर':'ग्राहक';
   const approval=profile?.approval_status==='pending'?'ऑपरेटर अनुरोध मंजूरी के लिए लंबित':profile?.approval_status==='blocked'?'अकाउंट फिलहाल रोक दिया गया है':'अकाउंट सक्रिय';
