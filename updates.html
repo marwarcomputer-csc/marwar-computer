@@ -17,7 +17,7 @@ footer{background:#0a2039;color:#c3d2e1;padding:22px 0;font-size:13px}
 @media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:540px){.grid{grid-template-columns:1fr}.navlinks{gap:12px}.tools input,.tools select{min-width:100%}}
 </style></head>
 <body>
-<header><div class="container nav"><a class="brand" href="index.html">MARWAR COMPUTER E-MITRA & CSC<small>DIGITAL SERVICE CENTRE • GOVERNMENT JOBS • RESULTS</small></a><nav class="navlinks"><a href="index.html">होम / Home</a><a href="index.html#latest-job">Latest Job</a><a href="index.html#admit-card">Admit Card</a><a href="index.html#results">Results</a><a href="index.html#admission">Admission</a><a href="index.html#scholarship">Scholarship</a><a href="#schemes">Schemes</a></nav></div></header>
+<header><div class="container nav"><a class="brand" href="index.html">MARWAR COMPUTER E-MITRA & CSC<small>DIGITAL SERVICE CENTRE • GOVERNMENT JOBS • RESULTS</small></a><nav class="navlinks"><a href="index.html">होम / Home</a><a href="index.html#latest-job">Latest Job</a><a href="index.html#admit-card">Admit Card</a><a href="index.html#results">Results</a><a href="index.html#admission">Admission</a><a href="index.html#scholarship">Scholarship</a><a href="#schemes">Schemes</a><a href="admin.html">Admin Login</a></nav></div></header>
 <section class="hero"><div class="container"><div class="eyebrow">MARWAR COMPUTER • INFORMATION DESK</div><h1>सरकारी अपडेट, रिजल्ट और योजनाएं<br>News, Results & Government Schemes</h1><p>भर्ती, एडमिट कार्ड, परीक्षा परिणाम और सरकारी योजनाओं के लिए उपयोगी आधिकारिक वेबसाइटों के सीधे लिंक। आवेदन या फीस जमा करने से पहले संबंधित विभाग की वेबसाइट पर जानकारी अवश्य जांचें।</p><div class="tools"><input id="search" type="search" placeholder="खोजें / Search jobs, results, schemes…"><select id="category"><option value="all">सभी श्रेणियां / All categories</option><option value="jobs">भर्ती / Jobs</option><option value="results">रिजल्ट व एडमिट कार्ड / Results</option><option value="schemes">योजनाएं / Schemes</option><option value="info">सरकारी जानकारी / Information</option></select></div></div></section>
 <main class="container">
 <section id="latest-updates" style="margin-bottom:38px">
@@ -53,6 +53,7 @@ footer{background:#0a2039;color:#c3d2e1;padding:22px 0;font-size:13px}
 <div class="empty" id="empty">कोई मिलती-जुलती जानकारी नहीं मिली। कृपया दूसरा शब्द खोजें। / No matching links found.</div>
 </main>
 <footer><div class="container">© <span id="year"></span> Marwar Computer E-Mitra & CSC Centre • Budkiya, Bhopalgarh, Jodhpur</div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.89.0/dist/umd/supabase.min.js"></script>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
 
@@ -83,6 +84,21 @@ function renderFeed(data){
  feedStatus.textContent=(items.length?items.length+' अपडेट उपलब्ध / updates available':'कोई अपडेट उपलब्ध नहीं / No updates')+
    (updated&&!isNaN(updated.getTime())?' • आखिरी जाँच / Last checked: '+updated.toLocaleString('hi-IN'):'');
 }
+async function loadDashboardUpdates(){
+ try{
+  const client=window.supabase.createClient('https://kyzewvwfqtcsgfsnhuhm.supabase.co','sb_publishable_J1mCSKF7wzSGdihIph6ENA_ZfbEpeQW');
+  const {data,error}=await client.from('news_updates').select('*').eq('published',true).order('created_at',{ascending:false}).limit(30);
+  if(error||!data||!data.length)return;
+  const heading=document.createElement('h3');heading.className='section-title';heading.textContent='Marwar Computer Updates / हमारे अपडेट';feedGrid.prepend(heading);
+  data.forEach(item=>{
+   const url=validHttps(item.official_url)||'';
+   const card=document.createElement('article');card.className='card';card.dataset.category='info';
+   card.innerHTML='<span class="tag">'+safeText(item.category||'Latest Update')+' • MARWAR COMPUTER</span><h3>'+safeText(item.title)+'</h3><p>'+safeText(item.content||'')+'</p><p style="font-size:12px;margin:0 0 12px">'+new Date(item.created_at).toLocaleDateString('hi-IN')+'</p>'+(url?'<a href="'+url+'" target="_blank" rel="noopener noreferrer">आधिकारिक लिंक देखें ↗</a>':'<span class="muted">संपर्क: 8209468490</span>');
+   feedGrid.prepend(card);
+  });
+ }catch(e){console.warn('Dashboard updates unavailable',e);}
+}
+loadDashboardUpdates();
 fetch('data/updates.json?ts='+Date.now(),{cache:'no-store'})
  .then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
  .then(renderFeed)
