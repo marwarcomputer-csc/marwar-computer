@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-07T08:55:05.998823+00:00",
+  "updatedAt": "2026-12-07T10:30:22.266384+00:00",
   "items": [
+    {
+      "id": "b4ef7244468ecd6e29e9",
+      "title": "खेल अकादमियों के लिए खेलो इंडिया नेशनल कॉन्क्लेव 8 दिसंबर को आयोजित होगा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346264",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-07T10:30:20.713258+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "68003d5bf5f5d96814d8",
+      "title": "राष्ट्र निर्माण का आधार है चरित्र निर्माण : लोकसभा अध्यक्ष",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346244",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-07T10:30:20.713248+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "32a931143870686c5626",
+      "title": "दूसरा स्वदेशी डाइविंग सपोर्ट पोत भारतीय नौसेना में शामिल होगा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346414",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-07T10:30:20.713237+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "a3c80bad85bff4357995",
+      "title": "केन्द्रीय वस्त्र मंत्री श्री गिरिराज सिंह ने ‘इंटरनेशनल टेक्सटाइल मशीनरी एग्जीबिशन (आईटीएमई) 2026’ में ‘भारत टेक्स 2027’ पैवेलियन का दौरा किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346348",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-07T10:30:20.713225+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "985e42990bb6c17c6013",
+      "title": "प्रधानमंत्री ने मदुरै आगमन पर वहां के लोगों और तमिलनाडु की जनता का अभिवादन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346354",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-07T10:30:20.713213+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "a2c31ae337e8b9c8d3df",
+      "title": "प्रधानमंत्री ने मदुरै में तिरुप्परनकुंद्रम पहाड़ी के ऊपर स्थित पवित्र दीपथून के हवाई दर्शन का अपना दिव्य अनुभव साझा किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346343",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-07T10:30:20.713202+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "209763994a98f34debe2",
+      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने 5-6 दिसंबर को तिरुपति में आयोजित 61वें अखिल भारतीय पुलिस महानिदेशक/पुलिस महानिरीक्षक सम्मेलन की अध्यक्षता की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346345",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-07T10:30:20.713191+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b4add46a7b7a635ab145",
+      "title": "प्रधानमंत्री ने मदुरै पहुंचने पर सैनिक स्कूल वल्लबा की बालिका कैडेटों द्वारा उन्हें जीआई-टैग वाली मदुरै सुंगुडी पगड़ी और शाल भेंट किए जाने पर प्रसन्नता व्यक्त की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346356",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-07T10:30:20.713179+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "4d03500a32da28644208",
+      "title": "काशी तमिल संगमम 5.0 का 9वां दिन: किसानों और कृषि छात्रों वाले चौथे बैच के प्रतिनिधियों ने प्रयागराज में आध्यात्मिक स्थलों का दौरा किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346340",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-07T10:30:20.713167+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "afd7e282dba8d40ff660",
+      "title": "नागर विमानन मंत्रालय ने गुवाहाटी से हब एंड स्पोक अंतरराष्ट्रीय उड़ान सेवाओं की शुरुआत की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346350",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-07T10:30:20.713156+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "c3919b1cee96e127bd1d",
+      "title": "राष्ट्रीय अनुसूचित जाति आयोग ने नागपुर के सिम्बायोसिस लॉ स्कूल में बाबासाहेब डॉ. बी.आर. अम्बेडकर का 71वां महापरिनिर्वाण दिवस मनाया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346368",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-07T10:30:20.713144+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "8b9bd807d16e6f07a8b6",
+      "title": "सतत विकास के लिए बायोचार का उपयोग",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346405",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-07T10:30:20.713132+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "66c1be701c82dfb6f4bc",
+      "title": "प्रधानमंत्री ने कर्तव्य, पृथ्वी के संरक्षण और नागरिक सुरक्षा पर प्रकाश डालने वाला संस्कृत सुभाषितम् साझा किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346438",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-07T10:30:20.713121+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "e79b7801bb40e7b23fdb",
+      "title": "प्रधानमंत्री ने मदुरै यात्रा की झलकियां साझा कीं; आस्था के उत्साह, परंपरा की भव्यता और भगवान मुरुगन की शाश्वत महिमा का गुणगान किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346460",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-07T10:30:20.713109+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "6ea82f5b06f3d4495a9e",
+      "title": "प्रधानमंत्री ने अरुलमि‍गु सुब्रमण्यस्वामी मंदिर की अपनी यात्रा के दौरान दीया द्वारा तिरुप्पुगल के गायन को याद किया; उनके उज्ज्वल भविष्य के प्रयासों के लिए शुभकामनाएं दीं",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346459",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-07T10:30:20.713096+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "39efeb20b2865cc59a51",
+      "title": "राष्ट्रीय हस्तशिल्प पुरस्कार: उत्कृष्टता को सम्मान और भारत की समृद्ध शिल्प विरासत का उत्सव",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346471",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-07T10:30:20.713083+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "d6e2aae3c800b59dda52",
+      "title": "रक्षा मंत्री श्री राजनाथ सिंह ने रक्षा अनुसंधान एवं विनिर्माण में स्वदेशी नवाचार और उद्योगों की भागीदारी को बढ़ावा देने के लिए हैदराबाद में मिसाइल प्रौद्योगिकी स्टार्टअप ग्राम ‘सृजन’ का उद्घाटन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346512",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-07T10:30:20.713070+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "7c8d85950ab4a2235aa6",
+      "title": "मेरा युवा भारत के ‘विकसित भारत के लिए नशा मुक्त युवा’ अभियान के 12वें सप्ताह में 36 राज्यों व केंद्रशासित प्रदेशों के 65,900 से अधिक प्रतिभागियों ने हिस्सा लिया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346525",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-07T10:30:20.713051+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "3d9f4eba1aee0334968b",
+      "title": "भारतीय राजस्व सेवा (सीमा शुल्क एवं अप्रत्यक्ष कर) तथा भारतीय नौसेना आयुध सेवा के अधिकारी प्रशिक्षुओं ने राष्ट्रपति से मुलाकात की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346520",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-07T10:30:20.713028+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "78044e418904ac6f9caa",
+      "title": "करदाता राष्ट्र निर्माण में भागीदार हैं; कर प्रशासन की आधारशिला उनका सम्मान, विश्वास और भरोसा होना चाहिए: लोक सभा अध्यक्ष",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346541",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-07T10:30:20.712984+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "33a7dc1a2057023ed4c9",
       "title": "प्रधानमंत्री ने विभिन्न क्षेत्रों में हासिल प्रमुख राष्ट्रीय उपलब्धियों को उजागर करते हुए '2026 रैप्ड' प्रस्तुति साझा की; 'इंडिया फर्स्ट' पर निरंतर राष्ट्रीय लक्ष्य के रूप में बल दिया",
@@ -39,166 +239,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-07T08:55:04.205226+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b4ef7244468ecd6e29e9",
-      "title": "खेल अकादमियों के लिए खेलो इंडिया नेशनल कॉन्क्लेव 8 दिसंबर को आयोजित होगा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346264",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-07T08:55:04.205214+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "68003d5bf5f5d96814d8",
-      "title": "राष्ट्र निर्माण का आधार है चरित्र निर्माण : लोकसभा अध्यक्ष",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346244",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-07T08:55:04.205204+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "32a931143870686c5626",
-      "title": "दूसरा स्वदेशी डाइविंग सपोर्ट पोत भारतीय नौसेना में शामिल होगा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346414",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-07T08:55:04.205193+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "a3c80bad85bff4357995",
-      "title": "केन्द्रीय वस्त्र मंत्री श्री गिरिराज सिंह ने ‘इंटरनेशनल टेक्सटाइल मशीनरी एग्जीबिशन (आईटीएमई) 2026’ में ‘भारत टेक्स 2027’ पैवेलियन का दौरा किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346348",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-07T08:55:04.205182+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "985e42990bb6c17c6013",
-      "title": "प्रधानमंत्री ने मदुरै आगमन पर वहां के लोगों और तमिलनाडु की जनता का अभिवादन किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346354",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-07T08:55:04.205171+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "a2c31ae337e8b9c8d3df",
-      "title": "प्रधानमंत्री ने मदुरै में तिरुप्परनकुंद्रम पहाड़ी के ऊपर स्थित पवित्र दीपथून के हवाई दर्शन का अपना दिव्य अनुभव साझा किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346343",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-07T08:55:04.205161+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "209763994a98f34debe2",
-      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने 5-6 दिसंबर को तिरुपति में आयोजित 61वें अखिल भारतीय पुलिस महानिदेशक/पुलिस महानिरीक्षक सम्मेलन की अध्यक्षता की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346345",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-07T08:55:04.205149+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b4add46a7b7a635ab145",
-      "title": "प्रधानमंत्री ने मदुरै पहुंचने पर सैनिक स्कूल वल्लबा की बालिका कैडेटों द्वारा उन्हें जीआई-टैग वाली मदुरै सुंगुडी पगड़ी और शाल भेंट किए जाने पर प्रसन्नता व्यक्त की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346356",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-07T08:55:04.205137+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "4d03500a32da28644208",
-      "title": "काशी तमिल संगमम 5.0 का 9वां दिन: किसानों और कृषि छात्रों वाले चौथे बैच के प्रतिनिधियों ने प्रयागराज में आध्यात्मिक स्थलों का दौरा किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346340",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-07T08:55:04.205124+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "afd7e282dba8d40ff660",
-      "title": "नागर विमानन मंत्रालय ने गुवाहाटी से हब एंड स्पोक अंतरराष्ट्रीय उड़ान सेवाओं की शुरुआत की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346350",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-07T08:55:04.205111+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "c3919b1cee96e127bd1d",
-      "title": "राष्ट्रीय अनुसूचित जाति आयोग ने नागपुर के सिम्बायोसिस लॉ स्कूल में बाबासाहेब डॉ. बी.आर. अम्बेडकर का 71वां महापरिनिर्वाण दिवस मनाया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346368",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-07T08:55:04.205100+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "8b9bd807d16e6f07a8b6",
-      "title": "सतत विकास के लिए बायोचार का उपयोग",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346405",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-07T08:55:04.205087+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "66c1be701c82dfb6f4bc",
-      "title": "प्रधानमंत्री ने कर्तव्य, पृथ्वी के संरक्षण और नागरिक सुरक्षा पर प्रकाश डालने वाला संस्कृत सुभाषितम् साझा किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346438",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-07T08:55:04.205075+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "e79b7801bb40e7b23fdb",
-      "title": "प्रधानमंत्री ने मदुरै यात्रा की झलकियां साझा कीं; आस्था के उत्साह, परंपरा की भव्यता और भगवान मुरुगन की शाश्वत महिमा का गुणगान किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346460",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-07T08:55:04.205040+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "6ea82f5b06f3d4495a9e",
-      "title": "प्रधानमंत्री ने अरुलमि‍गु सुब्रमण्यस्वामी मंदिर की अपनी यात्रा के दौरान दीया द्वारा तिरुप्पुगल के गायन को याद किया; उनके उज्ज्वल भविष्य के प्रयासों के लिए शुभकामनाएं दीं",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346459",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-07T08:55:04.205017+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "39efeb20b2865cc59a51",
-      "title": "राष्ट्रीय हस्तशिल्प पुरस्कार: उत्कृष्टता को सम्मान और भारत की समृद्ध शिल्प विरासत का उत्सव",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346471",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-07T08:55:04.204968+00:00",
       "kind": "automatic"
     },
     {
