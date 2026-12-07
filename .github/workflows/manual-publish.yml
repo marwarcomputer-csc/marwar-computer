@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   publish:
-    if: contains(github.event.issue.labels.*.name, 'manual-update') && github.event.issue.user.login == github.repository_owner
+    if: startsWith(github.event.issue.title, '[Manual Update]') && github.event.issue.user.login == github.repository_owner
     runs-on: ubuntu-latest
     steps:
       - name: Check out website
@@ -29,7 +29,7 @@ jobs:
           from pathlib import Path
           body = os.environ.get("ISSUE_BODY", "")
           def field(label):
-              match = re.search(r"### " + re.escape(label) + r"\\s*\\n+(.+?)(?=\\n### |\\Z)", body, re.S)
+              match = re.search(r"### " + re.escape(label) + r"\s*\n+(.+?)(?=\n### |\Z)", body, re.S)
               return match.group(1).strip() if match else ""
           title = field("Update title")
           category = field("Category")
