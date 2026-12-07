@@ -10,7 +10,7 @@
 <form id="forgotForm" class="hidden" style="margin-top:14px;border-top:1px solid var(--line);padding-top:12px">
 <label for="resetEmail">रजिस्टर्ड Admin ईमेल</label>
 <input id="resetEmail" type="email" autocomplete="email" required value="csc.marwarcomputer@gmail.com">
-<button id="resetBtn" style="width:100%;margin-top:12px">Reset Link ईमेल करें</button>
+<button type="submit" id="resetBtn" style="width:100%;margin-top:12px">Reset Link ईमेल करें</button>
 <p class="muted" style="font-size:12px">आपके रजिस्टर्ड ईमेल पर पासवर्ड बदलने का सुरक्षित लिंक भेजा जाएगा।</p>
 </form>
 <p class="msg" id="resetMsg" role="status"></p><p class="msg" id="loginMsg" role="status"></p></section>
@@ -35,7 +35,7 @@ async function showDashboard(user){
 }
 async function checkSession(){const {data:{session}}=await sb.auth.getSession();if(session)await showDashboard(session.user);}
 $('forgotBtn').addEventListener('click',()=>{$('forgotForm').classList.toggle('hidden');$('resetMsg').textContent='';});
-$('forgotForm').addEventListener('submit',async e=>{e.preventDefault();const btn=$('resetBtn');btn.disabled=true;$('resetMsg').textContent='Reset ईमेल भेजा जा रहा है...';const email=$('resetEmail').value.trim();const resetUrl=new URL('reset-password.html',location.href).href;const {error}=await sb.auth.resetPasswordForEmail(email,{redirectTo:resetUrl});btn.disabled=false;$('resetMsg').textContent=error?'ईमेल नहीं भेजा जा सका: '+error.message:'यदि यह रजिस्टर्ड अकाउंट है, तो पासवर्ड रीसेट लिंक ईमेल पर भेज दिया गया है। Inbox और Spam/Junk फ़ोल्डर देखें।';});
+$('forgotForm').addEventListener('submit',async e=>{e.preventDefault();const btn=$('resetBtn');const msg=$('resetMsg');const email=$('resetEmail').value.trim();if(!email){msg.textContent='कृपया रजिस्टर्ड Admin ईमेल भरें।';return;}btn.disabled=true;msg.textContent='Reset ईमेल भेजा जा रहा है...';try{const resetUrl=new URL('reset-password.html',location.href).href;const {error}=await sb.auth.resetPasswordForEmail(email,{redirectTo:resetUrl});if(error){msg.textContent='ईमेल नहीं भेजा जा सका: '+error.message;}else{msg.textContent='रिक्वेस्ट भेज दी गई है। Inbox, Spam/Junk देखें। यदि ईमेल न मिले तो Supabase Email/SMTP सेटिंग जाँचें।';}}catch(err){msg.textContent='प्रक्रिया पूरी नहीं हुई: '+(err?.message||'Network या browser error');}finally{btn.disabled=false;}});
 $('loginForm').addEventListener('submit',async e=>{e.preventDefault();$('loginBtn').disabled=true;$('loginMsg').textContent='लॉगिन जांच रहे हैं...';const {data,error}=await sb.auth.signInWithPassword({email:$('email').value.trim(),password:$('password').value});$('loginBtn').disabled=false;if(error){$('loginMsg').textContent='लॉगिन असफल: '+error.message;return;}await showDashboard(data.user);});
 $('logoutBtn').addEventListener('click',async()=>{await sb.auth.signOut();showLogin('आप सुरक्षित रूप से लॉगआउट हो गए हैं।');});
 sb.auth.onAuthStateChange((_event,session)=>{if(!session)showLogin();});
