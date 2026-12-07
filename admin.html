@@ -5,7 +5,15 @@
 </style></head><body>
 <header><div class="wrap top"><div><div class="brand">MARWAR COMPUTER E-MITRA & CSC</div><div class="sub">SECURE ADMINISTRATION • SERVICE MANAGEMENT PORTAL</div></div><a href="customer-services.html" style="margin-right:14px">Customer Dashboard</a><a href="index.html">← मुख्य वेबसाइट</a></div></header>
 <main class="wrap">
-<section class="login" id="loginBox"><h1>Admin Login</h1><p class="muted">यह पेज केवल अधिकृत एडमिन के लिए है।</p><form id="loginForm"><label for="email">ईमेल</label><input id="email" type="email" autocomplete="username" required placeholder="Admin email"><label for="password">पासवर्ड</label><input id="password" type="password" autocomplete="current-password" required placeholder="Password"><button id="loginBtn" style="width:100%;margin-top:16px">सुरक्षित लॉगिन करें</button></form><p class="msg" id="loginMsg" role="status"></p></section>
+<section class="login" id="loginBox"><h1>Admin Login</h1><p class="muted">यह पेज केवल अधिकृत एडमिन के लिए है।</p><form id="loginForm"><label for="email">ईमेल</label><input id="email" type="email" autocomplete="username" required placeholder="Admin email"><label for="password">पासवर्ड</label><input id="password" type="password" autocomplete="current-password" required placeholder="Password"><button id="loginBtn" style="width:100%;margin-top:16px">सुरक्षित लॉगिन करें</button></form>
+<div style="text-align:center;margin-top:14px"><button type="button" class="secondary" id="forgotBtn">पासवर्ड भूल गए? / Forgot Password</button></div>
+<form id="forgotForm" class="hidden" style="margin-top:14px;border-top:1px solid var(--line);padding-top:12px">
+<label for="resetEmail">रजिस्टर्ड Admin ईमेल</label>
+<input id="resetEmail" type="email" autocomplete="email" required value="csc.marwarcomputer@gmail.com">
+<button id="resetBtn" style="width:100%;margin-top:12px">Reset Link ईमेल करें</button>
+<p class="muted" style="font-size:12px">आपके रजिस्टर्ड ईमेल पर पासवर्ड बदलने का सुरक्षित लिंक भेजा जाएगा।</p>
+</form>
+<p class="msg" id="resetMsg" role="status"></p><p class="msg" id="loginMsg" role="status"></p></section>
 <section class="dashboard hidden" id="dashboard">
 <div class="top"><div><h1 style="margin:0;color:var(--navy)">Admin Dashboard</h1><div class="muted" id="adminEmail"></div></div><button class="secondary" id="logoutBtn">Logout</button></div>
 <div class="stats"><div class="stat">कुल अनुरोध<b id="totalCount">0</b></div><div class="stat">Pending<b id="pendingCount">0</b></div><div class="stat">Processing<b id="processingCount">0</b></div><div class="stat">Completed<b id="completedCount">0</b></div></div>
@@ -26,6 +34,8 @@ async function showDashboard(user){
  loginBox.classList.add('hidden');dashboard.classList.remove('hidden');$('adminEmail').textContent=user.email||'Authorized administrator';await Promise.all([loadRequests(),loadNews()]);
 }
 async function checkSession(){const {data:{session}}=await sb.auth.getSession();if(session)await showDashboard(session.user);}
+$('forgotBtn').addEventListener('click',()=>{$('forgotForm').classList.toggle('hidden');$('resetMsg').textContent='';});
+$('forgotForm').addEventListener('submit',async e=>{e.preventDefault();const btn=$('resetBtn');btn.disabled=true;$('resetMsg').textContent='Reset ईमेल भेजा जा रहा है...';const email=$('resetEmail').value.trim();const resetUrl=new URL('reset-password.html',location.href).href;const {error}=await sb.auth.resetPasswordForEmail(email,{redirectTo:resetUrl});btn.disabled=false;$('resetMsg').textContent=error?'ईमेल नहीं भेजा जा सका: '+error.message:'यदि यह रजिस्टर्ड अकाउंट है, तो पासवर्ड रीसेट लिंक ईमेल पर भेज दिया गया है। Inbox और Spam/Junk फ़ोल्डर देखें।';});
 $('loginForm').addEventListener('submit',async e=>{e.preventDefault();$('loginBtn').disabled=true;$('loginMsg').textContent='लॉगिन जांच रहे हैं...';const {data,error}=await sb.auth.signInWithPassword({email:$('email').value.trim(),password:$('password').value});$('loginBtn').disabled=false;if(error){$('loginMsg').textContent='लॉगिन असफल: '+error.message;return;}await showDashboard(data.user);});
 $('logoutBtn').addEventListener('click',async()=>{await sb.auth.signOut();showLogin('आप सुरक्षित रूप से लॉगआउट हो गए हैं।');});
 sb.auth.onAuthStateChange((_event,session)=>{if(!session)showLogin();});
