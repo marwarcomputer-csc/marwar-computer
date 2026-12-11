@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-11T11:44:11.483382+00:00",
+  "updatedAt": "2026-12-11T13:52:03.458694+00:00",
   "items": [
+    {
+      "id": "2b3e9fb178e2ae1cc89d",
+      "title": "राष्ट्रीय ऊर्जा संरक्षण दिवस 2026, 14 दिसंबर को मनाया जाएगा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348298",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T13:52:01.453555+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "28b825c5564958019524",
+      "title": "मिजोरम में 1.75 लाख टन आवश्यक वस्तुओं का परिवहन",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348363",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T13:52:01.453547+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "51b5fa458c5c380ecf73",
+      "title": "जनजातीय कार्य मंत्रालय 12-13 दिसंबर, 2026 को तमिलनाडु के ऊटी में जनजातीय खाद्य महोत्सव का आयोजन करेगा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348373",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T13:52:01.453538+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "7df0bb1fbe6d9ae65e90",
+      "title": "केन्द्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह बिहार के दरभंगा में रैयाम और सकरी सहकारी चीनी मिलों की स्थापना का शिलान्यास करेंगे",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348274",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T13:52:01.453530+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "0295c4121c4ecb685632",
+      "title": "भारत की राष्ट्रपति ने वर्ष 2025 के राष्ट्रीय हस्तशिल्प पुरस्कार प्रदान किए",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348287",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T13:52:01.453519+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "4f137b25a4f00a8ca0ed",
+      "title": "भारत की राष्ट्रपति ने श्री प्रणब मुखर्जी की जयंती पर पुष्पांजलि अर्पित की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348281",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T13:52:01.453509+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "6ff73a5eb47e3c4f3dc3",
+      "title": "संयुक्त राष्ट्र पर्यटन ने गुजरात के धोलावीरा को वर्ष 2026 के सर्वश्रेष्ठ पर्यटन गांव के रूप में मान्यता दी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348366",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T13:52:01.453501+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "2216f1369ac5d852428c",
+      "title": "प्रधानमंत्री ने चेक गणराज्य के राष्ट्रपति से मुलाकात की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348364",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T13:52:01.453492+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "90be0dda194efbafadbd",
+      "title": "भारत सरकार और एडीबी ने कर्नाटक, नगालैंड और सिक्किम में विकास परियोजनाओं के लिए 366 मिलियन डॉलर से अधिक के तीन ऋण समझौतों पर हस्ताक्षर किए",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348438",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-11T13:52:01.453484+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "2ae30fa585e926d389c9",
+      "title": "केंद्रीय मंत्री डॉ. जितेंद्र सिंह ने अखिल भारतीय एनपीएस कर्मचारी महासंघ को एनपीएस और यूपीएस प्रतिवेदन को सम्‍बंधित अधिकारियों के समक्ष उठाने का आश्वासन दिया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348468",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T13:52:01.453476+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "95a6e7074e074319c33b",
+      "title": "‘पीएनजी ट्रांजिशन कॉन्‍क्लेव 2026’ भारतीय रेलवे का स्वच्छ ऊर्जा की दिशा में महत्वपूर्ण कदम",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348475",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T13:52:01.453466+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "6346e29dd488fc8a5e91",
+      "title": "पेयजल एवं स्वच्छता विभाग ने 15वें जिला कलेक्टर पेयजल संवाद का आयोजन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348466",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T13:52:01.453458+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "48c35f69f5f3adf1d577",
+      "title": "भारत और इजराइल के बीच मुक्त व्यापार समझौते की वार्ता का तीसरा दौर संपन्न",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348448",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T13:52:01.453450+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b56702f6a6be2bfc8a45",
+      "title": "रोमानिया के संसदीय प्रतिनिधिमंडल ने राष्‍ट्रपति से मुलाकात की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348413",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T13:52:01.453441+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "10a1e2069f99103ace46",
+      "title": "क्षेत्रीय जैव प्रौद्योगिकी केंद्र, फरीदाबाद का 5वां दीक्षांत समारोह",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348486",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T13:52:01.453432+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b63b5d302a4e7c39c250",
+      "title": "डिजिटल परिवर्तन के लिए सरकारी प्रक्रियाओं के पुनर्गठन पर प्रशासनिक सुधार एवं लोक शिकायत विभाग (डीएआरपीजी) ने 23वें राष्ट्रीय ई-गवर्नेंस वेबिनार का आयोजन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348489",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T13:52:01.453423+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "f3655e93d7aa9e4d02d8",
+      "title": "राष्ट्रीय मानवाधिकार आयोग, भारत ने हरियाणा के फरीदाबाद जिले में सीवर टैंक की सफाई के दौरान जहरीली गैसों से दो भाइयों की मौत की घटना पर स्वतः संज्ञान लिया है",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348504",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T13:52:01.453413+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "7dce8536d542619282a6",
+      "title": "राष्ट्रीय मानवाधिकार आयोग ने नाबालिग बलात्कार पीड़िता के नवजात शिशु को कथित तौर पर बेचे जाने और छत्तीसगढ़ से आंध्र प्रदेश ले जाए जाने की खबरों पर स्वतः संज्ञान लिया है",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348480",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T13:52:01.453402+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "c49e9245f7b79e304e7a",
+      "title": "उपराष्ट्रपति श्री सी. पी. राधाकृष्णन ने मुंह और चेहरे की सर्जरी के क्षेत्र में महत्वपूर्ण योगदान के लिए डॉ. गुनासीलन राजन को सम्मानित किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348496",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T13:52:01.453389+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "03011975586742f92a9d",
+      "title": "भारत-केन्या संयुक्त रक्षा सहयोग समिति की 5वीं बैठक नई दिल्ली में आयोजित हुई",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348500",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T13:52:01.453358+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "5974e6a1a9df58428488",
       "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने इजरायल के प्रधानमंत्री बनने पर श्री गादी आइजेनकोट को बधाई दी",
@@ -109,96 +309,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-11T11:44:09.719102+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "2b3e9fb178e2ae1cc89d",
-      "title": "राष्ट्रीय ऊर्जा संरक्षण दिवस 2026, 14 दिसंबर को मनाया जाएगा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348298",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-11T11:44:09.719094+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "28b825c5564958019524",
-      "title": "मिजोरम में 1.75 लाख टन आवश्यक वस्तुओं का परिवहन",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348363",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-11T11:44:09.719086+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "51b5fa458c5c380ecf73",
-      "title": "जनजातीय कार्य मंत्रालय 12-13 दिसंबर, 2026 को तमिलनाडु के ऊटी में जनजातीय खाद्य महोत्सव का आयोजन करेगा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348373",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-11T11:44:09.719078+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "7df0bb1fbe6d9ae65e90",
-      "title": "केन्द्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह बिहार के दरभंगा में रैयाम और सकरी सहकारी चीनी मिलों की स्थापना का शिलान्यास करेंगे",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348274",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-11T11:44:09.719070+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "0295c4121c4ecb685632",
-      "title": "भारत की राष्ट्रपति ने वर्ष 2025 के राष्ट्रीय हस्तशिल्प पुरस्कार प्रदान किए",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348287",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-11T11:44:09.719060+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "4f137b25a4f00a8ca0ed",
-      "title": "भारत की राष्ट्रपति ने श्री प्रणब मुखर्जी की जयंती पर पुष्पांजलि अर्पित की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348281",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-11T11:44:09.719052+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "6ff73a5eb47e3c4f3dc3",
-      "title": "संयुक्त राष्ट्र पर्यटन ने गुजरात के धोलावीरा को वर्ष 2026 के सर्वश्रेष्ठ पर्यटन गांव के रूप में मान्यता दी",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348366",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-11T11:44:09.719042+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "2216f1369ac5d852428c",
-      "title": "प्रधानमंत्री ने चेक गणराज्य के राष्ट्रपति से मुलाकात की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348364",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-11T11:44:09.719030+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b56702f6a6be2bfc8a45",
-      "title": "रोमानिया के संसदीय प्रतिनिधिमंडल ने राष्‍ट्रपति से मुलाकात की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348413",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-11T11:44:09.719004+00:00",
       "kind": "automatic"
     },
     {
