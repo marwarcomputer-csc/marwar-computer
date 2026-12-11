@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-11T03:50:40.648624+00:00",
+  "updatedAt": "2026-12-11T05:52:42.102819+00:00",
   "items": [
+    {
+      "id": "99f60e6382b9f006be36",
+      "title": "नीति आयोग ने “ट्रेड वॉच क्वार्टरली” का दसवां संस्करण जारी किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348079",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T05:52:40.461311+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "5c839c43ab5060630af6",
+      "title": "पहले ‘नशा मुक्ति संकल्प दिवस’ पर राष्ट्र ने नशा मुक्त भारत के लिए लिया सामूहिक संकल्प; देशभर में प्रत्येक माह की 10 तारीख को मनाया जाएगा ‘नशा मुक्ति संकल्प दिवस’",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348004",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T05:52:40.461303+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "f4734559937f646028b2",
+      "title": "राष्ट्रीय मानवाधिकार आयोग (एनएचआरसी) ने 'जलवायु विरासत: भारत में बाल अधिकार, अंतरपीढ़ीगत समानता और जलवायु न्याय' विषय पर राष्ट्रीय सम्मेलन का आयोजन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347998",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T05:52:40.461293+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "070eb20857b2e7ff44b9",
+      "title": "हितधारकों की भागीदारी को मजबूत करने और प्लेटफ़ॉर्म की दक्षता में सुधार के लिए जेम द्वारा विक्रेता संवाद का आयोजन",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348031",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T05:52:40.461284+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "d78b40a65a65c7524a75",
+      "title": "भारत और ब्रिटेन ने आज नई दिल्ली में 14वें आर्थिक एवं वित्तीय संवाद (ईएफडी) का आयोजन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348021",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T05:52:40.461275+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "dac17298c47a5d48b5a4",
+      "title": "संचार मंत्रालय ने लगभग 50 करोड़ नागरिकों के गरीबी से बाहर निकलने की भारत की ऐतिहासिक उपलब्धि का जश्न मनाया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348036",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T05:52:40.461267+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "cf5a5de093fe755bff34",
+      "title": "काशी तमिल संगमम 5.0 का 13वां दिन – छठे जत्थे के प्रतिनिधिमंडल में शामिल महिलाओं ने प्रयागराज में आध्यात्मिक स्थलों का भ्रमण किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348040",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T05:52:40.461258+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "892be51ebfc31889a524",
+      "title": "शिक्षा मंत्री श्री प्रह्लाद जोशी ने केंद्रीय विद्यालय संगठन (केवीएस) के लिए सामाजिक आचरण और स्वच्छता कार्यक्रम का शुभारंभ किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348032",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T05:52:40.461249+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "c7d6ed0f0458e0e81303",
+      "title": "विधानसभा आम चुनाव 2027: ईसीआई ने शुरू की मणिपुर से चुनाव तैयारियों की समीक्षा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348030",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T05:52:40.461241+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "d25728f58bdc1fcfe333",
+      "title": "केंद्रीय मंत्री ज्योतिरादित्य एम. सिंधिया ने एनईसी (एसओएनईसी) की योजनाओं पर संसदीय सलाहकार समिति की बैठक की अध्यक्षता की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348041",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-11T05:52:40.461232+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "203b2376b9aa4120dab4",
+      "title": "भारत-अमेरिका ऊर्जा सुरक्षा साझेदारी का शुभारंभ",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348037",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T05:52:40.461223+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "981845f96b5c60cc10d5",
+      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने कहा - नशीले पदार्थों के कार्टेलों के खिलाफ हमारी निर्णायक कार्रवाई जारी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348015",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T05:52:40.461215+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "94d8f4a8220037393206",
+      "title": "भारत में गरीबी कम करने में खाद्य सुरक्षा और उपभोक्ता संरक्षण महत्वपूर्ण भूमिका निभाते हैं: श्री प्रल्हाद जोशी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348126",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T05:52:40.461206+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "11fab79c2dbaf9ce06e6",
+      "title": "वस्त्र मंत्रालय के विकास आयुक्त (हस्तशिल्प) ने एआईएसीए के सहयोग से ‘क्राफ्टकथा 2.0’ का आयोजन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348117",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T05:52:40.461197+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "60a49a207388cb2b528b",
+      "title": "मैसेजिंग ऐप प्रदाताओं को सिम बाइंडिंग का चरणबद्ध कार्यान्वयन सुनिश्चित करने के निर्देश",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348116",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T05:52:40.461188+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "9b5e2eecee0847140ebc",
+      "title": "प्रधानमंत्री की चेक गणराज्य की यात्रा के दौरान प्राप्‍त उपलब्धियों की सूची",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348124",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T05:52:40.461179+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "293f162d2b560e9e25dd",
+      "title": "चेक रिपब्लिक के प्रधानमंत्री के साथ जॉइंट प्रेस स्टेटमेंट के दौरान प्रधानमंत्री का प्रेस स्टेटमेंट",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348113",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T05:52:40.461169+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "472ff45c2b2a39042521",
+      "title": "भारत-चेक गणराज्य संयुक्त वक्तव्य",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348129",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T05:52:40.461158+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "91ad2d6ebe8129321dfb",
+      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी की चेक गणराज्य के प्रधानमंत्री से मुलाकात",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348128",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T05:52:40.461146+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b5ed21a57aaeee502606",
+      "title": "भारत में “माइस”(MICE) पर्यटन",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348127",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-11T05:52:40.461113+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "04403c0f7f37630f2d01",
       "title": "औषध विभाग में हिंदी कार्यशाला का आयोजन",
@@ -49,156 +249,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-11T03:50:38.838157+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "99f60e6382b9f006be36",
-      "title": "नीति आयोग ने “ट्रेड वॉच क्वार्टरली” का दसवां संस्करण जारी किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348079",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-11T03:50:38.838149+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "5c839c43ab5060630af6",
-      "title": "पहले ‘नशा मुक्ति संकल्प दिवस’ पर राष्ट्र ने नशा मुक्त भारत के लिए लिया सामूहिक संकल्प; देशभर में प्रत्येक माह की 10 तारीख को मनाया जाएगा ‘नशा मुक्ति संकल्प दिवस’",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348004",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-11T03:50:38.838142+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "f4734559937f646028b2",
-      "title": "राष्ट्रीय मानवाधिकार आयोग (एनएचआरसी) ने 'जलवायु विरासत: भारत में बाल अधिकार, अंतरपीढ़ीगत समानता और जलवायु न्याय' विषय पर राष्ट्रीय सम्मेलन का आयोजन किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347998",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-11T03:50:38.838134+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "070eb20857b2e7ff44b9",
-      "title": "हितधारकों की भागीदारी को मजबूत करने और प्लेटफ़ॉर्म की दक्षता में सुधार के लिए जेम द्वारा विक्रेता संवाद का आयोजन",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348031",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-11T03:50:38.838126+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "d78b40a65a65c7524a75",
-      "title": "भारत और ब्रिटेन ने आज नई दिल्ली में 14वें आर्थिक एवं वित्तीय संवाद (ईएफडी) का आयोजन किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348021",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-11T03:50:38.838118+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "dac17298c47a5d48b5a4",
-      "title": "संचार मंत्रालय ने लगभग 50 करोड़ नागरिकों के गरीबी से बाहर निकलने की भारत की ऐतिहासिक उपलब्धि का जश्न मनाया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348036",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-11T03:50:38.838111+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "cf5a5de093fe755bff34",
-      "title": "काशी तमिल संगमम 5.0 का 13वां दिन – छठे जत्थे के प्रतिनिधिमंडल में शामिल महिलाओं ने प्रयागराज में आध्यात्मिक स्थलों का भ्रमण किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348040",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-11T03:50:38.838104+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "892be51ebfc31889a524",
-      "title": "शिक्षा मंत्री श्री प्रह्लाद जोशी ने केंद्रीय विद्यालय संगठन (केवीएस) के लिए सामाजिक आचरण और स्वच्छता कार्यक्रम का शुभारंभ किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348032",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-11T03:50:38.838096+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "c7d6ed0f0458e0e81303",
-      "title": "विधानसभा आम चुनाव 2027: ईसीआई ने शुरू की मणिपुर से चुनाव तैयारियों की समीक्षा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348030",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-11T03:50:38.838087+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "d25728f58bdc1fcfe333",
-      "title": "केंद्रीय मंत्री ज्योतिरादित्य एम. सिंधिया ने एनईसी (एसओएनईसी) की योजनाओं पर संसदीय सलाहकार समिति की बैठक की अध्यक्षता की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348041",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-11T03:50:38.838079+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "203b2376b9aa4120dab4",
-      "title": "भारत-अमेरिका ऊर्जा सुरक्षा साझेदारी का शुभारंभ",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348037",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-11T03:50:38.838070+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "981845f96b5c60cc10d5",
-      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने कहा - नशीले पदार्थों के कार्टेलों के खिलाफ हमारी निर्णायक कार्रवाई जारी",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348015",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-11T03:50:38.838063+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "11fab79c2dbaf9ce06e6",
-      "title": "वस्त्र मंत्रालय के विकास आयुक्त (हस्तशिल्प) ने एआईएसीए के सहयोग से ‘क्राफ्टकथा 2.0’ का आयोजन किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348117",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-11T03:50:38.838054+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "60a49a207388cb2b528b",
-      "title": "मैसेजिंग ऐप प्रदाताओं को सिम बाइंडिंग का चरणबद्ध कार्यान्वयन सुनिश्चित करने के निर्देश",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348116",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-11T03:50:38.838042+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "293f162d2b560e9e25dd",
-      "title": "चेक रिपब्लिक के प्रधानमंत्री के साथ जॉइंट प्रेस स्टेटमेंट के दौरान प्रधानमंत्री का प्रेस स्टेटमेंट",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348113",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-11T03:50:38.838013+00:00",
       "kind": "automatic"
     },
     {
