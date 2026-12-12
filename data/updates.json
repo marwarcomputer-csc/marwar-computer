@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-12T09:34:19.930377+00:00",
+  "updatedAt": "2026-12-12T11:17:40.452096+00:00",
   "items": [
+    {
+      "id": "01a35dab40775881f198",
+      "title": "नई दिल्ली के राष्ट्रीय बाल भवन में भारतीय भाषा उत्सव का आयोजन",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348677",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-12T11:17:39.021531+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "442adf3d152330bd5b2e",
+      "title": "विधायी विभाग ने ‘नशा मुक्त संकल्प दिवस’ मनाया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348660",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-12T11:17:39.021524+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "ecc528e225be8d3357b8",
+      "title": "मशीनीकृत स्वच्छता पारिस्थितिकी तंत्र के लिए राष्ट्रीय कार्ययोजना (नमस्ते)",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348672",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-12T11:17:39.021517+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "a4062de6d5ffa8e7e3ff",
+      "title": "डीआरआई ने आईजीआई हवाई अड्डे पर कुल 5.6 किलोग्राम वजन की 48 विदेशी मूल की सोने की छड़ें जब्त कीं; दो गिरफ्तार",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348679",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-12T11:17:39.021510+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "145693c8f8536592ad12",
+      "title": "डीआरआई ने मुंबई में वैक्स के रूप में 3.5 किलो सोना जब्त किया; 4 लोग गिरफ्तार",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348675",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-12T11:17:39.021502+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "7dd4e6945d4026d1f0fd",
+      "title": "मुंबई में डीआरआई ने आठ कैप्सूल और दो अन्य मोम की थैलियों में 4.95 किलोग्राम 24 कैरेट सोना जब्त किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348680",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-12T11:17:39.021496+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "c00e04d0637ad8031a36",
+      "title": "चेन्नई हवाई अड्डे पर दो अलग-अलग मामलों में डीआरआई ने कैप्सूल और सोने की छड़ों के रूप में लगभग 10 किलो विदेशी सोना जब्त किया; 13 लोग पकड़े गए",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348676",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-12T11:17:39.021488+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "a1c222e46fde5aeace57",
+      "title": "लक्षित क्षेत्रों में हाई स्कूलों में छात्रों के लिए आवासीय शिक्षा योजना (SHRESHTA)",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348664",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-12T11:17:39.021481+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "bd9bfacf1f4e31a86dcf",
+      "title": "आजीविका और उद्यम हेतु लाभवंचित व्यक्तियों को सहायता (स्माइल) योजना",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348669",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-12T11:17:39.021473+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "24df97747d4ecd80ad8d",
+      "title": "सीएसआईआर-एनआईएससीपीआर ने आईआईएसएफ-2026 का कर्टेन रेज़र और आउटरीच कार्यक्रम आयोजित किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348687",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-12T11:17:39.021466+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "a86622b2440e65640256",
+      "title": "वर्ष 2026 के दौरान प्रमुख पहल, महत्वपूर्ण घटनाएँ और संस्थागत उपलब्धियाँ",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348668",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-12T11:17:39.021459+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "c89be3ce84da82721244",
+      "title": "परिवारों के लिए किफायती स्वास्थ्य देखभाल",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348663",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-12T11:17:39.021451+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "c49967317cb3a560f8d0",
+      "title": "कैनेडा में भारतीय समुदाय को प्रधानमंत्री का संबोधन",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348666",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-12T11:17:39.021444+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "08c2595c556ae2af93cf",
+      "title": "प्रधानमंत्री ने टोरंटो में भारतीय समुदाय को संबोधित किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348681",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-12T11:17:39.021436+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "9a685ae25147bc1e47aa",
+      "title": "भारत ने वैज्ञानिक प्रजनन और पशुपालन विकास को सुदृढ़ करने के उद्देश्य से भूटान को पांच उत्कृष्ट नस्ल के एलीट मिथुन बैल सौंपे",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348762",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-12T11:17:39.021429+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b8b66f9d22b3bb45ca5f",
+      "title": "एनएलएमसी द्वारा चेन्नई और प्रयागराज में अपनी 12 आवासीय संपत्तियों की ई-नीलामी सफलतापूर्वक पूरी की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348737",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-12T11:17:39.021421+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "3a0acebbd7e94cd0469a",
+      "title": "नई दिल्ली में बांध सुरक्षा पर राष्ट्रीय समिति (एनसीडीएस) की 13वीं बैठक संपन्न",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348736",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-12T11:17:39.021413+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "09dd7f0f259f400094cf",
+      "title": "प्रधानमंत्री ने यूएनडब्ल्यूटीओ द्वारा धोलावीरा को 'सर्वश्रेष्ठ पर्यटन गांव 2026' के रूप में मान्यता मिलने पर खुशी जताई",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348747",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-12T11:17:39.021404+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b43f89da7fe8f14f4611",
+      "title": "आत्मनिर्भर भारत की दहाड़ : पूरी तरह से स्वदेशी एके-203 असॉल्ट राइफल 'शेर' रक्षा मंत्री को सौंपी गई",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348767",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-12T11:17:39.021393+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "e239fa89ac4724122e02",
+      "title": "केंद्रीय मंत्री श्री शिवराज सिंह चौहान ने शिलांग से पूर्वोत्तर के लिए दी अनेक सौगातें; आवास और सड़क परियोजनाओं पर खर्च होंगे 2,509.75 करोड़ रुपए",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348746",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-12T11:17:39.021357+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "2538773dc1b50df633f7",
       "title": "नशा मुक्त भारत अभियान (एनएमबीए)",
@@ -19,186 +219,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-12T09:34:18.048701+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "01a35dab40775881f198",
-      "title": "नई दिल्ली के राष्ट्रीय बाल भवन में भारतीय भाषा उत्सव का आयोजन",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348677",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-12T09:34:18.048692+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "442adf3d152330bd5b2e",
-      "title": "विधायी विभाग ने ‘नशा मुक्त संकल्प दिवस’ मनाया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348660",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-12T09:34:18.048684+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ecc528e225be8d3357b8",
-      "title": "मशीनीकृत स्वच्छता पारिस्थितिकी तंत्र के लिए राष्ट्रीय कार्ययोजना (नमस्ते)",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348672",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-12T09:34:18.048676+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "a4062de6d5ffa8e7e3ff",
-      "title": "डीआरआई ने आईजीआई हवाई अड्डे पर कुल 5.6 किलोग्राम वजन की 48 विदेशी मूल की सोने की छड़ें जब्त कीं; दो गिरफ्तार",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348679",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-12T09:34:18.048668+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "145693c8f8536592ad12",
-      "title": "डीआरआई ने मुंबई में वैक्स के रूप में 3.5 किलो सोना जब्त किया; 4 लोग गिरफ्तार",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348675",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-12T09:34:18.048660+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "7dd4e6945d4026d1f0fd",
-      "title": "मुंबई में डीआरआई ने आठ कैप्सूल और दो अन्य मोम की थैलियों में 4.95 किलोग्राम 24 कैरेट सोना जब्त किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348680",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-12T09:34:18.048651+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "c00e04d0637ad8031a36",
-      "title": "चेन्नई हवाई अड्डे पर दो अलग-अलग मामलों में डीआरआई ने कैप्सूल और सोने की छड़ों के रूप में लगभग 10 किलो विदेशी सोना जब्त किया; 13 लोग पकड़े गए",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348676",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-12T09:34:18.048643+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "a1c222e46fde5aeace57",
-      "title": "लक्षित क्षेत्रों में हाई स्कूलों में छात्रों के लिए आवासीय शिक्षा योजना (SHRESHTA)",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348664",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-12T09:34:18.048634+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "bd9bfacf1f4e31a86dcf",
-      "title": "आजीविका और उद्यम हेतु लाभवंचित व्यक्तियों को सहायता (स्माइल) योजना",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348669",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-12T09:34:18.048626+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "24df97747d4ecd80ad8d",
-      "title": "सीएसआईआर-एनआईएससीपीआर ने आईआईएसएफ-2026 का कर्टेन रेज़र और आउटरीच कार्यक्रम आयोजित किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348687",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-12T09:34:18.048618+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "a86622b2440e65640256",
-      "title": "वर्ष 2026 के दौरान प्रमुख पहल, महत्वपूर्ण घटनाएँ और संस्थागत उपलब्धियाँ",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348668",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-12T09:34:18.048610+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "c89be3ce84da82721244",
-      "title": "परिवारों के लिए किफायती स्वास्थ्य देखभाल",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348663",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-12T09:34:18.048601+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "c49967317cb3a560f8d0",
-      "title": "कैनेडा में भारतीय समुदाय को प्रधानमंत्री का संबोधन",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348666",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-12T09:34:18.048593+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "08c2595c556ae2af93cf",
-      "title": "प्रधानमंत्री ने टोरंटो में भारतीय समुदाय को संबोधित किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348681",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-12T09:34:18.048585+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b8b66f9d22b3bb45ca5f",
-      "title": "एनएलएमसी द्वारा चेन्नई और प्रयागराज में अपनी 12 आवासीय संपत्तियों की ई-नीलामी सफलतापूर्वक पूरी की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348737",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-12T09:34:18.048576+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "3a0acebbd7e94cd0469a",
-      "title": "नई दिल्ली में बांध सुरक्षा पर राष्ट्रीय समिति (एनसीडीएस) की 13वीं बैठक संपन्न",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348736",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-12T09:34:18.048565+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "09dd7f0f259f400094cf",
-      "title": "प्रधानमंत्री ने यूएनडब्ल्यूटीओ द्वारा धोलावीरा को 'सर्वश्रेष्ठ पर्यटन गांव 2026' के रूप में मान्यता मिलने पर खुशी जताई",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348747",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-12T09:34:18.048553+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "e239fa89ac4724122e02",
-      "title": "केंद्रीय मंत्री श्री शिवराज सिंह चौहान ने शिलांग से पूर्वोत्तर के लिए दी अनेक सौगातें; आवास और सड़क परियोजनाओं पर खर्च होंगे 2,509.75 करोड़ रुपए",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348746",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-12T09:34:18.048520+00:00",
       "kind": "automatic"
     },
     {
@@ -2479,26 +2499,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-07T15:19:01.411703+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "c4239a5c426536ade213",
-      "title": "हैदराबाद में इन्वेस्ट तेलंगाना ग्लोबल समिट 2026 और प्रथम रक्षा एक्सपो में रक्षा मंत्री ने कहा कि सह-सृजन, सह-विकास और सुदृढ़ साझेदारियों के माध्यम से वैश्विक रक्षा विनिर्माण केंद्र बनना हमारा लक्ष्य है",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346690",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-07T15:19:01.411696+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b4add46a7b7a635ab145",
-      "title": "प्रधानमंत्री ने मदुरै पहुंचने पर सैनिक स्कूल वल्लबा की बालिका कैडेटों द्वारा उन्हें जीआई-टैग वाली मदुरै सुंगुडी पगड़ी और शाल भेंट किए जाने पर प्रसन्नता व्यक्त की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346356",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-07T13:34:03.855296+00:00",
       "kind": "automatic"
     }
   ],
