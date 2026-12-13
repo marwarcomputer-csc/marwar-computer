@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T03:55:31.217878+00:00",
+  "updatedAt": "2026-12-13T06:13:54.330567+00:00",
   "items": [
     {
       "id": "0cb61ed041143ae527c4",
@@ -2512,5 +2512,7 @@
       "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1"
     }
   ],
-  "feedErrors": []
+  "feedErrors": [
+    "PIB Hindi: ParseError: not well-formed (invalid token): line 8, column 766"
+  ]
 }
