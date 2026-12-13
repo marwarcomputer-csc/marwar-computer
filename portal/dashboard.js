@@ -47,9 +47,62 @@ window.initPortalModules = async function(user){
     ${profileError?'<p class="module-message">प्रोफाइल जानकारी लोड नहीं हो सकी। यदि SQL सेटअप अभी नहीं किया है तो portal/schema.sql चलाएँ।</p>':''}
   `;
   const panel=document.getElementById('moduleContent');
+  async function loadRazorpayCheckout(){
+    if(window.Razorpay) return true;
+    return new Promise(resolve=>{
+      const script=document.createElement('script');
+      script.src='https://checkout.razorpay.com/v1/checkout.js';
+      script.onload=()=>resolve(true);
+      script.onerror=()=>resolve(false);
+      document.head.appendChild(script);
+    });
+  }
   async function walletView(){
     const ledger=txRows.length?txRows.map(t=>`<div class="module-row"><b>${esc(t.description||t.transaction_type)}</b><br>${esc(new Date(t.created_at).toLocaleString('hi-IN'))} • ${esc(t.status)} <span style="float:right">${money(t.transaction_type==='debit'?-Math.abs(Number(t.amount)):t.amount)}</span></div>`).join(''):'<p class="muted">अभी कोई लेन-देन दर्ज नहीं है।</p>';
-    panel.innerHTML=`<section class="module-panel"><h3>मेरा वॉलेट</h3><div class="module-row"><b>वॉलेट स्थिति:</b> ${esc(wallet?.status==='active'?'सक्रिय':wallet?.status==='frozen'?'अस्थायी रूप से बंद':'सक्रियण लंबित')}<br><b>करेंसी:</b> ${esc(wallet?.currency||'INR')}</div><p class="muted">यहाँ केवल डेटाबेस में दर्ज और सत्यापित लेन-देन दिखते हैं। ऑनलाइन भुगतान/टॉप-अप अभी चालू नहीं है।</p><h3>हाल के लेन-देन</h3><div class="module-list">${ledger}</div></section>`;
+    const active=wallet?.status==='active';
+    panel.innerHTML=`<section class="module-panel"><h3>मेरा वॉलेट</h3><div class="module-row"><b>वॉलेट स्थिति:</b> ${esc(active?'सक्रिय':wallet?.status==='frozen'?'अस्थायी रूप से बंद':'सक्रियण लंबित')}<br><b>करेंसी:</b> ${esc(wallet?.currency||'INR')}</div>
+      ${active?`<h3 style="margin-top:18px">वॉलेट में राशि जोड़ें (टेस्ट मोड)</h3><p class="muted">केवल निर्धारित राशि चुनें। भुगतान Razorpay टेस्ट मोड में होगा; वास्तविक पैसे न भेजें।</p><label for="walletTopupAmount">राशि चुनें</label><select id="walletTopupAmount"><option value="10000">₹100</option><option value="20000">₹200</option><option value="50000">₹500</option><option value="100000">₹1,000</option></select><button type="button" class="action-btn" id="walletTopupBtn">टेस्ट टॉप-अप करें</button><p class="module-message" id="walletPayMsg" role="status"></p>`: '<p class="muted">वॉलेट सक्रिय होने के बाद ही टॉप-अप उपलब्ध होगा। कृपया एडमिन से संपर्क करें।</p>'}
+      <p class="muted">यहाँ केवल डेटाबेस में दर्ज और सत्यापित लेन-देन दिखते हैं।</p><h3>हाल के लेन-देन</h3><div class="module-list">${ledger}</div></section>`;
+    const payBtn=document.getElementById('walletTopupBtn');
+    if(payBtn) payBtn.addEventListener('click',async()=>{
+      const msg=document.getElementById('walletPayMsg');
+      const amountPaise=Number(document.getElementById('walletTopupAmount').value);
+      payBtn.disabled=true;msg.textContent='सुरक्षित भुगतान ऑर्डर बनाया जा रहा है...';
+      try{
+        const loaded=await loadRazorpayCheckout();
+        if(!loaded) throw new Error('Razorpay Checkout लोड नहीं हुआ। इंटरनेट जाँचें।');
+        const {data:orderData,error:orderError}=await client.functions.invoke('create-razorpay-order',{body:{amount_paise:amountPaise}});
+        if(orderError) throw orderError;
+        if(!orderData?.order_id||!orderData?.key_id) throw new Error(orderData?.error||'भुगतान ऑर्डर नहीं बना।');
+        msg.textContent='Razorpay टेस्ट भुगतान विंडो खुल रही है...';
+        const checkout=new window.Razorpay({
+          key:orderData.key_id,
+          amount:orderData.amount,
+          currency:orderData.currency,
+          name:orderData.name||'Marwar Computer CSC',
+          description:orderData.description||'Wallet top-up',
+          order_id:orderData.order_id,
+          handler:async response=>{
+            msg.textContent='भुगतान सत्यापित किया जा रहा है...';
+            const {data:verifyData,error:verifyError}=await client.functions.invoke('verify-razorpay-payment',{body:{
+              razorpay_order_id:response.razorpay_order_id,
+              razorpay_payment_id:response.razorpay_payment_id,
+              razorpay_signature:response.razorpay_signature
+            }});
+            if(verifyError||!verifyData?.success){msg.textContent='भुगतान सत्यापन पूरा नहीं हुआ। कृपया सहायता से संपर्क करें।';return;}
+            msg.textContent='टेस्ट भुगतान सत्यापित हुआ और वॉलेट लेजर अपडेट हो गया। पेज रीफ्रेश करके रिकॉर्ड देखें।';
+            const refreshed=await client.from('portal_wallet_transactions').select('amount,transaction_type,description,status,created_at').eq('wallet_account_id',wallet.id).order('created_at',{ascending:false}).limit(15);
+            if(!refreshed.error){txRows=refreshed.data||[];walletView();}
+          },
+          modal:{ondismiss:()=>{msg.textContent='भुगतान विंडो बंद की गई। यदि भुगतान किया था तो रिकॉर्ड जाँचें।';}}
+        });
+        checkout.on('payment.failed',()=>{msg.textContent='टेस्ट भुगतान असफल रहा। कृपया दोबारा प्रयास करें।';});
+        checkout.open();
+      }catch(error){
+        console.error('Wallet top-up error',error);
+        msg.textContent='टॉप-अप शुरू नहीं हुआ: '+(error.message||'कृपया बाद में प्रयास करें।');
+      }finally{payBtn.disabled=false;}
+    });
   }
   async function serviceView(){
     panel.innerHTML=`<section class="module-panel"><h3>नया CSC सेवा अनुरोध</h3><form id="serviceForm"><label>सेवा चुनें</label><select name="service_name" required><option value="">सेवा चुनें</option><option>जन आधार सेवा</option><option>राशन कार्ड सेवा</option><option>आधार संबंधित सेवा</option><option>सरकारी योजना आवेदन</option><option>अन्य CSC सेवा</option></select><label>आवेदन का विवरण</label><textarea name="details" required maxlength="2000" placeholder="किस सेवा के लिए आवेदन करना है, विवरण लिखें"></textarea><button class="action-btn" type="submit">अनुरोध भेजें</button><p class="module-message" id="serviceMsg"></p></form><h3 style="margin-top:22px">मेरे अनुरोध</h3><div id="serviceList" class="module-list">लोड हो रहा है...</div></section>`;
