@@ -88,15 +88,28 @@ window.initPortalModules = async function(user){
   async function adminView(){
     panel.innerHTML='<section class="module-panel"><h3>एडमिन पैनल</h3><p class="muted">अनुरोध और प्रिंट ऑर्डर की स्थिति यहाँ से अपडेट करें।</p><div id="adminData">रिकॉर्ड लोड हो रहे हैं...</div></section>';
     const box=document.getElementById('adminData');
-    const [sr,po]=await Promise.all([
+    const [sr,po,wa]=await Promise.all([
       client.from('portal_service_requests').select('id,tracking_id,user_id,service_name,details,status,created_at').order('created_at',{ascending:false}).limit(100),
-      client.from('portal_print_orders').select('id,order_number,user_id,item_type,quantity,details,status,created_at').order('created_at',{ascending:false}).limit(100)
+      client.from('portal_print_orders').select('id,order_number,user_id,item_type,quantity,details,status,created_at').order('created_at',{ascending:false}).limit(100),
+      client.from('portal_wallet_accounts').select('id,user_id,currency,status,created_at').order('created_at',{ascending:false}).limit(200)
     ]);
-    if(sr.error||po.error){box.textContent='रिकॉर्ड लोड नहीं हुए: '+(sr.error?.message||po.error?.message);return;}
+    if(sr.error||po.error||wa.error){box.textContent='रिकॉर्ड लोड नहीं हुए: '+(sr.error?.message||po.error?.message||wa.error?.message);return;}
     const options='<option value="received">प्राप्त</option><option value="in_progress">काम जारी</option><option value="completed">पूरा</option><option value="rejected">अस्वीकृत</option><option value="cancelled">रद्द</option>';
     const services=(sr.data||[]).map(x=>'<div class="module-row"><b>'+esc(x.service_name)+'</b> • '+esc(x.tracking_id)+'<br><span class="muted">ग्राहक ID: '+esc(x.user_id)+' • '+esc(new Date(x.created_at).toLocaleString('hi-IN'))+'</span><br>'+esc(x.details)+'<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:9px"><select data-admin-status="service" data-id="'+esc(x.id)+'">'+options.replace('value="'+x.status+'"','value="'+x.status+'" selected')+'</select><button class="action-btn" data-save-status="service" data-id="'+esc(x.id)+'">स्थिति सेव करें</button></div></div>').join('')||'<p class="muted">कोई सेवा अनुरोध नहीं है।</p>';
     const prints=(po.data||[]).map(x=>'<div class="module-row"><b>'+esc(x.item_type)+'</b> • '+esc(x.order_number)+'<br><span class="muted">ग्राहक ID: '+esc(x.user_id)+' • मात्रा: '+esc(x.quantity)+' • '+esc(new Date(x.created_at).toLocaleString('hi-IN'))+'</span><br>'+esc(x.details||'कोई अतिरिक्त विवरण नहीं')+'<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:9px"><select data-admin-status="print" data-id="'+esc(x.id)+'">'+options.replace('value="'+x.status+'"','value="'+x.status+'" selected')+'</select><button class="action-btn" data-save-status="print" data-id="'+esc(x.id)+'">स्थिति सेव करें</button></div></div>').join('')||'<p class="muted">कोई प्रिंट ऑर्डर नहीं है।</p>';
-    box.innerHTML='<h3>CSC सेवा अनुरोध</h3><div class="module-list">'+services+'</div><h3 style="margin-top:22px">प्रिंट ऑर्डर</h3><div class="module-list">'+prints+'</div><p class="module-message" id="adminMsg"></p>';
+    const wallets=(wa.data||[]).map(x=>'<div class="module-row"><b>ग्राहक वॉलेट</b> • '+esc(x.status==='active'?'सक्रिय':x.status==='frozen'?'फ्रीज़':'लंबित')+'<br><span class="muted">ग्राहक ID: '+esc(x.user_id)+' • करेंसी: '+esc(x.currency)+'</span><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:9px"><select data-wallet-status data-user="'+esc(x.user_id)+'"><option value="pending" '+(x.status==='pending'?'selected':'')+'>लंबित रखें</option><option value="active" '+(x.status==='active'?'selected':'')+'>वॉलेट सक्रिय करें</option><option value="frozen" '+(x.status==='frozen'?'selected':'')+'>वॉलेट फ्रीज़ करें</option></select><button class="action-btn" data-save-wallet="'+esc(x.user_id)+'">वॉलेट स्थिति सेव करें</button></div></div>').join('')||'<p class="muted">कोई वॉलेट रिकॉर्ड नहीं मिला।</p>';
+    box.innerHTML='<h3>वॉलेट प्रबंधन</h3><p class="muted">यह बदलाव केवल सुरक्षित एडमिन RPC से होगा।</p><div class="module-list">'+wallets+'</div><h3 style="margin-top:22px">CSC सेवा अनुरोध</h3><div class="module-list">'+services+'</div><h3 style="margin-top:22px">प्रिंट ऑर्डर</h3><div class="module-list">'+prints+'</div><p class="module-message" id="adminMsg"></p>';
+    box.querySelectorAll('[data-save-wallet]').forEach(btn=>btn.addEventListener('click',async()=>{
+      const userId=btn.dataset.saveWallet;
+      const select=box.querySelector('select[data-wallet-status][data-user="'+userId+'"]');
+      const msg=document.getElementById('adminMsg');
+      btn.disabled=true;msg.textContent='वॉलेट स्थिति अपडेट हो रही है...';
+      const {error}=await client.rpc('portal_admin_set_wallet_status',{p_user_id:userId,p_status:select.value});
+      btn.disabled=false;
+      if(error){msg.textContent='वॉलेट अपडेट नहीं हुआ: '+error.message;return;}
+      msg.textContent='वॉलेट स्थिति सफलतापूर्वक अपडेट हो गई।';
+      await adminView();
+    }));
     box.querySelectorAll('[data-save-status]').forEach(btn=>btn.addEventListener('click',async()=>{
       const kind=btn.dataset.saveStatus, id=btn.dataset.id, select=box.querySelector('select[data-admin-status="'+kind+'"][data-id="'+id+'"]');
       btn.disabled=true;const table=kind==='service'?'portal_service_requests':'portal_print_orders';
