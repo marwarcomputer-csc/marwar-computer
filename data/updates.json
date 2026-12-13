@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-13T13:36:08.047554+00:00",
+  "updatedAt": "2026-12-13T15:20:24.335827+00:00",
   "items": [
+    {
+      "id": "dfcdbcaf00b2be05d132",
+      "title": "केंद्रीय मंत्री श्री जे.पी. नड्डा ने लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकालने की ऐतिहासिक उपलब्धि का उत्सव मनाया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348971",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-13T15:20:22.270388+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "79f42b42b6cadf3f8f98",
+      "title": "पीएलआई 2.0 पर विशेष सत्र में भारत के चिकित्सा उपकरण विनिर्माण पारिस्थितिकी तंत्र को मजबूत करने के अवसरों पर प्रकाश डाला गया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348974",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-13T15:20:22.270381+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "70ae8a1bc946d7b2b6c5",
+      "title": "कनाडा-भारत व्यापक आर्थिक भागीदारी समझौते के लिए वार्ता पूरी होने पर संयुक्त वक्‍तव्‍य",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348953",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-13T15:20:22.270373+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "5d91c2e31e7dd8591582",
+      "title": "कनाडा के प्रधानमंत्री के साथ जॉइंट प्रेस स्टेटमेंट के दौरान प्रधानमंत्री का प्रेस स्टेटमेंट",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348955",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-13T15:20:22.270366+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "1f0d416478e595c0aeec",
+      "title": "प्रधानमंत्री की कनाडा यात्रा : परिणामों की सूची",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348977",
+      "source": "PIB Hindi",
+      "category": "results",
+      "publishedAt": "2026-12-13T15:20:22.270359+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "40a98c6dd75c8f42040b",
+      "title": "प्रधानमंत्री की कनाडा यात्रा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348967",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-13T15:20:22.270353+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "e6e65868544e9da21254",
+      "title": "प्रधानमंत्री ने कनाडा की गवर्नर जनरल से मुलाकात की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348976",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-13T15:20:22.270347+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "7ff126085e611ceb12a2",
+      "title": "वैश्विक देखभाल अर्थव्यवस्था",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348969",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-13T15:20:22.270340+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "2b67ecf2cd0131cf8e79",
+      "title": "भारत और कनाडा ने व्यापक आर्थिक साझेदारी समझौते (सीईपीए) के लिए सफलतापूर्वक वार्ता संपन्न की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349028",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-13T15:20:22.270334+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "95f0138762c2de136421",
+      "title": "भारत के उपराष्ट्रपति, लोकसभा अध्यक्ष और अन्य गणमान्य व्यक्तियों ने संसद हमले के शहीदों को श्रद्धांजलि अर्पित की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349031",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-13T15:20:22.270327+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "204c877ce03afc54a679",
+      "title": "राष्ट्रीय रैम्प सम्मेलन कल नई दिल्ली में आयोजित होगा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349061",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-13T15:20:22.270320+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "11252a0a218b89308f38",
+      "title": "केंद्रीय राज्य मंत्री डॉ. पेम्मासानी चंद्रशेखर ने मेघालय के ईस्ट खासी हिल्स के मावकडोक गांव में ग्रामीण विकास की पहलों की समीक्षा की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349056",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-13T15:20:22.270313+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "dcf48566680647b5f6ff",
+      "title": "भारत-कनाडा संयुक्त वक्तव्य",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349110",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-13T15:20:22.270305+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "8d584b1c33b4c2492e63",
+      "title": "रक्षा मंत्री और उत्तर प्रदेश के मुख्यमंत्री ने आईआईटी कानपुर में 500 करोड़ रुपये के प्रारंभिक रक्षा निधि के साथ राष्ट्रीय सैन्य ड्रोन प्रौद्योगिकी केंद्र का शुभारंभ किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349082",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-13T15:20:22.270298+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "1c05f68f60671c275010",
+      "title": "सीसीआरएएस ने भुवनेश्वर में 11वें विश्व आयुर्वेद कांग्रेस में एजीएनआइ 4.0 के लिए रुचि अभिव्यक्ति शुरू की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349067",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-13T15:20:22.270290+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "dc55ca75588c21661551",
+      "title": "केन्द्रीय मंत्री श्री अर्जुन राम मेघवाल ने संविधान (107वां संशोधन) अधिनियम, 2026 को राष्ट्रपति की मंजूरी मिलने का स्वागत किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349060",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-13T15:20:22.270282+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "e0acffeca8828c41c5a0",
+      "title": "सीएसआईआर- एनआईएससीपीआर, मैरी क्यूरी एलुमनी एसोसिएशन के इंडिया चैप्टर औरआइएनवाईएएस ने अनुसंधान उत्कृष्टता, वैश्विक गतिशीलता एवं उत्तरदायी विज्ञान विषय पर एक दिवसीय कार्यशाला का आयोजन किया।",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349104",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-13T15:20:22.270273+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "4686db1c954ec387d864",
+      "title": "सीसीआरएएस ने आयुर्वेद में स्नातकोत्तर अनुसंधान को सुदृढ़ करने के लिए एनसीआईएसएम के सहयोग से पीजी-स्टार सत्र 5.0 का शुभारंभ किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349148",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-13T15:20:22.270256+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "042911dfd47ba380fbae",
+      "title": "सीसीआरएएस ने 11वीं विश्व आयुर्वेद कांग्रेस में पंचकर्म, नेत्र क्रियाकल्प और अनुशस्त्र कर्म के लिए मानक संचालन प्रक्रिया जारी की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349144",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-13T15:20:22.270245+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "5d762a85e7e866de0019",
+      "title": "भारत ने फरार नशीले पदार्थों के तस्करों को वापस लाकर कानून के सामने खड़ा कर दिया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349140",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-13T15:20:22.270215+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "24ce784f5a23bea9c026",
       "title": "पंजाब में डीआरआई ने 259 किलोग्राम से अधिक गांजा जब्त किया; दो शख्स गिरफ्तार",
@@ -29,176 +229,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-13T13:36:05.817929+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "dfcdbcaf00b2be05d132",
-      "title": "केंद्रीय मंत्री श्री जे.पी. नड्डा ने लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकालने की ऐतिहासिक उपलब्धि का उत्सव मनाया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348971",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-13T13:36:05.817920+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "79f42b42b6cadf3f8f98",
-      "title": "पीएलआई 2.0 पर विशेष सत्र में भारत के चिकित्सा उपकरण विनिर्माण पारिस्थितिकी तंत्र को मजबूत करने के अवसरों पर प्रकाश डाला गया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348974",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-13T13:36:05.817911+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "70ae8a1bc946d7b2b6c5",
-      "title": "कनाडा-भारत व्यापक आर्थिक भागीदारी समझौते के लिए वार्ता पूरी होने पर संयुक्त वक्‍तव्‍य",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348953",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-13T13:36:05.817902+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "5d91c2e31e7dd8591582",
-      "title": "कनाडा के प्रधानमंत्री के साथ जॉइंट प्रेस स्टेटमेंट के दौरान प्रधानमंत्री का प्रेस स्टेटमेंट",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348955",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-13T13:36:05.817894+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "1f0d416478e595c0aeec",
-      "title": "प्रधानमंत्री की कनाडा यात्रा : परिणामों की सूची",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348977",
-      "source": "PIB Hindi",
-      "category": "results",
-      "publishedAt": "2026-12-13T13:36:05.817885+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "40a98c6dd75c8f42040b",
-      "title": "प्रधानमंत्री की कनाडा यात्रा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348967",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-13T13:36:05.817878+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "e6e65868544e9da21254",
-      "title": "प्रधानमंत्री ने कनाडा की गवर्नर जनरल से मुलाकात की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348976",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-13T13:36:05.817871+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "7ff126085e611ceb12a2",
-      "title": "वैश्विक देखभाल अर्थव्यवस्था",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348969",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-13T13:36:05.817863+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "2b67ecf2cd0131cf8e79",
-      "title": "भारत और कनाडा ने व्यापक आर्थिक साझेदारी समझौते (सीईपीए) के लिए सफलतापूर्वक वार्ता संपन्न की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349028",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-13T13:36:05.817856+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "95f0138762c2de136421",
-      "title": "भारत के उपराष्ट्रपति, लोकसभा अध्यक्ष और अन्य गणमान्य व्यक्तियों ने संसद हमले के शहीदों को श्रद्धांजलि अर्पित की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349031",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-13T13:36:05.817848+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "204c877ce03afc54a679",
-      "title": "राष्ट्रीय रैम्प सम्मेलन कल नई दिल्ली में आयोजित होगा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349061",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-13T13:36:05.817839+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "11252a0a218b89308f38",
-      "title": "केंद्रीय राज्य मंत्री डॉ. पेम्मासानी चंद्रशेखर ने मेघालय के ईस्ट खासी हिल्स के मावकडोक गांव में ग्रामीण विकास की पहलों की समीक्षा की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349056",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-13T13:36:05.817831+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "dcf48566680647b5f6ff",
-      "title": "भारत-कनाडा संयुक्त वक्तव्य",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349110",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-13T13:36:05.817821+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "8d584b1c33b4c2492e63",
-      "title": "रक्षा मंत्री और उत्तर प्रदेश के मुख्यमंत्री ने आईआईटी कानपुर में 500 करोड़ रुपये के प्रारंभिक रक्षा निधि के साथ राष्ट्रीय सैन्य ड्रोन प्रौद्योगिकी केंद्र का शुभारंभ किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349082",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-13T13:36:05.817812+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "1c05f68f60671c275010",
-      "title": "सीसीआरएएस ने भुवनेश्वर में 11वें विश्व आयुर्वेद कांग्रेस में एजीएनआइ 4.0 के लिए रुचि अभिव्यक्ति शुरू की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349067",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-13T13:36:05.817801+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "dc55ca75588c21661551",
-      "title": "केन्द्रीय मंत्री श्री अर्जुन राम मेघवाल ने संविधान (107वां संशोधन) अधिनियम, 2026 को राष्ट्रपति की मंजूरी मिलने का स्वागत किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349060",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-13T13:36:05.817789+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "e0acffeca8828c41c5a0",
-      "title": "सीएसआईआर- एनआईएससीपीआर, मैरी क्यूरी एलुमनी एसोसिएशन के इंडिया चैप्टर औरआइएनवाईएएस ने अनुसंधान उत्कृष्टता, वैश्विक गतिशीलता एवं उत्तरदायी विज्ञान विषय पर एक दिवसीय कार्यशाला का आयोजन किया।",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349104",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-13T13:36:05.817758+00:00",
       "kind": "automatic"
     },
     {
@@ -2469,36 +2499,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-08T15:17:38.911754+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "50047f496868403c942c",
-      "title": "भारतीय नौसेना ने द्वितीय स्वदेशी डाइविंग सपोर्ट क्राफ्ट डीएससी ए21 को नौसेना में शामिल किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347089",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-08T15:17:38.911746+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "fe6b13fa34c4e4d44e9a",
-      "title": "केंद्रीय खेल मंत्री डॉ. मनसुख मांडविया ने दो वर्षों के भीतर 1,000 मान्यता प्राप्त खेल अकादमियां स्थापित करने का लक्ष्य रखा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347141",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-08T15:17:38.911737+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "591ba7adbea99f0b4a0a",
-      "title": "पीएलआई-एमडी 2.0 लचीले निवेश और पात्रता संबंधी मानदंडों के माध्यम से घरेलू चिकित्सा उपकरण विनिर्माण को दे रहा है बढ़ावा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347144",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-08T15:17:38.911729+00:00",
       "kind": "automatic"
     }
   ],
