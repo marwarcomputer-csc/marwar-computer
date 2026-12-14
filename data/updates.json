@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-14T03:49:06.648433+00:00",
+  "updatedAt": "2026-12-14T06:00:00.583227+00:00",
   "items": [
+    {
+      "id": "95f0138762c2de136421",
+      "title": "भारत के उपराष्ट्रपति, लोकसभा अध्यक्ष और अन्य गणमान्य व्यक्तियों ने संसद हमले के शहीदों को श्रद्धांजलि अर्पित की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349031",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-14T05:59:58.946704+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "533099ac0add2c719da1",
+      "title": "उपराष्ट्रपति, लोक सभा अध्यक्ष एवं अन्य गणमान्य व्यक्तियों ने संसद पर 2001 के आतंकी हमले की 25वीं बरसी पर शहीदों को दी श्रद्धांजलि",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349200",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-14T05:59:58.946694+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "204c877ce03afc54a679",
+      "title": "राष्ट्रीय रैम्प सम्मेलन कल नई दिल्ली में आयोजित होगा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349061",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-14T05:59:58.946683+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "11252a0a218b89308f38",
+      "title": "केंद्रीय राज्य मंत्री डॉ. पेम्मासानी चंद्रशेखर ने मेघालय के ईस्ट खासी हिल्स के मावकडोक गांव में ग्रामीण विकास की पहलों की समीक्षा की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349056",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-14T05:59:58.946674+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "dcf48566680647b5f6ff",
+      "title": "भारत-कनाडा संयुक्त वक्तव्य",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349110",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-14T05:59:58.946663+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "8d584b1c33b4c2492e63",
+      "title": "रक्षा मंत्री और उत्तर प्रदेश के मुख्यमंत्री ने आईआईटी कानपुर में 500 करोड़ रुपये के प्रारंभिक रक्षा निधि के साथ राष्ट्रीय सैन्य ड्रोन प्रौद्योगिकी केंद्र का शुभारंभ किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349082",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-14T05:59:58.946654+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "1c05f68f60671c275010",
+      "title": "सीसीआरएएस ने भुवनेश्वर में 11वें विश्व आयुर्वेद कांग्रेस में एजीएनआइ 4.0 के लिए रुचि अभिव्यक्ति शुरू की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349067",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-14T05:59:58.946643+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "dc55ca75588c21661551",
+      "title": "केन्द्रीय मंत्री श्री अर्जुन राम मेघवाल ने संविधान (107वां संशोधन) अधिनियम, 2026 को राष्ट्रपति की मंजूरी मिलने का स्वागत किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349060",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-14T05:59:58.946632+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "e0acffeca8828c41c5a0",
+      "title": "सीएसआईआर- एनआईएससीपीआर, मैरी क्यूरी एलुमनी एसोसिएशन के इंडिया चैप्टर औरआइएनवाईएएस ने अनुसंधान उत्कृष्टता, वैश्विक गतिशीलता एवं उत्तरदायी विज्ञान विषय पर एक दिवसीय कार्यशाला का आयोजन किया।",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349104",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-14T05:59:58.946622+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "4686db1c954ec387d864",
+      "title": "सीसीआरएएस ने आयुर्वेद में स्नातकोत्तर अनुसंधान को सुदृढ़ करने के लिए एनसीआईएसएम के सहयोग से पीजी-स्टार सत्र 5.0 का शुभारंभ किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349148",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-14T05:59:58.946601+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "042911dfd47ba380fbae",
+      "title": "सीसीआरएएस ने 11वीं विश्व आयुर्वेद कांग्रेस में पंचकर्म, नेत्र क्रियाकल्प और अनुशस्त्र कर्म के लिए मानक संचालन प्रक्रिया जारी की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349144",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-14T05:59:58.946588+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "3cfa3b94e7c82db86133",
+      "title": "केंद्रीय वस्त्र राज्य मंत्री श्री पबित्रा मार्गेरिटा ने राष्ट्रीय हस्तशिल्प सप्ताह के दौरान ‘क्राफ्टेड फॉर द फ्यूचर’ और ‘काशी रिविजिटेड’ का उद्घाटन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349180",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-14T05:59:58.946543+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "5d762a85e7e866de0019",
+      "title": "भारत ने फरार नशीले पदार्थों के तस्करों को वापस लाकर कानून के सामने खड़ा कर दिया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349140",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-14T05:59:58.946532+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "6c8082ca38075a6bf59b",
+      "title": "प्रधानमंत्री ने श्री काशी विश्वनाथ धाम के लोकार्पण की पांचवीं वर्षगांठ पर देशवासियों को हार्दिक शुभकामनाएं दीं",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349188",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-14T05:59:58.946522+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "919151c8fb09aff742ca",
+      "title": "सीएसआईआर-एनबीआरआई में गुलदाउदी और कोलियस प्रदर्शनी-सह-फ्लोरिटेक सम्‍मेलन 2026 में फूलों की खेती में वैज्ञानिक उपलब्धियों का प्रदर्शन; नीति आयोग की सदस्य डॉ. जोराम अनिया ने गुलदाउदी की दो नई किस्में जारी कीं",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349205",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-14T05:59:58.946511+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b5be37df93dc67211e48",
+      "title": "ऊटी में राष्ट्रीय जनजातीय खाद्य महोत्सव के समापन के साथ जनजातीय खाद्य एवं पोषण सुरक्षा पर जोर दिया गया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349207",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-14T05:59:58.946499+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "c27147542fd6dfa17068",
+      "title": "राष्ट्रीय प्राणी उद्यान ने जैव विविधता संरक्षण एवं पर्यावरण जागरुकता को बढ़ावा देने के लिए 25वीं संडे बर्ड वॉक व पशु चिकित्सा आउटरीच कार्यक्रम का आयोजन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349204",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-14T05:59:58.946488+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "1b9f00c12a8560d60d00",
+      "title": "प्रधानमंत्री ने जी-20 नेता शिखर सम्मेलन के अवसर पर ब्रिटेन के प्रधानमंत्री से मुलाकात की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349221",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-14T05:59:58.946475+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "7f1714004179928a0874",
+      "title": "प्रधानमंत्री ने जी-20 नेता शिखर सम्मेलन के दौरान जर्मनी के चांसलर से मुलाकात की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349222",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-14T05:59:58.946460+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "baa2034010bffce05851",
+      "title": "एकलव्य मॉडल आवासीय विद्यालय",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349214",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-14T05:59:58.946424+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "5d91c2e31e7dd8591582",
       "title": "कनाडा के प्रधानमंत्री के साथ जॉइंट प्रेस स्टेटमेंट के दौरान प्रधानमंत्री का प्रेस स्टेटमेंट",
@@ -59,146 +259,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-14T03:49:05.059872+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "95f0138762c2de136421",
-      "title": "भारत के उपराष्ट्रपति, लोकसभा अध्यक्ष और अन्य गणमान्य व्यक्तियों ने संसद हमले के शहीदों को श्रद्धांजलि अर्पित की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349031",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-14T03:49:05.059864+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "533099ac0add2c719da1",
-      "title": "उपराष्ट्रपति, लोक सभा अध्यक्ष एवं अन्य गणमान्य व्यक्तियों ने संसद पर 2001 के आतंकी हमले की 25वीं बरसी पर शहीदों को दी श्रद्धांजलि",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349200",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-14T03:49:05.059857+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "204c877ce03afc54a679",
-      "title": "राष्ट्रीय रैम्प सम्मेलन कल नई दिल्ली में आयोजित होगा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349061",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-14T03:49:05.059850+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "11252a0a218b89308f38",
-      "title": "केंद्रीय राज्य मंत्री डॉ. पेम्मासानी चंद्रशेखर ने मेघालय के ईस्ट खासी हिल्स के मावकडोक गांव में ग्रामीण विकास की पहलों की समीक्षा की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349056",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-14T03:49:05.059842+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "dcf48566680647b5f6ff",
-      "title": "भारत-कनाडा संयुक्त वक्तव्य",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349110",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-14T03:49:05.059834+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "8d584b1c33b4c2492e63",
-      "title": "रक्षा मंत्री और उत्तर प्रदेश के मुख्यमंत्री ने आईआईटी कानपुर में 500 करोड़ रुपये के प्रारंभिक रक्षा निधि के साथ राष्ट्रीय सैन्य ड्रोन प्रौद्योगिकी केंद्र का शुभारंभ किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349082",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-14T03:49:05.059827+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "1c05f68f60671c275010",
-      "title": "सीसीआरएएस ने भुवनेश्वर में 11वें विश्व आयुर्वेद कांग्रेस में एजीएनआइ 4.0 के लिए रुचि अभिव्यक्ति शुरू की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349067",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-14T03:49:05.059819+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "dc55ca75588c21661551",
-      "title": "केन्द्रीय मंत्री श्री अर्जुन राम मेघवाल ने संविधान (107वां संशोधन) अधिनियम, 2026 को राष्ट्रपति की मंजूरी मिलने का स्वागत किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349060",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-14T03:49:05.059810+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "e0acffeca8828c41c5a0",
-      "title": "सीएसआईआर- एनआईएससीपीआर, मैरी क्यूरी एलुमनी एसोसिएशन के इंडिया चैप्टर औरआइएनवाईएएस ने अनुसंधान उत्कृष्टता, वैश्विक गतिशीलता एवं उत्तरदायी विज्ञान विषय पर एक दिवसीय कार्यशाला का आयोजन किया।",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349104",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-14T03:49:05.059802+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "4686db1c954ec387d864",
-      "title": "सीसीआरएएस ने आयुर्वेद में स्नातकोत्तर अनुसंधान को सुदृढ़ करने के लिए एनसीआईएसएम के सहयोग से पीजी-स्टार सत्र 5.0 का शुभारंभ किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349148",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-14T03:49:05.059787+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "042911dfd47ba380fbae",
-      "title": "सीसीआरएएस ने 11वीं विश्व आयुर्वेद कांग्रेस में पंचकर्म, नेत्र क्रियाकल्प और अनुशस्त्र कर्म के लिए मानक संचालन प्रक्रिया जारी की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349144",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-14T03:49:05.059779+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "3cfa3b94e7c82db86133",
-      "title": "केंद्रीय वस्त्र राज्य मंत्री श्री पबित्रा मार्गेरिटा ने राष्ट्रीय हस्तशिल्प सप्ताह के दौरान ‘क्राफ्टेड फॉर द फ्यूचर’ और ‘काशी रिविजिटेड’ का उद्घाटन किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349180",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-14T03:49:05.059769+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "5d762a85e7e866de0019",
-      "title": "भारत ने फरार नशीले पदार्थों के तस्करों को वापस लाकर कानून के सामने खड़ा कर दिया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349140",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-14T03:49:05.059755+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "6c8082ca38075a6bf59b",
-      "title": "प्रधानमंत्री ने श्री काशी विश्वनाथ धाम के लोकार्पण की पांचवीं वर्षगांठ पर देशवासियों को हार्दिक शुभकामनाएं दीं",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349188",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-14T03:49:05.059721+00:00",
       "kind": "automatic"
     },
     {
@@ -2439,66 +2499,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-09T03:27:52.981484+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ba622ec17a70336af84a",
-      "title": "भारत और अमेरिका ने विश्व स्तर पर आयुर्वेद और योग को बढ़ावा देने के लिए साझेदारी मजबूत की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347201",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-09T01:31:43.459174+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "9e1546b852383791efe7",
-      "title": "यूके के संसदीय प्रतिनिधिमंडल ने भारत के उपराष्ट्रपति और राज्यसभा के सभापति से मुलाकात की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347248",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-09T01:31:43.459163+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "867b7ad3fabbce1b58ed",
-      "title": "डिजिटल युद्ध की तैयारियों में सीएसआईआर-सीएसआईओ की स्वदेशी एंटी-ड्रोन और सेंसर प्रौद्योगिकियां महत्वपूर्ण योगदान दे रही हैं – डॉ. जितेंद्र सिंह",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347233",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-09T01:31:43.459152+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "19d56475ac07d9e77f9a",
-      "title": "पीएम-वाणी के छह वर्ष",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347240",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-09T01:31:43.459140+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "f5c3a4a07dfd697d46b7",
-      "title": "यूआईडीएआई ने आधार वेरिफिएबल क्रेडेंशियल्स के माध्यम से व्यापक स्तर पर उपयोगी जन-केंद्रित समाधान विकसित करने के लिए स्टार्टअप, उद्यमों और नवोन्मेषकों को आमंत्रित किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347030",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-08T15:17:38.911791+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "061981d8d507ebcca339",
-      "title": "डिजिटल इंडिया भाषिणी डिवीजन ने बीमा क्षेत्र में आवाज़ आधारित बहुभाषी एआई को बढ़ावा देने और भाषाई पहुंच बढ़ाने के लिए भारतीय जीवन बीमा निगम (एलआईसी) के साथ समझौता ज्ञापन पर हस्ताक्षर किए",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347038",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-08T15:17:38.911781+00:00",
       "kind": "automatic"
     }
   ],
