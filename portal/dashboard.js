@@ -107,7 +107,7 @@ window.initPortalModules = async function(user){
   async function serviceView(){
     const {data:catalogData,error:catalogError}=await client.from('portal_service_catalog').select('service_name,category,price').eq('active',true).order('category').order('service_name');
     if(catalogError){panel.innerHTML='<section class="module-panel"><h3>सेवा सूची</h3><p class="module-message">सेवा सूची लोड नहीं हुई। एडमिन से catalog SQL सेटअप करवाएँ।</p></section>';return;}
-    const allServices=(catalogData||[]).filter(x=>!/(new\\s*pan|pan card|pan आवेदन|नया पैन)/i.test(x.service_name)).map(x=>({name:x.service_name,price:Number(x.price),category:x.category}));
+    const allServices=(catalogData||[]).filter(x=>!/(new\s*pan|pan card|pan आवेदन|नया पैन)/i.test(x.service_name)).map(x=>({name:x.service_name,price:Number(x.price),category:x.category}));
     panel.innerHTML=`<section class="module-panel"><h3>सभी सेवाएँ और रेट</h3><p class="muted">हर सेवा का शुरुआती सर्विस चार्ज नीचे दिया गया है। सरकारी/थर्ड-पार्टी फीस, यदि लागू हो, तो अलग से बताई जाएगी। अंतिम भुगतान से पहले कुल राशि दिखाई जाएगी।</p>
       <input id="serviceSearch" type="search" placeholder="सेवा खोजें — PAN, Farmer, Voter, Print...">
       <div id="serviceCatalogCards" class="module-grid"></div>
@@ -252,7 +252,57 @@ window.initPortalModules = async function(user){
     const prints=(po.data||[]).map(x=>'<div class="module-row"><b>'+esc(x.item_type)+'</b> • '+esc(x.order_number)+'<br><span class="muted">ग्राहक ID: '+esc(x.user_id)+' • मात्रा: '+esc(x.quantity)+' • '+esc(new Date(x.created_at).toLocaleString('hi-IN'))+'</span><br>'+esc(x.details||'कोई अतिरिक्त विवरण नहीं')+'<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:9px"><select data-admin-status="print" data-id="'+esc(x.id)+'">'+options.replace('value="'+x.status+'"','value="'+x.status+'" selected')+'</select><button class="action-btn" data-save-status="print" data-id="'+esc(x.id)+'">स्थिति सेव करें</button></div></div>').join('')||'<p class="muted">कोई प्रिंट ऑर्डर नहीं है।</p>';
     const wallets=(wa.data||[]).map(x=>'<div class="module-row"><b>ग्राहक वॉलेट</b> • '+esc(x.status==='active'?'सक्रिय':x.status==='frozen'?'फ्रीज़':'लंबित')+'<br><span class="muted">ग्राहक ID: '+esc(x.user_id)+' • करेंसी: '+esc(x.currency)+'</span><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:9px"><select data-wallet-status data-user="'+esc(x.user_id)+'"><option value="pending" '+(x.status==='pending'?'selected':'')+'>लंबित रखें</option><option value="active" '+(x.status==='active'?'selected':'')+'>वॉलेट सक्रिय करें</option><option value="frozen" '+(x.status==='frozen'?'selected':'')+'>वॉलेट फ्रीज़ करें</option></select><button class="action-btn" data-save-wallet="'+esc(x.user_id)+'">वॉलेट स्थिति सेव करें</button></div></div>').join('')||'<p class="muted">कोई वॉलेट रिकॉर्ड नहीं मिला।</p>';
     const catalog=(cat.data||[]).map(x=>'<div class="module-row"><b>'+esc(x.service_name)+'</b> <span class="muted">('+esc(x.category)+')</span><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px"><label>रेट ₹ <input type="number" min="0" max="100000" step="1" data-catalog-price="'+esc(x.id)+'" value="'+Number(x.price)+'" style="width:100px"></label><label><input type="checkbox" data-catalog-active="'+esc(x.id)+'" '+(x.active?'checked':'')+'> सेवा चालू</label><button class="action-btn" data-save-catalog="'+esc(x.id)+'">रेट सेव करें</button></div></div>').join('')||'<p class="muted">सेवा सूची खाली है।</p>';
+
+    const {data:panRows,error:panError}=await client.from('portal_pan_applications').select('id,tracking_id,user_id,applicant_name,form_data,document_paths,status,admin_note,acknowledgement_no,receipt_path,created_at').order('created_at',{ascending:false}).limit(100);
+    let panCards='';
+    if(panError){panCards='<p class="module-message">PAN आवेदन लोड नहीं हुए: '+esc(panError.message)+'</p>';}
+    else if(panRows?.length){
+      panCards=(await Promise.all(panRows.map(async a=>{
+        const docLinks=await Promise.all(Object.entries(a.document_paths||{}).map(async ([key,path])=>{
+          const {data}=await client.storage.from('portal-pan-private').createSignedUrl(path,600);
+          return data?.signedUrl?'<a href="'+esc(data.signedUrl)+'" target="_blank" rel="noopener">'+esc(key)+' दस्तावेज़</a>':'';
+        }));
+        const fd=a.form_data||{};
+        return '<article class="module-row"><b>'+esc(a.tracking_id)+' — '+esc(a.applicant_name)+'</b><br><span class="muted">ग्राहक UID: '+esc(a.user_id)+' • '+esc(new Date(a.created_at).toLocaleString('hi-IN'))+'</span>'+
+          '<details style="margin-top:8px"><summary>Form 93 विवरण और दस्तावेज़ देखें</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere">'+esc(JSON.stringify(fd,null,2))+'</pre><div>'+docLinks.filter(Boolean).join(' • ')+'</div></details>'+
+          '<label>आवेदन स्थिति</label><select data-pan-status="'+esc(a.id)+'"><option value="received" '+(a.status==='received'?'selected':'')+'>प्राप्त</option><option value="under_review" '+(a.status==='under_review'?'selected':'')+'>जाँच जारी</option><option value="submitted" '+(a.status==='submitted'?'selected':'')+'>सेवा प्रदाता को भेजा</option><option value="completed" '+(a.status==='completed'?'selected':'')+'>पूरा</option><option value="rejected" '+(a.status==='rejected'?'selected':'')+'>अस्वीकृत</option></select>'+
+          '<label>Acknowledgement नंबर</label><input data-pan-ack="'+esc(a.id)+'" value="'+esc(a.acknowledgement_no||'')+'" maxlength="100">'+
+          '<label>ग्राहक के लिए नोट</label><textarea data-pan-note="'+esc(a.id)+'" rows="2">'+esc(a.admin_note||'')+'</textarea>'+
+          '<label>रसीद / Acknowledgement PDF या फोटो अपलोड</label><input type="file" data-pan-receipt="'+esc(a.id)+'" accept="application/pdf,image/jpeg,image/png">'+
+          '<button type="button" class="action-btn" data-pan-save="'+esc(a.id)+'">स्थिति / नोट / रसीद सेव करें</button>'+
+          (a.receipt_path?'<p>पहले की रसीद अपलोड है। ग्राहक इसे अपने PAN आवेदन में देख सकता है।</p>':'')+'</article>';
+      }))).join('');
+    } else panCards='<p class="muted">अभी कोई Form 93 आवेदन नहीं आया है।</p>';
+
     box.innerHTML='<h3>सेवा रेट प्रबंधन</h3><p class="muted">यहाँ से प्रत्येक सेवा का रेट बदलें या सेवा चालू/बंद करें।</p><div class="module-list">'+catalog+'</div><h3 style="margin-top:22px">वॉलेट प्रबंधन</h3><p class="muted">यह बदलाव केवल सुरक्षित एडमिन RPC से होगा।</p><div class="module-list">'+wallets+'</div><h3 style="margin-top:22px">CSC सेवा अनुरोध</h3><div class="module-list">'+services+'</div><h3 style="margin-top:22px">प्रिंट ऑर्डर</h3><div class="module-list">'+prints+'</div><p class="module-message" id="adminMsg"></p>';
+
+    box.querySelectorAll('[data-pan-save]').forEach(btn=>btn.addEventListener('click',async()=>{
+      const id=btn.dataset.panSave, msg=document.getElementById('adminMsg');
+      const status=box.querySelector('[data-pan-status="'+id+'"]').value;
+      const ack=box.querySelector('[data-pan-ack="'+id+'"]').value.trim();
+      const note=box.querySelector('[data-pan-note="'+id+'"]').value.trim();
+      const file=box.querySelector('[data-pan-receipt="'+id+'"]').files[0];
+      btn.disabled=true;msg.textContent='PAN आवेदन अपडेट हो रहा है...';
+      try{
+        const patch={status,acknowledgement_no:ack,admin_note:note,updated_at:new Date().toISOString()};
+        if(file){
+          if(file.size>5242880)throw new Error('रसीद फाइल 5 MB से कम होनी चाहिए।');
+          if(!['application/pdf','image/jpeg','image/png'].includes(file.type))throw new Error('रसीद PDF, JPG या PNG होनी चाहिए।');
+          const app=panRows.find(x=>x.id===id);
+          const ext=file.type==='application/pdf'?'pdf':file.type==='image/png'?'png':'jpg';
+          const path=app.user_id+'/'+app.id+'/receipt-'+Date.now()+'.'+ext;
+          const {error:upErr}=await client.storage.from('portal-pan-private').upload(path,file,{contentType:file.type,upsert:false});
+          if(upErr)throw upErr;
+          patch.receipt_path=path;
+        }
+        const {error}=await client.from('portal_pan_applications').update(patch).eq('id',id);
+        if(error)throw error;
+        msg.textContent='PAN आवेदन अपडेट हो गया। ग्राहक अपने पैनल में स्थिति और रसीद देख सकेगा।';
+        await adminView();
+      }catch(err){msg.textContent='अपडेट नहीं हुआ: '+(err.message||'त्रुटि');}
+      finally{btn.disabled=false;}
+    }));
+
     box.querySelectorAll('[data-save-catalog]').forEach(btn=>btn.addEventListener('click',async()=>{
       const id=btn.dataset.saveCatalog, priceInput=box.querySelector('input[data-catalog-price="'+id+'"]'), activeInput=box.querySelector('input[data-catalog-active="'+id+'"]'), msg=document.getElementById('adminMsg');
       const price=Number(priceInput.value);if(!Number.isFinite(price)||price<0||price>100000){msg.textContent='कृपया सही रेट भरें।';return;}
