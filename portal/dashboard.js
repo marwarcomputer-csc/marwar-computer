@@ -257,13 +257,21 @@ window.initPortalModules = async function(user){
     if(panError){panCards='<p class="module-message">PAN आवेदन लोड नहीं हुए: '+esc(panError.message)+'</p>';}
     else if(panRows?.length){
       panCards=(await Promise.all(panRows.map(async a=>{
-        const docLinks=await Promise.all(Object.entries(a.document_paths||{}).map(async ([key,path])=>{
+        const docLabels={poi:'पहचान प्रमाण (POI)',poa:'पता प्रमाण (POA)',dob_proof:'जन्मतिथि प्रमाण',photo:'आवेदक का फोटो',signature:'हस्ताक्षर'};
+        const docItems=await Promise.all(Object.entries(a.document_paths||{}).map(async ([key,path])=>{
           const {data}=await client.storage.from('portal-pan-private').createSignedUrl(path,600);
-          return data?.signedUrl?'<a href="'+esc(data.signedUrl)+'" target="_blank" rel="noopener">'+esc(key)+' दस्तावेज़</a>':'';
+          if(!data?.signedUrl)return '<p class="muted">'+esc(docLabels[key]||key)+': फाइल लिंक उपलब्ध नहीं है</p>';
+          const label=docLabels[key]||key;
+          const isImage=/\\.(jpg|jpeg|png)$/i.test(path);
+          const preview=(key==='photo'||key==='signature')&&isImage?'<br><img src="'+esc(data.signedUrl)+'" alt="'+esc(label)+'" style="display:block;max-width:180px;max-height:180px;object-fit:contain;border:1px solid #ccc;border-radius:6px;margin-top:6px">':'';
+          return '<div style="padding:8px 0;border-bottom:1px solid #ddd"><a href="'+esc(data.signedUrl)+'" target="_blank" rel="noopener">'+esc(label)+' — खोलें / डाउनलोड करें</a>'+preview+'</div>';
         }));
         const fd=a.form_data||{};
+        const fieldLabels={first_name:'पहला नाम',middle_name:'मध्य नाम',last_name:'अंतिम नाम',aadhaar_name:'आधार के अनुसार नाम',gender:'लिंग',dob:'जन्मतिथि',aadhaar:'आधार नंबर',mobile:'मोबाइल नंबर',email:'ईमेल',residential_status:'आवासीय स्थिति',res_flat:'मकान / फ्लैट',res_street:'सड़क / गली',res_post_office:'डाकघर',res_locality:'क्षेत्र / मोहल्ला',res_district:'जिला',res_state:'राज्य',res_country:'देश',res_pin:'पिन कोड',income_sources:'आय का स्रोत',single_parent:'एकल अभिभावक',father_first:'पिता का पहला नाम',father_middle:'पिता का मध्य नाम',father_last:'पिता का अंतिम नाम',mother_first:'माता का पहला नाम',mother_middle:'माता का मध्य नाम',mother_last:'माता का अंतिम नाम',parent_print:'PAN पर छपने वाला अभिभावक',ao_area:'AO Area Code',ao_type:'AO Type',ao_range:'AO Range Code',ao_number:'AO Number',ra_name:'प्रतिनिधि का नाम',ra_id:'प्रतिनिधि PAN / Aadhaar',ra_address:'प्रतिनिधि का पता',ra_mobile:'प्रतिनिधि मोबाइल',ra_email:'प्रतिनिधि ईमेल',communication_address:'पत्राचार का पता',declaration:'घोषणा'};
+        const fieldRows=Object.entries(fd).filter(([k,v])=>v!==''&&v!==null&&v!==undefined).map(([k,v])=>'<div style="padding:7px 0;border-bottom:1px solid #e5e5e5"><b>'+esc(fieldLabels[k]||k)+'</b><br>'+esc(Array.isArray(v)?v.join(', '):(k==='declaration'?'स्वीकार किया':String(v)))+'</div>').join('');
         return '<article class="module-row"><b>'+esc(a.tracking_id)+' — '+esc(a.applicant_name)+'</b><br><span class="muted">ग्राहक UID: '+esc(a.user_id)+' • '+esc(new Date(a.created_at).toLocaleString('hi-IN'))+'</span>'+
-          '<details style="margin-top:8px"><summary>Form 93 विवरण और दस्तावेज़ देखें</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere">'+esc(JSON.stringify(fd,null,2))+'</pre><div>'+docLinks.filter(Boolean).join(' • ')+'</div></details>'+
+          '<details style="margin-top:8px"><summary>पूरा Form 93 आवेदन — साफ़ विवरण में देखें</summary><div style="margin-top:10px">'+fieldRows+'</div></details>'+
+          '<h4 style="margin:12px 0 4px">संलग्न दस्तावेज़ / फोटो / हस्ताक्षर</h4><div>'+(docItems.length?docItems.join(''):'<p class="muted">कोई दस्तावेज़ अपलोड नहीं मिला।</p>')+'</div>'+
           '<label>आवेदन स्थिति</label><select data-pan-status="'+esc(a.id)+'"><option value="received" '+(a.status==='received'?'selected':'')+'>प्राप्त</option><option value="under_review" '+(a.status==='under_review'?'selected':'')+'>जाँच जारी</option><option value="submitted" '+(a.status==='submitted'?'selected':'')+'>सेवा प्रदाता को भेजा</option><option value="completed" '+(a.status==='completed'?'selected':'')+'>पूरा</option><option value="rejected" '+(a.status==='rejected'?'selected':'')+'>अस्वीकृत</option></select>'+
           '<label>Acknowledgement नंबर</label><input data-pan-ack="'+esc(a.id)+'" value="'+esc(a.acknowledgement_no||'')+'" maxlength="100">'+
           '<label>ग्राहक के लिए नोट</label><textarea data-pan-note="'+esc(a.id)+'" rows="2">'+esc(a.admin_note||'')+'</textarea>'+
