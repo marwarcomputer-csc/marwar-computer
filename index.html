@@ -15,6 +15,10 @@
 .headline{padding:10px 0 6px;text-align:center;color:#153a86;font-family:Georgia,serif;font-size:18px;font-weight:bold}.welcome{text-align:center;color:#bd3030;font-size:12px;font-weight:700;padding:7px 0}.welcome a{color:#125aa1}.social{text-align:center;color:#143d83;font-size:12px;font-weight:700;padding:7px 0 12px}.social a{color:#143d83}
 .ticker{border-top:1px solid #e5e9ef;border-bottom:1px solid #e5e9ef;padding:10px 0;overflow:hidden;color:#092d76;font-weight:700;white-space:nowrap}.ticker strong{color:#c02035;margin-right:10px}.ticker-track{display:inline-block;min-width:100%;animation:scroll 48s linear infinite}.ticker:hover .ticker-track{animation-play-state:paused}@keyframes scroll{from{transform:translateX(100%)}to{transform:translateX(-100%)}}
 .discover{margin:18px 0 26px;border:1px solid #dfe5ec;border-radius:3px;overflow:hidden}.discover-title{background:#e8f0fb;color:#31445b;padding:9px 14px;font-weight:700}.discover a{display:block;padding:10px 14px;border-top:1px solid #e9edf2;background:#fff;color:#4d5968}.discover a:after{content:'›';float:right;font-size:20px;color:#8b96a4}.discover a:hover{background:#f5f9ff;color:#135b9b}
+.main-hub{margin:20px 0 26px;padding:20px;background:linear-gradient(135deg,#eef5fc,#f8fbff);border:1px solid #d8e4f1;border-radius:14px}
+.hub-heading{text-align:center;margin:0 auto 16px}.hub-heading>span{font-size:10px;letter-spacing:1.4px;font-weight:800;color:#16834a}.hub-heading h2{margin:5px 0;color:#123b67;font-size:clamp(20px,3vw,27px)}.hub-heading p{margin:0;color:#687487;font-size:13px}
+.hub-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.hub-card{display:flex;gap:13px;align-items:flex-start;background:#fff;border:1px solid #dce3eb;border-radius:11px;padding:16px;min-width:0}.hub-icon{width:42px;height:42px;flex:0 0 42px;border-radius:10px;background:#eaf2fb;display:grid;place-items:center;font-size:22px}.hub-card h3{margin:0 0 5px;color:#123b67;font-size:16px}.hub-card p{margin:0 0 10px;color:#687487;font-size:12px;line-height:1.55}.hub-card a{display:inline-block;color:#1769aa;font-weight:800;font-size:12px;text-decoration:underline}.hub-service .hub-icon{background:#e8f6ee}
+@media(max-width:560px){.main-hub{padding:15px 12px}.hub-cards{grid-template-columns:1fr}.hub-card{padding:13px}.hub-card h3{font-size:15px}}
 .quick{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:26px 4px 18px}.quick a{min-height:48px;display:flex;align-items:center;justify-content:center;text-align:center;padding:7px 5px;color:#fff;font-size:12px;font-weight:800;border:2px solid #e5e9ef;line-height:1.25}.q1{background:#667d08}.q2{background:#173b9b}.q3{background:#e65b08}.q4{background:#a51d1d}.q5{background:#e3341c}.q6{background:#08753a}.q7{background:#c3229c}.q8{background:#2576d4}
 .columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 4px 28px;align-items:start}.column{border:2px solid #e4b66a;min-width:0;background:#fff}.column h2{margin:0;background:#a51e3d;color:#fff;text-align:center;font-size:17px;padding:5px 4px}.column ul{padding:7px 13px 10px 22px;margin:0}.column li{padding:4px 0 8px;color:#081e58;font-size:13px;line-height:1.35}.column li a{color:#001e72;text-decoration:underline}.column li a:hover{color:#c02035}
 .extra{background:#f5f7fa;padding:22px 0 32px;margin-top:20px}.section-title{text-align:center;color:#173b65;font-size:22px;margin:0 0 14px}.portal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.portal-card{background:white;border:1px solid var(--line);padding:14px;border-radius:5px}.portal-card h3{font-size:15px;margin:0 0 5px;color:#123b67}.portal-card p{font-size:12px;color:var(--muted);margin:0 0 9px}.portal-card a{font-weight:700;color:#145b9a;font-size:12px}
@@ -31,7 +35,7 @@
   </div></div>
   <div class="navbar"><nav class="wrap nav" aria-label="Main navigation">
     <a href="index.html">होम / Home</a><a href="#latest-job">Latest Job</a><a href="#admit-card">Admit Card</a><a href="#results">Results</a><a href="#admission">Admission</a><a href="#scholarship">Scholarship</a><a href="updates.html">News & Schemes</a><a href="admin.html">Admin Login</a><a href="#more">More⌄</a>
-      <a href="#service-request">सेवा अनुरोध / Request Service</a><a href="customer-services.html">Customer Dashboard</a><a href="customer-services.html">Customer Application / आवेदन करें</a>
+      <a href="#service-request">सेवा अनुरोध / Request Service</a><a href="customer-services.html">Customer Dashboard</a><a href="customer-services.html">Customer Application / आवेदन करें</a><a href="portal/index.html">CSC Services Hub / सेवा पोर्टल</a>
   </nav></div>
 </header>
 <main class="wrap">
@@ -39,6 +43,14 @@
   <div class="welcome">Welcome to Marwar Computer E-mitra & CSC | आपका अपना डिजिटल सेवा एवं सरकारी सूचना पोर्टल</div>
   <div class="social"><a href="updates.html">Latest Government Updates</a> || <a href="https://wa.me/918209468490" target="_blank" rel="noopener">WhatsApp सहायता</a> || <a href="tel:+918209468490">Contact Centre</a></div>
   <div class="ticker" aria-label="Latest updates"><div class="ticker-track" id="ticker"><strong>ताज़ा अपडेट / LATEST UPDATES:</strong> सरकारी नौकरी, परीक्षा परिणाम, एडमिट कार्ड और योजनाओं की जानकारी के लिए आधिकारिक वेबसाइट देखें।</div></div>
+
+  <section class="main-hub" aria-label="Marwar Computer main hub">
+    <div class="hub-heading"><span>MARWAR COMPUTER • ONE DIGITAL HUB</span><h2>मारवाड़ कम्प्यूटर – आपका डिजिटल हब</h2><p>सरकारी जानकारी, ई-मित्र/CSC सेवाएँ और ग्राहक पोर्टल अब एक ही जगह से खोलें।</p></div>
+    <div class="hub-cards">
+      <article class="hub-card hub-info"><div class="hub-icon">🌐</div><div><h3>Official Website / आधिकारिक वेबसाइट</h3><p>सरकारी नौकरी, रिजल्ट, एडमिट कार्ड, प्रवेश, छात्रवृत्ति और सरकारी योजनाओं की जानकारी।</p><a href="#latest-job">वेबसाइट की जानकारी देखें ↓</a></div></article>
+      <article class="hub-card hub-service"><div class="hub-icon">🖥️</div><div><h3>CSC Services Portal / सेवा पोर्टल</h3><p>ग्राहक और सेवा पार्टनर लॉगिन, सेवा अनुरोध, वॉलेट और प्रिंट पोर्टल सुविधाएँ।</p><a href="portal/index.html">सेवा पोर्टल खोलें ↗</a></div></article>
+    </div>
+  </section>
 
   <div class="discover">
     <div class="discover-title">Discover more / उपयोगी लिंक</div>
