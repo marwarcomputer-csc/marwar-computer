@@ -274,7 +274,7 @@ window.initPortalModules = async function(user){
       }))).join('');
     } else panCards='<p class="muted">अभी कोई Form 93 आवेदन नहीं आया है।</p>';
 
-    box.innerHTML='<h3>सेवा रेट प्रबंधन</h3><p class="muted">यहाँ से प्रत्येक सेवा का रेट बदलें या सेवा चालू/बंद करें।</p><div class="module-list">'+catalog+'</div><h3 style="margin-top:22px">वॉलेट प्रबंधन</h3><p class="muted">यह बदलाव केवल सुरक्षित एडमिन RPC से होगा।</p><div class="module-list">'+wallets+'</div><h3 style="margin-top:22px">CSC सेवा अनुरोध</h3><div class="module-list">'+services+'</div><h3 style="margin-top:22px">प्रिंट ऑर्डर</h3><div class="module-list">'+prints+'</div><p class="module-message" id="adminMsg"></p>';
+    box.innerHTML='<h3>सेवा रेट प्रबंधन</h3><p class="muted">यहाँ से प्रत्येक सेवा का रेट बदलें या सेवा चालू/बंद करें।</p><div class="module-list">'+catalog+'</div><h3 style="margin-top:22px">वॉलेट प्रबंधन</h3><p class="muted">यह बदलाव केवल सुरक्षित एडमिन RPC से होगा।</p><div class="module-list">'+wallets+'</div><h3 style="margin-top:22px">CSC सेवा अनुरोध</h3><div class="module-list">'+services+'</div><h3 style="margin-top:22px">PAN Form 93 आवेदन</h3><div class="module-list">'+panCards+'</div><h3 style="margin-top:22px">प्रिंट ऑर्डर</h3><div class="module-list">'+prints+'</div><p class="module-message" id="adminMsg"></p>';
 
     box.querySelectorAll('[data-pan-save]').forEach(btn=>btn.addEventListener('click',async()=>{
       const id=btn.dataset.panSave, msg=document.getElementById('adminMsg');
