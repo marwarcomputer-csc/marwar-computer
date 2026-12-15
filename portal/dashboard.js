@@ -199,18 +199,17 @@ window.initPortalModules = async function(user){
       for(const k of files){const file=fd.get(k);if(file.size>5242880){msg.textContent='हर फाइल 5 MB से कम होनी चाहिए।';return;}if(!['image/jpeg','image/png','application/pdf'].includes(file.type)){msg.textContent='फाइल का प्रकार सही नहीं है।';return;}}
       btn.disabled=true;msg.textContent='आवेदन सुरक्षित रूप से जमा हो रहा है...';
       try{
-        const {data:created,error}=await client.from('portal_pan_applications').insert({user_id:user.id,applicant_name:applicant,form_data:obj}).select('id,tracking_id').single();
-        if(error)throw error;
+        const appId=crypto.randomUUID();
         const paths={};
         for(const key of files){
           const file=fd.get(key),ext=(file.name.split('.').pop()||'file').toLowerCase().replace(/[^a-z0-9]/g,'').slice(0,8);
-          const path=user.id+'/'+created.id+'/'+key+'-'+Date.now()+'.'+ext;
+          const path=user.id+'/'+appId+'/'+key+'-'+Date.now()+'.'+ext;
           const {error:upErr}=await client.storage.from('portal-pan-private').upload(path,file,{contentType:file.type,upsert:false});
           if(upErr)throw upErr;
           paths[key]=path;
         }
-        const {error:upRowErr}=await client.from('portal_pan_applications').update({document_paths:paths}).eq('id',created.id);
-        if(upRowErr)throw upRowErr;
+        const {data:created,error}=await client.from('portal_pan_applications').insert({id:appId,user_id:user.id,applicant_name:applicant,form_data:obj,document_paths:paths}).select('id,tracking_id').single();
+        if(error)throw error;
         msg.textContent='आवेदन सफलतापूर्वक जमा हो गया। ट्रैकिंग नंबर: '+created.tracking_id+'। सर्विस चार्ज ₹200। ऑनलाइन भुगतान नहीं लिया गया है।';
         form.reset();setTimeout(()=>panView(),1200);
       }catch(err){console.error(err);msg.textContent='आवेदन जमा नहीं हुआ: '+(err.message||'कृपया पुनः प्रयास करें।');}
