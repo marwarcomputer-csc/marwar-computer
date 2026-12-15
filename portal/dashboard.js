@@ -47,6 +47,7 @@ window.initPortalModules = async function(user){
       <div class="module-card"><h3>मेरा वॉलेट</h3><p>वॉलेट की उपलब्ध स्थिति और दर्ज लेन-देन देखें।</p><button type="button" data-open="wallet">वॉलेट खोलें</button></div>
       <div class="module-card"><h3>नया PAN कार्ड (Form 93)</h3><p>भारतीय नागरिक के नए PAN आवेदन का फॉर्म भरें और दस्तावेज़ जमा करें।</p><button type="button" data-open="pan">PAN Form 93 खोलें</button></div><div class="module-card"><h3>सेवा अनुरोध</h3><p>अन्य CSC सेवाओं के लिए अनुरोध भेजें और स्थिति देखें।</p><button type="button" data-open="service">सेवा अनुरोध खोलें</button></div>
       <div class="module-card"><h3>प्रिंट ऑर्डर</h3><p>PVC कार्ड, Farmer ID और अन्य प्रिंट के ऑर्डर भेजें।</p><button type="button" data-open="print">प्रिंट ऑर्डर खोलें</button></div>
+      <div class="module-card"><h3>खसरा / जमाबंदी / खेत का नक्शा</h3><p>अपनी जमीन की नकल या नक्शा प्राप्त करने के लिए आगे बढ़ें।</p><button type="button" data-open="land-record">नकल / नक्शा खोलें</button></div>
     </div>
     ${isAdmin?'<section class="module-panel"><h3>एडमिन पैनल</h3><p class="muted">यह सुविधा केवल अधिकृत एडमिन के लिए है।</p><button type="button" class="action-btn" id="openAdminPanel">एडमिन पैनल खोलें</button></section>':''}
     <div id="moduleContent" aria-live="polite"></div>
@@ -160,6 +161,45 @@ window.initPortalModules = async function(user){
     box.innerHTML=data?.length?data.map(x=>`<div class="module-row"><b>${esc(x.service_name)}</b> <span class="status-pill">${esc(statusText(x.status))}</span><br><span class="muted">ट्रैकिंग: ${esc(x.tracking_id)} • ${esc(new Date(x.created_at).toLocaleDateString('hi-IN'))}</span><br>${esc(x.details)}</div>`).join(''):'<p class="muted">अभी कोई सेवा अनुरोध नहीं है।</p>';
   }
 
+  function landRecordView(){
+    panel.innerHTML=`<section class="module-panel"><h3>खसरा / जमाबंदी / खेत का नक्शा</h3><p class="muted">अपनी जरूरत की जमीन संबंधी सेवा चुनें और जानकारी भरें।</p>
+      <form id="landRecordForm">
+        <label>सेवा चुनें *</label>
+        <select name="land_service" required>
+          <option value="">चुनें</option>
+          <option value="खसरा नकल">खसरा नकल — ₹60</option>
+          <option value="जमाबंदी नकल">जमाबंदी नकल — ₹60</option>
+          <option value="खेत का नक्शा">खेत का नक्शा — ₹60</option>
+        </select>
+        <label>आवेदक का नाम</label><input name="applicant_name" maxlength="120" placeholder="अपना नाम लिखें">
+        <label>खाता / खसरा नंबर *</label><input name="khasra_number" required maxlength="80" placeholder="खाता या खसरा नंबर लिखें">
+        <label>गाँव *</label><input name="village" required maxlength="120" placeholder="गाँव का नाम लिखें">
+        <button class="action-btn" type="submit">आगे बढ़ें</button>
+      </form>
+      <p class="muted">अगली विंडो में ₹60 भुगतान दिखेगा।</p>
+    </section>`;
+    const form=document.getElementById('landRecordForm');
+    form.addEventListener('submit',e=>{
+      e.preventDefault();
+      const fd=new FormData(form);
+      const service=String(fd.get('land_service')||'');
+      const applicant=String(fd.get('applicant_name')||'').trim();
+      const khasra=String(fd.get('khasra_number')||'').trim();
+      const village=String(fd.get('village')||'').trim();
+      panel.innerHTML=`<section class="module-panel"><h3>भुगतान विवरण</h3>
+        <p><b>सेवा:</b> ${esc(service)}</p>
+        <p><b>नाम:</b> ${esc(applicant||'नहीं दिया गया')}</p>
+        <p><b>खाता / खसरा नंबर:</b> ${esc(khasra)}</p>
+        <p><b>गाँव:</b> ${esc(village)}</p>
+        <div class="module-row" style="margin:14px 0;text-align:center"><div class="muted">कुल राशि</div><div style="font-size:30px;font-weight:700">₹60</div></div>
+        <button class="action-btn" type="button" disabled>ऑनलाइन भुगतान जल्द शुरू होगा</button>
+        <p class="module-message" role="status">Razorpay अकाउंट की मंजूरी लंबित है। भुगतान सुविधा सक्रिय होने के बाद सफल भुगतान पर अपना खाता राजस्थान की वेबसाइट खुलेगी। अभी कोई राशि जमा न करें।</p>
+        <button type="button" class="action-btn" id="landBackBtn">वापस जाएँ</button>
+      </section>`;
+      document.getElementById('landBackBtn').addEventListener('click',landRecordView);
+    });
+  }
+
   async function panStatusView(){
     panel.innerHTML='<section class="module-panel"><h3>मेरे PAN आवेदन की स्थिति</h3><p class="muted">यहाँ आपके Form 93 आवेदन की वर्तमान स्थिति और रसीद दिखाई देगी।</p><div id="panStatusList">आवेदन की स्थिति लोड हो रही है...</div></section>';
     const list=document.getElementById('panStatusList');
@@ -244,7 +284,7 @@ window.initPortalModules = async function(user){
     if(error){box.textContent='ऑर्डर लोड नहीं हुए: '+error.message;return;}
     box.innerHTML=data?.length?data.map(x=>`<div class="module-row"><b>${esc(x.item_type)}</b> <span class="status-pill">${esc(statusText(x.status))}</span><br><span class="muted">ऑर्डर: ${esc(x.order_number)} • मात्रा: ${esc(x.quantity)} • ${esc(new Date(x.created_at).toLocaleDateString('hi-IN'))}</span><br>${esc(x.details||'कोई अतिरिक्त विवरण नहीं')}</div>`).join(''):'<p class="muted">अभी कोई प्रिंट ऑर्डर नहीं है।</p>';
   }
-  root.querySelectorAll('[data-open]').forEach(btn=>btn.addEventListener('click',()=>{const key=btn.dataset.open;if(key==='wallet')walletView();if(key==='service')serviceView();if(key==='pan')panView();if(key==='pan-status')panStatusView();if(key==='print')printView();}));
+  root.querySelectorAll('[data-open]').forEach(btn=>btn.addEventListener('click',()=>{const key=btn.dataset.open;if(key==='wallet')walletView();if(key==='service')serviceView();if(key==='pan')panView();if(key==='pan-status')panStatusView();if(key==='print')printView();if(key==='land-record')landRecordView();}));
   if(isAdmin){
     document.getElementById('openAdminPanel')?.addEventListener('click',adminView);
   }
