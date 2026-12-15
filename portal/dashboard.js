@@ -39,7 +39,7 @@ window.initPortalModules = async function(user){
     <div class="panel" style="margin-top:16px"><h2>मेरा अकाउंट</h2><p class="muted">${esc(name)} • ${role} • ${approval}</p></div>
     <div class="module-grid">
       <div class="module-card"><h3>मेरा वॉलेट</h3><p>वॉलेट की उपलब्ध स्थिति और दर्ज लेन-देन देखें।</p><button type="button" data-open="wallet">वॉलेट खोलें</button></div>
-      <div class="module-card"><h3>सेवा अनुरोध</h3><p>CSC सेवा के लिए नया अनुरोध भेजें और उसकी स्थिति देखें।</p><button type="button" data-open="service">सेवा अनुरोध खोलें</button></div>
+      <div class="module-card"><h3>नया PAN कार्ड (Form 93)</h3><p>भारतीय नागरिक के नए PAN आवेदन का फॉर्म भरें और दस्तावेज़ जमा करें।</p><button type="button" data-open="pan">PAN Form 93 खोलें</button></div><div class="module-card"><h3>सेवा अनुरोध</h3><p>अन्य CSC सेवाओं के लिए अनुरोध भेजें और स्थिति देखें।</p><button type="button" data-open="service">सेवा अनुरोध खोलें</button></div>
       <div class="module-card"><h3>प्रिंट ऑर्डर</h3><p>PVC कार्ड, Farmer ID और अन्य प्रिंट के ऑर्डर भेजें।</p><button type="button" data-open="print">प्रिंट ऑर्डर खोलें</button></div>
     </div>
     ${isAdmin?'<section class="module-panel"><h3>एडमिन पैनल</h3><p class="muted">यह सुविधा केवल अधिकृत एडमिन के लिए है।</p><button type="button" class="action-btn" id="openAdminPanel">एडमिन पैनल खोलें</button></section>':''}
@@ -107,7 +107,7 @@ window.initPortalModules = async function(user){
   async function serviceView(){
     const {data:catalogData,error:catalogError}=await client.from('portal_service_catalog').select('service_name,category,price').eq('active',true).order('category').order('service_name');
     if(catalogError){panel.innerHTML='<section class="module-panel"><h3>सेवा सूची</h3><p class="module-message">सेवा सूची लोड नहीं हुई। एडमिन से catalog SQL सेटअप करवाएँ।</p></section>';return;}
-    const allServices=(catalogData||[]).map(x=>({name:x.service_name,price:Number(x.price),category:x.category}));
+    const allServices=(catalogData||[]).filter(x=>!/(new\\s*pan|pan card|pan आवेदन|नया पैन)/i.test(x.service_name)).map(x=>({name:x.service_name,price:Number(x.price),category:x.category}));
     panel.innerHTML=`<section class="module-panel"><h3>सभी सेवाएँ और रेट</h3><p class="muted">हर सेवा का शुरुआती सर्विस चार्ज नीचे दिया गया है। सरकारी/थर्ड-पार्टी फीस, यदि लागू हो, तो अलग से बताई जाएगी। अंतिम भुगतान से पहले कुल राशि दिखाई जाएगी।</p>
       <input id="serviceSearch" type="search" placeholder="सेवा खोजें — PAN, Farmer, Voter, Print...">
       <div id="serviceCatalogCards" class="module-grid"></div>
@@ -153,6 +153,71 @@ window.initPortalModules = async function(user){
     if(error){box.textContent='रिकॉर्ड लोड नहीं हुए: '+error.message;return;}
     box.innerHTML=data?.length?data.map(x=>`<div class="module-row"><b>${esc(x.service_name)}</b> <span class="status-pill">${esc(statusText(x.status))}</span><br><span class="muted">ट्रैकिंग: ${esc(x.tracking_id)} • ${esc(new Date(x.created_at).toLocaleDateString('hi-IN'))}</span><br>${esc(x.details)}</div>`).join(''):'<p class="muted">अभी कोई सेवा अनुरोध नहीं है।</p>';
   }
+
+  async function panView(){
+    const {data:apps,error:appErr}=await client.from('portal_pan_applications').select('id,tracking_id,applicant_name,status,admin_note,acknowledgement_no,receipt_path,created_at').eq('user_id',user.id).order('created_at',{ascending:false}).limit(30);
+    const statusHindi={received:'प्राप्त',under_review:'जाँच जारी',submitted:'PAN सेवा प्रदाता को भेजा गया',completed:'पूरा',rejected:'अस्वीकृत'};
+    const rows=await Promise.all((apps||[]).map(async a=>{
+      let receipt='';
+      if(a.receipt_path){const {data}=await client.storage.from('portal-pan-private').createSignedUrl(a.receipt_path,600);if(data?.signedUrl)receipt='<a href="'+esc(data.signedUrl)+'" target="_blank" rel="noopener">रसीद देखें / डाउनलोड करें</a>';}
+      return '<div class="module-row"><b>'+esc(a.tracking_id)+'</b> • '+esc(statusHindi[a.status]||a.status)+'<br>आवेदक: '+esc(a.applicant_name)+'<br>'+ (a.acknowledgement_no?'Acknowledgement: '+esc(a.acknowledgement_no)+'<br>':'') +(a.admin_note?'<span class="muted">एडमिन नोट: '+esc(a.admin_note)+'</span><br>':'')+receipt+'</div>';
+    }));
+    panel.innerHTML='<section class="module-panel"><h3>नया PAN कार्ड आवेदन — Form 93</h3><p class="muted">यह फॉर्म केवल भारतीय नागरिक के व्यक्तिगत नए PAN आवेदन के लिए है। सभी जानकारी दस्तावेज़ के अनुसार भरें।</p><p><b>सर्विस चार्ज: ₹200</b></p><p class="muted">आवेदन जमा करने पर कोई ऑनलाइन भुगतान नहीं होगा। सेंटर द्वारा जाँच और आगे की प्रक्रिया की जाएगी।</p>'+
+    (appErr?'<p class="module-message">आवेदन सूची लोड नहीं हुई: '+esc(appErr.message)+'</p>':'')+
+    '<form id="pan93Form">'+
+    '<h3>भाग A — आवेदक का विवरण</h3>'+
+    '<label>पहला नाम *</label><input name="first_name" required maxlength="80">'+
+    '<label>मध्य नाम</label><input name="middle_name" maxlength="80">'+
+    '<label>अंतिम नाम *</label><input name="last_name" required maxlength="80">'+
+    '<label>आधार के अनुसार पूरा नाम *</label><input name="aadhaar_name" required maxlength="160">'+
+    '<label>लिंग *</label><select name="gender" required><option value="">चुनें</option><option>पुरुष</option><option>महिला</option><option>अन्य</option></select>'+
+    '<label>जन्म तिथि *</label><input name="dob" type="date" required>'+
+    '<label>आधार नंबर *</label><input name="aadhaar" inputmode="numeric" pattern="[0-9]{12}" maxlength="12" required>'+
+    '<label>मोबाइल नंबर *</label><input name="mobile" inputmode="tel" maxlength="15" required>'+
+    '<label>ईमेल</label><input name="email" type="email" maxlength="120">'+
+    '<label>आवासीय स्थिति *</label><select name="residential_status" required><option value="Resident">Resident</option><option value="Non Resident">Non Resident</option><option value="Resident but not ordinarily resident">Resident but not ordinarily resident</option></select>'+
+    '<h3>आवासीय पता</h3><label>मकान / फ्लैट / भवन *</label><input name="res_flat" required><label>सड़क / गली *</label><input name="res_street" required><label>डाकघर *</label><input name="res_post_office" required><label>क्षेत्र / मोहल्ला *</label><input name="res_locality" required><label>जिला *</label><input name="res_district" required><label>राज्य *</label><input name="res_state" required value="Rajasthan"><label>देश *</label><input name="res_country" required value="India"><label>पिन कोड *</label><input name="res_pin" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required>'+
+    '<h3>भाग B — आय का स्रोत *</h3><p class="muted">लागू सभी विकल्प चुनें।</p><div><label><input type="checkbox" name="income" value="Salary"> वेतन</label><label><input type="checkbox" name="income" value="Business/Profession"> व्यवसाय / पेशा</label><label><input type="checkbox" name="income" value="House Property"> मकान संपत्ति</label><label><input type="checkbox" name="income" value="Capital Gains"> पूंजीगत लाभ</label><label><input type="checkbox" name="income" value="Other Sources"> अन्य स्रोत</label><label><input type="checkbox" name="income" value="No Income"> कोई आय नहीं</label></div>'+
+    '<h3>भाग C — माता-पिता का विवरण</h3><label>क्या आवेदक एकल अभिभावक की संतान है? *</label><select name="single_parent" required><option value="No">नहीं</option><option value="Yes">हाँ</option></select><label>पिता का पहला नाम</label><input name="father_first"><label>पिता का मध्य नाम</label><input name="father_middle"><label>पिता का अंतिम नाम</label><input name="father_last"><label>माता का पहला नाम</label><input name="mother_first"><label>माता का मध्य नाम</label><input name="mother_middle"><label>माता का अंतिम नाम</label><input name="mother_last"><label>PAN कार्ड पर किसका नाम छापना है? *</label><select name="parent_print" required><option value="Father">पिता</option><option value="Mother">माता</option></select>'+
+    '<h3>भाग D — AO Code</h3><label>Area Code</label><input name="ao_area" maxlength="3"><label>AO Type</label><input name="ao_type" maxlength="2"><label>Range Code</label><input name="ao_range" maxlength="3"><label>AO Number</label><input name="ao_number" maxlength="2">'+
+    '<h3>भाग E — प्रतिनिधि निर्धारण (यदि लागू हो)</h3><label>प्रतिनिधि का नाम</label><input name="ra_name"><label>प्रतिनिधि PAN / Aadhaar</label><input name="ra_id"><label>प्रतिनिधि का पूरा पता</label><textarea name="ra_address" rows="3"></textarea><label>प्रतिनिधि मोबाइल</label><input name="ra_mobile"><label>प्रतिनिधि ईमेल</label><input name="ra_email" type="email">'+
+    '<h3>भाग F — पत्राचार का पता</h3><label>पत्राचार का पता *</label><select name="communication_address" required><option value="Residence">आवासीय</option><option value="Representative Assessee">प्रतिनिधि</option><option value="Office">कार्यालय</option></select>'+
+    '<h3>भाग G — दस्तावेज़ अपलोड</h3><p class="muted">फाइल JPG, PNG या PDF हो; प्रत्येक फाइल अधिकतम 5 MB। ये दस्तावेज़ निजी स्टोरेज में रखे जाएंगे।</p><label>पहचान प्रमाण (POI) *</label><input name="poi" type="file" accept="image/jpeg,image/png,application/pdf" required><label>पता प्रमाण (POA) *</label><input name="poa" type="file" accept="image/jpeg,image/png,application/pdf" required><label>जन्मतिथि प्रमाण (DOB) *</label><input name="dob_proof" type="file" accept="image/jpeg,image/png,application/pdf" required><label>पासपोर्ट साइज फोटो *</label><input name="photo" type="file" accept="image/jpeg,image/png" required><label>हस्ताक्षर / अंगूठा निशान</label><input name="signature" type="file" accept="image/jpeg,image/png">'+
+    '<label style="display:flex;gap:8px;align-items:flex-start;margin-top:14px"><input type="checkbox" name="declaration" required> मैं पुष्टि करता/करती हूँ कि दी गई जानकारी सही है और दस्तावेज़ मेरे हैं। *</label>'+
+    '<button class="action-btn" type="submit">Form 93 आवेदन जमा करें</button><p class="module-message" id="pan93Msg" role="status"></p></form>'+
+    '<h3 style="margin-top:24px">मेरे PAN आवेदन</h3><div class="module-list">'+(rows.length?rows.join(''):'<p class="muted">अभी कोई PAN आवेदन नहीं है।</p>')+'</div></section>';
+    const form=document.getElementById('pan93Form');
+    form.addEventListener('submit',async e=>{
+      e.preventDefault();
+      const msg=document.getElementById('pan93Msg'),btn=form.querySelector('button[type="submit"]');
+      const fd=new FormData(form), incomes=fd.getAll('income');
+      if(!incomes.length){msg.textContent='भाग B में आय का कम से कम एक विकल्प चुनें।';return;}
+      const obj={};for(const [k,v] of fd.entries()){if(v instanceof File)continue;if(k==='income')continue;obj[k]=String(v).trim();}
+      obj.income_sources=incomes;
+      const applicant=[obj.first_name,obj.middle_name,obj.last_name].filter(Boolean).join(' ');
+      const files=['poi','poa','dob_proof','photo','signature'].filter(k=>fd.get(k) instanceof File && fd.get(k).size>0);
+      for(const k of files){const file=fd.get(k);if(file.size>5242880){msg.textContent='हर फाइल 5 MB से कम होनी चाहिए।';return;}if(!['image/jpeg','image/png','application/pdf'].includes(file.type)){msg.textContent='फाइल का प्रकार सही नहीं है।';return;}}
+      btn.disabled=true;msg.textContent='आवेदन सुरक्षित रूप से जमा हो रहा है...';
+      try{
+        const {data:created,error}=await client.from('portal_pan_applications').insert({user_id:user.id,applicant_name:applicant,form_data:obj}).select('id,tracking_id').single();
+        if(error)throw error;
+        const paths={};
+        for(const key of files){
+          const file=fd.get(key),ext=(file.name.split('.').pop()||'file').toLowerCase().replace(/[^a-z0-9]/g,'').slice(0,8);
+          const path=user.id+'/'+created.id+'/'+key+'-'+Date.now()+'.'+ext;
+          const {error:upErr}=await client.storage.from('portal-pan-private').upload(path,file,{contentType:file.type,upsert:false});
+          if(upErr)throw upErr;
+          paths[key]=path;
+        }
+        const {error:upRowErr}=await client.from('portal_pan_applications').update({document_paths:paths}).eq('id',created.id);
+        if(upRowErr)throw upRowErr;
+        msg.textContent='आवेदन सफलतापूर्वक जमा हो गया। ट्रैकिंग नंबर: '+created.tracking_id+'। सर्विस चार्ज ₹200। ऑनलाइन भुगतान नहीं लिया गया है।';
+        form.reset();setTimeout(()=>panView(),1200);
+      }catch(err){console.error(err);msg.textContent='आवेदन जमा नहीं हुआ: '+(err.message||'कृपया पुनः प्रयास करें।');}
+      finally{btn.disabled=false;}
+    });
+  }
+
   async function printView(){
     panel.innerHTML=`<section class="module-panel"><h3>नया प्रिंट ऑर्डर</h3><form id="printForm"><label>प्रिंट का प्रकार</label><select name="item_type" required><option value="">चुनें</option><option>PVC कार्ड</option><option>Farmer ID कार्ड</option><option>आधार PVC प्रिंट</option><option>अन्य प्रिंट</option></select><label>कितने कार्ड / कॉपी</label><input name="quantity" type="number" min="1" max="100" value="1" required><label>ऑर्डर का विवरण</label><textarea name="details" maxlength="2000" placeholder="नाम, कार्ड प्रकार, विशेष निर्देश आदि लिखें"></textarea><button class="action-btn" type="submit">ऑर्डर भेजें</button><p class="module-message" id="printMsg"></p></form><h3 style="margin-top:22px">मेरे प्रिंट ऑर्डर</h3><div id="printList" class="module-list">लोड हो रहा है...</div></section>`;
     await loadPrints();
@@ -168,7 +233,7 @@ window.initPortalModules = async function(user){
     if(error){box.textContent='ऑर्डर लोड नहीं हुए: '+error.message;return;}
     box.innerHTML=data?.length?data.map(x=>`<div class="module-row"><b>${esc(x.item_type)}</b> <span class="status-pill">${esc(statusText(x.status))}</span><br><span class="muted">ऑर्डर: ${esc(x.order_number)} • मात्रा: ${esc(x.quantity)} • ${esc(new Date(x.created_at).toLocaleDateString('hi-IN'))}</span><br>${esc(x.details||'कोई अतिरिक्त विवरण नहीं')}</div>`).join(''):'<p class="muted">अभी कोई प्रिंट ऑर्डर नहीं है।</p>';
   }
-  root.querySelectorAll('[data-open]').forEach(btn=>btn.addEventListener('click',()=>{const key=btn.dataset.open;if(key==='wallet')walletView();if(key==='service')serviceView();if(key==='print')printView();}));
+  root.querySelectorAll('[data-open]').forEach(btn=>btn.addEventListener('click',()=>{const key=btn.dataset.open;if(key==='wallet')walletView();if(key==='service')serviceView();if(key==='pan')panView();if(key==='print')printView();}));
   if(isAdmin){
     document.getElementById('openAdminPanel')?.addEventListener('click',adminView);
   }
