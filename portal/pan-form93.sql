@@ -90,3 +90,13 @@ on storage.objects for delete to authenticated
 using (bucket_id = 'portal-pan-private' and public.portal_is_admin());
 
 grant select, insert, update on public.portal_pan_applications to authenticated;
+
+-- Allow the authorized admin to upload acknowledgement/receipt files
+-- into the customer's own folder so the customer can read them privately.
+drop policy if exists "PAN admin upload receipt files" on storage.objects;
+create policy "PAN admin upload receipt files"
+on storage.objects for insert to authenticated
+with check (
+  bucket_id = 'portal-pan-private'
+  and public.portal_is_admin()
+);
