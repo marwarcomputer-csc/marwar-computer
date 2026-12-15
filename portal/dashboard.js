@@ -104,13 +104,54 @@ window.initPortalModules = async function(user){
       }finally{payBtn.disabled=false;}
     });
   }
+  const serviceCatalog=[
+    {category:'PAN Card Services',items:[['New PAN Application',50],['PAN Card Correction',50],['PAN Status Check',20]]},
+    {category:'Aadhaar & Ration Services',items:[['Aadhaar PDF सहायता',20],['Ration Card PDF',20],['Ration to Aadhaar सहायता',50],['Aadhaar संबंधित सहायता',50]]},
+    {category:'Farmer & Agriculture Services',items:[['Farmer PDF Download',30],['Farmer ID सहायता',50],['Khasra / Jamabandi PDF सहायता',30]]},
+    {category:'Voter Services',items:[['Voter PDF Download',20],['Voter Mobile Link सहायता',40]]},
+    {category:'Driving Licence & Vehicle',items:[['DL PDF Download',30],['RC PDF Download',30],['LL Exam सहायता',50],['PUC Certificate Print',20]]},
+    {category:'Certificate & Government Documents',items:[['Birth Certificate Print',30],['Government Document Print',20],['Electricity Bill सहायता',20]]},
+    {category:'Print, PVC & Design',items:[['PVC Card Print',50],['Aadhaar PVC Print',50],['QR Standee Design',100],['Photo Editing',50],['Passport Size Photo',30],['PDF Print प्रति पेज',5],['Document Scan प्रति पेज',10]]}
+  ];
   async function serviceView(){
-    panel.innerHTML=`<section class="module-panel"><h3>नया CSC सेवा अनुरोध</h3><form id="serviceForm"><label>सेवा चुनें</label><select name="service_name" required><option value="">सेवा चुनें</option><option>जन आधार सेवा</option><option>राशन कार्ड सेवा</option><option>आधार संबंधित सेवा</option><option>सरकारी योजना आवेदन</option><option>अन्य CSC सेवा</option></select><label>आवेदन का विवरण</label><textarea name="details" required maxlength="2000" placeholder="किस सेवा के लिए आवेदन करना है, विवरण लिखें"></textarea><button class="action-btn" type="submit">अनुरोध भेजें</button><p class="module-message" id="serviceMsg"></p></form><h3 style="margin-top:22px">मेरे अनुरोध</h3><div id="serviceList" class="module-list">लोड हो रहा है...</div></section>`;
+    const allServices=serviceCatalog.flatMap(group=>group.items.map(([name,price])=>({name,price,category:group.category})));
+    panel.innerHTML=`<section class="module-panel"><h3>सभी सेवाएँ और रेट</h3><p class="muted">हर सेवा का शुरुआती सर्विस चार्ज नीचे दिया गया है। सरकारी/थर्ड-पार्टी फीस, यदि लागू हो, तो अलग से बताई जाएगी। अंतिम भुगतान से पहले कुल राशि दिखाई जाएगी।</p>
+      <input id="serviceSearch" type="search" placeholder="सेवा खोजें — PAN, Farmer, Voter, Print...">
+      <div id="serviceCatalogCards" class="module-grid"></div>
+      <div class="module-panel" style="margin-top:16px"><h3>सेवा चुनें और कुल कीमत देखें</h3><form id="serviceForm">
+      <label>सेवा</label><select name="service_name" id="serviceChoice" required><option value="">सेवा चुनें</option>${allServices.map(x=>`<option value="${esc(x.name)}" data-price="${x.price}">${esc(x.name)} — ${money(x.price)}</option>`).join('')}</select>
+      <label>मात्रा / पेज (जहाँ लागू हो)</label><input name="quantity" id="serviceQuantity" type="number" min="1" max="100" value="1" required>
+      <div class="module-row" style="margin:12px 0"><b>सर्विस चार्ज:</b> <span id="serviceUnitPrice">${money(0)}</span><br><b>कुल सर्विस चार्ज:</b> <span id="serviceTotalPrice">${money(0)}</span><br><span class="muted">अतिरिक्त सरकारी/थर्ड-पार्टी शुल्क लागू होने पर पुष्टि से पहले अलग दिखाया जाएगा।</span></div>
+      <label>आवेदन का विवरण</label><textarea name="details" required maxlength="2000" placeholder="आवश्यक जानकारी लिखें। संवेदनशील दस्तावेज़ केवल सुरक्षित निर्देश मिलने पर अपलोड करें।"></textarea>
+      <button class="action-btn" type="submit">कीमत देखकर आवेदन भेजें</button><p class="module-message" id="serviceMsg"></p></form></div>
+      <h3 style="margin-top:22px">मेरे अनुरोध</h3><div id="serviceList" class="module-list">लोड हो रहा है...</div></section>`;
+    const cards=document.getElementById('serviceCatalogCards');
+    const renderCards=(query='')=>{
+      const filtered=allServices.filter(x=>(x.name+' '+x.category).toLowerCase().includes(query.toLowerCase()));
+      cards.innerHTML=filtered.map(x=>`<article class="module-card"><h3>${esc(x.name)}</h3><p>${esc(x.category)}</p><p><b>सर्विस चार्ज: ${money(x.price)}</b></p><button type="button" data-pick-service="${esc(x.name)}">चुनें / Apply</button></article>`).join('')||'<p class="muted">इस नाम की सेवा नहीं मिली।</p>';
+      cards.querySelectorAll('[data-pick-service]').forEach(b=>b.addEventListener('click',()=>{document.getElementById('serviceChoice').value=b.dataset.pickService;updateServiceQuote();document.getElementById('serviceForm').scrollIntoView({behavior:'smooth',block:'start'});}));
+    };
+    const updateServiceQuote=()=>{
+      const option=document.getElementById('serviceChoice').selectedOptions[0];
+      const price=Number(option?.dataset.price||0),qty=Math.max(1,Number(document.getElementById('serviceQuantity').value||1));
+      document.getElementById('serviceUnitPrice').textContent=money(price);
+      document.getElementById('serviceTotalPrice').textContent=money(price*qty);
+    };
+    document.getElementById('serviceSearch').addEventListener('input',e=>renderCards(e.target.value));
+    document.getElementById('serviceChoice').addEventListener('change',updateServiceQuote);
+    document.getElementById('serviceQuantity').addEventListener('input',updateServiceQuote);
+    renderCards();updateServiceQuote();
     await loadServices();
     document.getElementById('serviceForm').addEventListener('submit',async e=>{
-      e.preventDefault();const form=e.currentTarget;const data=new FormData(form);const msg=document.getElementById('serviceMsg');const btn=form.querySelector('button');btn.disabled=true;msg.textContent='अनुरोध भेजा जा रहा है...';
-      const {error}=await client.from('portal_service_requests').insert({user_id:user.id,service_name:data.get('service_name'),details:data.get('details')});
-      btn.disabled=false;if(error){msg.textContent='त्रुटि: '+error.message;return;}msg.textContent='आपका अनुरोध सफलतापूर्वक दर्ज हो गया।';form.reset();await loadServices();
+      e.preventDefault();const form=e.currentTarget;const data=new FormData(form);const service=allServices.find(x=>x.name===data.get('service_name'));
+      if(!service)return;
+      const qty=Math.max(1,Number(data.get('quantity')||1)),total=service.price*qty;
+      const msg=document.getElementById('serviceMsg');const btn=form.querySelector('button');btn.disabled=true;msg.textContent='आपका आवेदन दर्ज किया जा रहा है...';
+      const details='सर्विस चार्ज: '+money(service.price)+' × '+qty+' = '+money(total)+'\\nभुगतान स्थिति: भुगतान की पुष्टि बाकी\\nविवरण: '+data.get('details');
+      const {error}=await client.from('portal_service_requests').insert({user_id:user.id,service_name:data.get('service_name'),details});
+      btn.disabled=false;if(error){msg.textContent='त्रुटि: '+error.message;return;}
+      msg.textContent='आवेदन दर्ज हो गया। कुल सर्विस चार्ज '+money(total)+' है। भुगतान विकल्प सुरक्षित पेमेंट सेटअप के बाद उपलब्ध होगा; अभी वास्तविक भुगतान न करें।';
+      form.reset();updateServiceQuote();await loadServices();
     });
   }
   async function loadServices(){
