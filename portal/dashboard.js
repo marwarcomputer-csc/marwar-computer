@@ -259,8 +259,8 @@ window.initPortalModules = async function(user){
       panCards=(await Promise.all(panRows.map(async a=>{
         const docLabels={poi:'पहचान प्रमाण (POI)',poa:'पता प्रमाण (POA)',dob_proof:'जन्मतिथि प्रमाण',photo:'आवेदक का फोटो',signature:'हस्ताक्षर'};
         const docItems=await Promise.all(Object.entries(a.document_paths||{}).map(async ([key,path])=>{
-          const {data}=await client.storage.from('portal-pan-private').createSignedUrl(path,600);
-          if(!data?.signedUrl)return '<p class="muted">'+esc(docLabels[key]||key)+': फाइल लिंक उपलब्ध नहीं है</p>';
+          const {data,error}=await client.storage.from('portal-pan-private').createSignedUrl(path,600);
+          if(!data?.signedUrl)return '<p class="muted">'+esc(docLabels[key]||key)+': '+esc(error?.message||'फाइल लिंक नहीं मिला')+'</p>';
           const label=docLabels[key]||key;
           const isImage=/\\.(jpg|jpeg|png)$/i.test(path);
           const preview=(key==='photo'||key==='signature')&&isImage?'<br><img src="'+esc(data.signedUrl)+'" alt="'+esc(label)+'" style="display:block;max-width:180px;max-height:180px;object-fit:contain;border:1px solid #ccc;border-radius:6px;margin-top:6px">':'';
