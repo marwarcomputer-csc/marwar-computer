@@ -47,6 +47,7 @@ window.initPortalModules = async function(user){
       <div class="module-card"><h3>मेरा वॉलेट</h3><p>वॉलेट की उपलब्ध स्थिति और दर्ज लेन-देन देखें।</p><button type="button" data-open="wallet">वॉलेट खोलें</button></div>
       <div class="module-card"><h3>नया PAN कार्ड (Form 93)</h3><p>भारतीय नागरिक के नए PAN आवेदन का फॉर्म भरें और दस्तावेज़ जमा करें।</p><button type="button" data-open="pan">PAN Form 93 खोलें</button></div><div class="module-card"><h3>सेवा अनुरोध</h3><p>अन्य CSC सेवाओं के लिए अनुरोध भेजें और स्थिति देखें।</p><button type="button" data-open="service">सेवा अनुरोध खोलें</button></div>
       <div class="module-card"><h3>प्रिंट ऑर्डर</h3><p>PVC कार्ड, Farmer ID और अन्य प्रिंट के ऑर्डर भेजें।</p><button type="button" data-open="print">प्रिंट ऑर्डर खोलें</button></div>
+      <div class="module-card"><h3>अपॉइंटमेंट बुकिंग</h3><p>A to Z सेवाओं के लिए सेंटर आने का समय बुक करने का अनुरोध भेजें।</p><button type="button" data-open="appointment">अपॉइंटमेंट बुक करें — ₹30</button></div>
       <div class="module-card"><h3>खसरा / जमाबंदी / खेत का नक्शा</h3><p>अपनी जमीन की नकल या नक्शा प्राप्त करने के लिए आगे बढ़ें।</p><button type="button" data-open="land-record">नकल / नक्शा खोलें</button></div>
     </div>
     ${isAdmin?'<section class="module-panel"><h3>एडमिन पैनल</h3><p class="muted">यह सुविधा केवल अधिकृत एडमिन के लिए है।</p><button type="button" class="action-btn" id="openAdminPanel">एडमिन पैनल खोलें</button></section>':''}
@@ -159,6 +160,56 @@ window.initPortalModules = async function(user){
     const {data,error}=await client.from('portal_service_requests').select('tracking_id,service_name,details,status,created_at').eq('user_id',user.id).order('created_at',{ascending:false}).limit(30);
     if(error){box.textContent='रिकॉर्ड लोड नहीं हुए: '+error.message;return;}
     box.innerHTML=data?.length?data.map(x=>`<div class="module-row"><b>${esc(x.service_name)}</b> <span class="status-pill">${esc(statusText(x.status))}</span><br><span class="muted">ट्रैकिंग: ${esc(x.tracking_id)} • ${esc(new Date(x.created_at).toLocaleDateString('hi-IN'))}</span><br>${esc(x.details)}</div>`).join(''):'<p class="muted">अभी कोई सेवा अनुरोध नहीं है।</p>';
+  }
+
+
+  async function appointmentView(){
+    const {data:catalogData,error:catalogError}=await client.from('portal_service_catalog').select('service_name,category').eq('active',true).order('category').order('service_name');
+    const services=(catalogData||[]).filter(x=>!/(new\\s*pan|pan card|pan आवेदन|नया पैन)/i.test(x.service_name));
+    const options=services.map(x=>'<option value="'+esc(x.service_name)+'">'+esc(x.service_name)+'</option>').join('');
+    panel.innerHTML=`<section class="module-panel"><h3>A to Z अपॉइंटमेंट बुकिंग</h3>
+      <p class="muted">अपनी जरूरत की सेवा चुनें और सेंटर आने की तारीख व समय का अनुरोध भेजें।</p>
+      ${catalogError?'<p class="module-message">सेवा सूची अभी लोड नहीं हुई। आप अन्य सेवा का नाम लिख सकते हैं।</p>':''}
+      <form id="appointmentForm">
+        <label>सेवा चुनें *</label><select name="service_name" id="appointmentService" required><option value="">सेवा चुनें</option>${options}<option value="अन्य सेवा">अन्य सेवा</option></select>
+        <div id="appointmentOtherWrap" hidden><label>सेवा का नाम / काम का विवरण *</label><input name="other_service" id="appointmentOther" maxlength="160" placeholder="जिस काम के लिए आना है"></div>
+        <label>आवेदक का नाम *</label><input name="applicant_name" required maxlength="120" value="${esc(name)}" placeholder="अपना पूरा नाम">
+        <label>मोबाइल नंबर *</label><input name="mobile" required inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10 अंकों का मोबाइल नंबर">
+        <label>सेंटर आने की तारीख *</label><input name="appointment_date" type="date" required min="${new Date().toISOString().slice(0,10)}">
+        <label>पसंदीदा समय *</label><input name="appointment_time" type="time" required>
+        <div class="module-row" style="margin:14px 0;text-align:center"><div class="muted">अपॉइंटमेंट बुकिंग शुल्क</div><div style="font-size:30px;font-weight:700">₹30</div></div>
+        <button class="action-btn" type="submit">₹30 शुल्क के साथ बुकिंग अनुरोध भेजें</button>
+        <p class="module-message" id="appointmentMsg" role="status"></p>
+      </form>
+      <p class="muted">बुकिंग तभी पक्की होगी जब ₹30 का भुगतान सफलतापूर्वक सत्यापित होगा। भुगतान सुविधा सक्रिय होने तक यह केवल अनुरोध है; अभी सेंटर आने की पुष्टि नहीं हुई है।</p>
+      <h3 style="margin-top:20px">मेरे अपॉइंटमेंट अनुरोध</h3><div id="appointmentList" class="module-list">लोड हो रहा है...</div>
+    </section>`;
+    const form=document.getElementById('appointmentForm');
+    const serviceSelect=document.getElementById('appointmentService');
+    const otherWrap=document.getElementById('appointmentOtherWrap');
+    serviceSelect.addEventListener('change',()=>{otherWrap.hidden=serviceSelect.value!=='अन्य सेवा';document.getElementById('appointmentOther').required=serviceSelect.value==='अन्य सेवा';});
+    async function loadAppointments(){
+      const box=document.getElementById('appointmentList');if(!box)return;
+      const {data,error}=await client.from('portal_service_requests').select('tracking_id,service_name,details,status,created_at').eq('user_id',user.id).eq('service_name','अपॉइंटमेंट बुकिंग').order('created_at',{ascending:false}).limit(20);
+      if(error){box.textContent='अपॉइंटमेंट सूची लोड नहीं हुई: '+error.message;return;}
+      box.innerHTML=data?.length?data.map(x=>'<div class="module-row"><b>'+esc(x.tracking_id)+' — '+esc(statusText(x.status))+'</b><br>'+esc(x.details)+'<br><span class="muted">'+esc(new Date(x.created_at).toLocaleString('hi-IN'))+'</span></div>').join(''):'<p class="muted">अभी कोई अपॉइंटमेंट अनुरोध नहीं है।</p>';
+    }
+    await loadAppointments();
+    form.addEventListener('submit',async e=>{
+      e.preventDefault();
+      const fd=new FormData(form),msg=document.getElementById('appointmentMsg'),btn=form.querySelector('button[type="submit"]');
+      const service=fd.get('service_name')==='अन्य सेवा'?String(fd.get('other_service')||'').trim():String(fd.get('service_name')||'');
+      if(!service){msg.textContent='कृपया सेवा चुनें।';return;}
+      const mobile=String(fd.get('mobile')||'').trim();
+      if(!/^[0-9]{10}$/.test(mobile)){msg.textContent='कृपया 10 अंकों का सही मोबाइल नंबर लिखें।';return;}
+      const details='सेवा: '+service+'\\nआवेदक: '+String(fd.get('applicant_name')).trim()+'\\nमोबाइल: '+mobile+'\\nआने की तारीख: '+fd.get('appointment_date')+'\\nपसंदीदा समय: '+fd.get('appointment_time')+'\\nअपॉइंटमेंट शुल्क: ₹30\\nभुगतान स्थिति: लंबित — भुगतान सत्यापन के बाद ही बुकिंग पक्की होगी।';
+      btn.disabled=true;msg.textContent='अपॉइंटमेंट अनुरोध दर्ज हो रहा है...';
+      const {error}=await client.from('portal_service_requests').insert({user_id:user.id,service_name:'अपॉइंटमेंट बुकिंग',details});
+      btn.disabled=false;
+      if(error){msg.textContent='अनुरोध दर्ज नहीं हुआ: '+error.message;return;}
+      msg.textContent='अपॉइंटमेंट अनुरोध दर्ज हो गया। ₹30 का भुगतान अभी सक्रिय नहीं है, इसलिए समय अभी कन्फर्म नहीं हुआ है।';
+      form.reset();otherWrap.hidden=true;document.getElementById('appointmentOther').required=false;await loadAppointments();
+    });
   }
 
   function landRecordView(){
@@ -284,7 +335,7 @@ window.initPortalModules = async function(user){
     if(error){box.textContent='ऑर्डर लोड नहीं हुए: '+error.message;return;}
     box.innerHTML=data?.length?data.map(x=>`<div class="module-row"><b>${esc(x.item_type)}</b> <span class="status-pill">${esc(statusText(x.status))}</span><br><span class="muted">ऑर्डर: ${esc(x.order_number)} • मात्रा: ${esc(x.quantity)} • ${esc(new Date(x.created_at).toLocaleDateString('hi-IN'))}</span><br>${esc(x.details||'कोई अतिरिक्त विवरण नहीं')}</div>`).join(''):'<p class="muted">अभी कोई प्रिंट ऑर्डर नहीं है।</p>';
   }
-  root.querySelectorAll('[data-open]').forEach(btn=>btn.addEventListener('click',()=>{const key=btn.dataset.open;if(key==='wallet')walletView();if(key==='service')serviceView();if(key==='pan')panView();if(key==='pan-status')panStatusView();if(key==='print')printView();if(key==='land-record')landRecordView();}));
+  root.querySelectorAll('[data-open]').forEach(btn=>btn.addEventListener('click',()=>{const key=btn.dataset.open;if(key==='wallet')walletView();if(key==='service')serviceView();if(key==='pan')panView();if(key==='pan-status')panStatusView();if(key==='print')printView();if(key==='appointment')appointmentView();if(key==='land-record')landRecordView();}));
   if(isAdmin){
     document.getElementById('openAdminPanel')?.addEventListener('click',adminView);
   }
