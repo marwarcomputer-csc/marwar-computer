@@ -37,6 +37,12 @@ window.initPortalModules = async function(user){
   }
   root.innerHTML=`
     <div class="panel" style="margin-top:16px"><h2>मेरा अकाउंट</h2><p class="muted">${esc(name)} • ${role} • ${approval}</p></div>
+    <section class="module-panel" style="margin-top:16px;border:2px solid #2563eb;background:linear-gradient(135deg,#eff6ff,#ffffff);text-align:center">
+      <div style="font-size:28px;margin-bottom:6px">📋 🔎</div>
+      <h2 style="margin:4px 0">PAN आवेदन की स्थिति जाँचें</h2>
+      <p class="muted">Form 93 जमा करने के बाद अपने आवेदन की स्थिति, Acknowledgement नंबर और रसीद यहाँ अलग से देखें।</p>
+      <button type="button" class="action-btn" data-open="pan-status">आवेदन की स्थिति जाँचें</button>
+    </section>
     <div class="module-grid">
       <div class="module-card"><h3>मेरा वॉलेट</h3><p>वॉलेट की उपलब्ध स्थिति और दर्ज लेन-देन देखें।</p><button type="button" data-open="wallet">वॉलेट खोलें</button></div>
       <div class="module-card"><h3>नया PAN कार्ड (Form 93)</h3><p>भारतीय नागरिक के नए PAN आवेदन का फॉर्म भरें और दस्तावेज़ जमा करें।</p><button type="button" data-open="pan">PAN Form 93 खोलें</button></div><div class="module-card"><h3>सेवा अनुरोध</h3><p>अन्य CSC सेवाओं के लिए अनुरोध भेजें और स्थिति देखें।</p><button type="button" data-open="service">सेवा अनुरोध खोलें</button></div>
@@ -154,14 +160,21 @@ window.initPortalModules = async function(user){
     box.innerHTML=data?.length?data.map(x=>`<div class="module-row"><b>${esc(x.service_name)}</b> <span class="status-pill">${esc(statusText(x.status))}</span><br><span class="muted">ट्रैकिंग: ${esc(x.tracking_id)} • ${esc(new Date(x.created_at).toLocaleDateString('hi-IN'))}</span><br>${esc(x.details)}</div>`).join(''):'<p class="muted">अभी कोई सेवा अनुरोध नहीं है।</p>';
   }
 
-  async function panView(){
-    const {data:apps,error:appErr}=await client.from('portal_pan_applications').select('id,tracking_id,applicant_name,status,admin_note,acknowledgement_no,receipt_path,created_at').eq('user_id',user.id).order('created_at',{ascending:false}).limit(30);
+  async function panStatusView(){
+    panel.innerHTML='<section class="module-panel"><h3>मेरे PAN आवेदन की स्थिति</h3><p class="muted">यहाँ आपके Form 93 आवेदन की वर्तमान स्थिति और रसीद दिखाई देगी।</p><div id="panStatusList">आवेदन की स्थिति लोड हो रही है...</div></section>';
+    const list=document.getElementById('panStatusList');
+    const {data:apps,error}=await client.from('portal_pan_applications').select('id,tracking_id,applicant_name,status,admin_note,acknowledgement_no,receipt_path,created_at').eq('user_id',user.id).order('created_at',{ascending:false}).limit(30);
+    if(error){list.textContent='आवेदन स्थिति लोड नहीं हुई: '+error.message;return;}
     const statusHindi={received:'प्राप्त',under_review:'जाँच जारी',submitted:'PAN सेवा प्रदाता को भेजा गया',completed:'पूरा',rejected:'अस्वीकृत'};
     const rows=await Promise.all((apps||[]).map(async a=>{
-      let receipt='';
-      if(a.receipt_path){const {data}=await client.storage.from('portal-pan-private').createSignedUrl(a.receipt_path,600);if(data?.signedUrl)receipt='<a href="'+esc(data.signedUrl)+'" target="_blank" rel="noopener">रसीद देखें / डाउनलोड करें</a>';}
-      return '<div class="module-row"><b>'+esc(a.tracking_id)+'</b> • '+esc(statusHindi[a.status]||a.status)+'<br>आवेदक: '+esc(a.applicant_name)+'<br>'+ (a.acknowledgement_no?'Acknowledgement: '+esc(a.acknowledgement_no)+'<br>':'') +(a.admin_note?'<span class="muted">एडमिन नोट: '+esc(a.admin_note)+'</span><br>':'')+receipt+'</div>';
+      let receipt='<span class="muted">रसीद अभी उपलब्ध नहीं है।</span>';
+      if(a.receipt_path){const {data, error:receiptError}=await client.storage.from('portal-pan-private').createSignedUrl(a.receipt_path,600);if(data?.signedUrl)receipt='<a href="'+esc(data.signedUrl)+'" target="_blank" rel="noopener">रसीद देखें / डाउनलोड करें</a>';else receipt='<span class="muted">रसीद लिंक नहीं खुला: '+esc(receiptError?.message||'कृपया बाद में प्रयास करें')+'</span>';}
+      return '<div class="module-row"><b>'+esc(a.tracking_id)+'</b> • <span class="status-pill">'+esc(statusHindi[a.status]||a.status)+'</span><br>आवेदक: '+esc(a.applicant_name)+'<br>आवेदन दिनांक: '+esc(new Date(a.created_at).toLocaleDateString('hi-IN'))+'<br>'+(a.acknowledgement_no?'Acknowledgement नंबर: '+esc(a.acknowledgement_no)+'<br>':'')+(a.admin_note?'<span class="muted">सेंटर का संदेश: '+esc(a.admin_note)+'</span><br>':'')+receipt+'</div>';
     }));
+    list.innerHTML=rows.length?rows.join(''):'<p class="muted">अभी आपके नाम से कोई PAN Form 93 आवेदन जमा नहीं है।</p>';
+  }
+
+  async function panView(){
     panel.innerHTML='<section class="module-panel"><h3>नया PAN कार्ड आवेदन — Form 93</h3><p class="muted">यह फॉर्म केवल भारतीय नागरिक के व्यक्तिगत नए PAN आवेदन के लिए है। सभी जानकारी दस्तावेज़ के अनुसार भरें।</p><p><b>सर्विस चार्ज: ₹200</b></p><p class="muted">आवेदन जमा करने पर कोई ऑनलाइन भुगतान नहीं होगा। सेंटर द्वारा जाँच और आगे की प्रक्रिया की जाएगी।</p>'+
     (appErr?'<p class="module-message">आवेदन सूची लोड नहीं हुई: '+esc(appErr.message)+'</p>':'')+
     '<form id="pan93Form">'+
@@ -184,8 +197,7 @@ window.initPortalModules = async function(user){
     '<h3>भाग F — पत्राचार का पता</h3><label>पत्राचार का पता *</label><select name="communication_address" required><option value="Residence">आवासीय</option><option value="Representative Assessee">प्रतिनिधि</option><option value="Office">कार्यालय</option></select>'+
     '<h3>भाग G — दस्तावेज़ अपलोड</h3><p class="muted">फाइल JPG, PNG या PDF हो; प्रत्येक फाइल अधिकतम 5 MB। ये दस्तावेज़ निजी स्टोरेज में रखे जाएंगे।</p><label>पहचान प्रमाण (POI) *</label><input name="poi" type="file" accept="image/jpeg,image/png,application/pdf" required><label>पता प्रमाण (POA) *</label><input name="poa" type="file" accept="image/jpeg,image/png,application/pdf" required><label>जन्मतिथि प्रमाण (DOB) *</label><input name="dob_proof" type="file" accept="image/jpeg,image/png,application/pdf" required><label>पासपोर्ट साइज फोटो *</label><input name="photo" type="file" accept="image/jpeg,image/png" required><label>हस्ताक्षर / अंगूठा निशान</label><input name="signature" type="file" accept="image/jpeg,image/png">'+
     '<label style="display:flex;gap:8px;align-items:flex-start;margin-top:14px"><input type="checkbox" name="declaration" required> मैं पुष्टि करता/करती हूँ कि दी गई जानकारी सही है और दस्तावेज़ मेरे हैं। *</label>'+
-    '<button class="action-btn" type="submit">Form 93 आवेदन जमा करें</button><p class="module-message" id="pan93Msg" role="status"></p></form>'+
-    '<h3 style="margin-top:24px">मेरे PAN आवेदन</h3><div class="module-list">'+(rows.length?rows.join(''):'<p class="muted">अभी कोई PAN आवेदन नहीं है।</p>')+'</div></section>';
+    '<button class="action-btn" type="submit">Form 93 आवेदन जमा करें</button><p class="module-message" id="pan93Msg" role="status"></p></form></section>';
     const form=document.getElementById('pan93Form');
     form.addEventListener('submit',async e=>{
       e.preventDefault();
@@ -211,7 +223,7 @@ window.initPortalModules = async function(user){
         const {data:created,error}=await client.from('portal_pan_applications').insert({id:appId,user_id:user.id,applicant_name:applicant,form_data:obj,document_paths:paths}).select('id,tracking_id').single();
         if(error)throw error;
         msg.textContent='आवेदन सफलतापूर्वक जमा हो गया। ट्रैकिंग नंबर: '+created.tracking_id+'। सर्विस चार्ज ₹200। ऑनलाइन भुगतान नहीं लिया गया है।';
-        form.reset();setTimeout(()=>panView(),1200);
+        form.reset();setTimeout(()=>panStatusView(),1200);
       }catch(err){console.error(err);msg.textContent='आवेदन जमा नहीं हुआ: '+(err.message||'कृपया पुनः प्रयास करें।');}
       finally{btn.disabled=false;}
     });
@@ -232,7 +244,7 @@ window.initPortalModules = async function(user){
     if(error){box.textContent='ऑर्डर लोड नहीं हुए: '+error.message;return;}
     box.innerHTML=data?.length?data.map(x=>`<div class="module-row"><b>${esc(x.item_type)}</b> <span class="status-pill">${esc(statusText(x.status))}</span><br><span class="muted">ऑर्डर: ${esc(x.order_number)} • मात्रा: ${esc(x.quantity)} • ${esc(new Date(x.created_at).toLocaleDateString('hi-IN'))}</span><br>${esc(x.details||'कोई अतिरिक्त विवरण नहीं')}</div>`).join(''):'<p class="muted">अभी कोई प्रिंट ऑर्डर नहीं है।</p>';
   }
-  root.querySelectorAll('[data-open]').forEach(btn=>btn.addEventListener('click',()=>{const key=btn.dataset.open;if(key==='wallet')walletView();if(key==='service')serviceView();if(key==='pan')panView();if(key==='print')printView();}));
+  root.querySelectorAll('[data-open]').forEach(btn=>btn.addEventListener('click',()=>{const key=btn.dataset.open;if(key==='wallet')walletView();if(key==='service')serviceView();if(key==='pan')panView();if(key==='pan-status')panStatusView();if(key==='print')printView();}));
   if(isAdmin){
     document.getElementById('openAdminPanel')?.addEventListener('click',adminView);
   }
