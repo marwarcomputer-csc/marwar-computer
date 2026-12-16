@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-16T08:04:59.470677+00:00",
+  "updatedAt": "2026-12-16T09:05:02.519169+00:00",
   "items": [
+    {
+      "id": "334675e93d67ad03edf2",
+      "title": "केंद्रीय मंत्री श्री सी. आर. पाटिल ने लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकालने की भारत की ऐतिहासिक उपलब्धि का उत्सव मनाया और इसमें जल व स्वच्छता की भूमिका को रेखांकित किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350049",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-16T09:05:00.801264+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "7c856c8f8cdfdc6bb8ec",
+      "title": "भारत की राष्ट्रपति 16 से 24 दिसंबर, 2026 तक तमिलनाडु, पुडुचेरी और तेलंगाना का दौरा करेंगी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349986",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-16T09:05:00.801255+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "bfe5c1bb0d68290bc873",
+      "title": "360वें प्रकाश पर्व के लिए भारतीय रेल की विशेष तैयारी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350002",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-16T09:05:00.801246+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "748de016f3a190cb02be",
+      "title": "पर्यटन मंत्रालय ने चीन के हाइकोउ में आयोजित चीन इंटरनेशनल ट्रैवल मार्ट (सीआईटीएम) 2026 में हिस्सा लिया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350060",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-16T09:05:00.801238+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "caa6a6bd30f38131613b",
+      "title": "केंद्रीय स्वास्थ्य मंत्री श्री जगत प्रकाश नड्डा ने नई दिल्ली स्थित एम्स की प्रगति की समीक्षा की; उन्नत स्वास्थ्य सुविधाओं का उद्घाटन किया और स्वदेशी एआई एप्लिकेशनों के प्रदर्शन को देखा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350139",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-16T09:05:00.801229+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "9fd253361d01a6004460",
+      "title": "भारत मौसम विज्ञान विभाग (आईएमडी) और क्लाइमेट ट्रेंड्स ने अल नीनो एवं भारत के मौसम संबंधी जोखिमों पर मीडिया कार्यशाला का आयोजन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350144",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-16T09:05:00.801217+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "76fe8c1682744cc75236",
+      "title": "भारतीय रेलवे ने यात्रियों की सुविधा के लिए प्रमुख मार्गों पर 22 विशेष ट्रेन ट्रिप्स की व्यवस्था की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350097",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-16T09:05:00.801208+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "9448fe2527585084b21f",
+      "title": "केन्द्रीय मंत्री सर्बानंद सोनोवाल ने स्वराज द्वीप पर आधुनिक समुद्री बंदरगाह टर्मिनल का उद्घाटन किया, जिससे द्वीप की कनेक्टिविटी और पर्यटन को बढ़ावा मिलेगा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350138",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-16T09:05:00.801200+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "91050f71bc7edfa36d46",
+      "title": "नक्शा 2026 पर राष्ट्रीय संगोष्ठी, इसके कार्यान्वयन की प्रगति और 1,000 शहरी स्थानीय निकायों तक इसके विस्तार पर केंद्रित होगी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350137",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-16T09:05:00.801191+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "d562bb0ade4b4d6c9d0a",
+      "title": "गृहिणी से राष्ट्रीय प्रेरणा तक: एक महान मानवीय उद्देश्य के लिए साइकिल यात्रा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350143",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-16T09:05:00.801182+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b3899f6f38b8662166eb",
+      "title": "भारत ने मियामी में पहली एसीआईटीआई लीडर्स समिट की मेजबानी की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350141",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-16T09:05:00.801174+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "d106f9abfe92431b3105",
+      "title": "संयुक्त वक्तव्य : नेताओं के स्तर पर एसीआईटीआई त्रिपक्षीय बैठक",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350140",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-16T09:05:00.801166+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "03c90fa520955e8bb5b1",
+      "title": "वायु गुणवत्ता प्रबंधन आयोग (सीएक्यूएम) ने वायु प्रदूषण को कम करने के लिए फरीदाबाद, पलवल और नूंह के नगर निगमों और शहरी स्थानीय निकायों (यूएलबी) को और अधिक जवाबदेही के साथ काम करने को कहा है",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350142",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-16T09:05:00.801158+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "93a71047cf913e69ae14",
+      "title": "G20 समिट के दौरान प्रधानमंत्री की टिप्पणी: Session 2 “Energy Abundance\"",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350135",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-16T09:05:00.801148+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "91620a0acc4762c7f976",
+      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने मियामी में जी-20 नेताओं के शिखर सम्मेलन के दूसरे दिन पूर्ण सत्रों में भाग लिया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350148",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-16T09:05:00.801139+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "f6790be0508a4388c7b8",
+      "title": "प्रधानमंत्री ने विजय दिवस पर 1971 युद्ध के वीर सैनिकों को श्रद्धांजलि अर्पित की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350262",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-16T09:05:00.801130+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "48656ecedf2c2dc4e142",
+      "title": "विजय दिवस: राष्ट्र ने वर्ष 1971 के युद्ध में भारत की विजय के वीर सपूतों को श्रद्धांजलि दी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350250",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-16T09:05:00.801121+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "9abfc97565049e81c4c3",
+      "title": "व्यावसायिक शिक्षा एवं प्रशिक्षण में सहयोग को सुदृढ़ करने के लिए एनसीवीईटी और कॉलेजेज एंड इंस्टीट्यूट्स कनाडा (सीआईसीएएन) ने आशय पत्र पर हस्ताक्षर किए",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350252",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-16T09:05:00.801111+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "636092f03ea19344618a",
+      "title": "जल शक्ति मंत्रालय ने जल संचय जन भागीदारी: कैच द रेन (जेएसजेबी:सीटीआर) – 2026 पर नागरिक प्रतिक्रिया लेना शुरू किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350221",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-16T09:05:00.801089+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "1c1c163e42d08e93cc8f",
+      "title": "केंद्रीय शिक्षा राज्य मंत्री श्री जयंत चौधरी ने केवीएस के तीन महत्वपूर्ण प्रकाशनों का विमोचन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350265",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-16T09:05:00.801055+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "49686e9d7f504b48b678",
       "title": "केंद्रीय मंत्री श्री नितिन गडकरी ने कहा: प्रौद्योगिकी आधारित मोबिलिटी से रोजगार और स्वरोजगार के नए अवसर खुल रहे हैं",
@@ -39,166 +239,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-16T08:04:58.259879+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "334675e93d67ad03edf2",
-      "title": "केंद्रीय मंत्री श्री सी. आर. पाटिल ने लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकालने की भारत की ऐतिहासिक उपलब्धि का उत्सव मनाया और इसमें जल व स्वच्छता की भूमिका को रेखांकित किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350049",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-16T08:04:58.259868+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "7c856c8f8cdfdc6bb8ec",
-      "title": "भारत की राष्ट्रपति 16 से 24 दिसंबर, 2026 तक तमिलनाडु, पुडुचेरी और तेलंगाना का दौरा करेंगी",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349986",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-16T08:04:58.259856+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "bfe5c1bb0d68290bc873",
-      "title": "360वें प्रकाश पर्व के लिए भारतीय रेल की विशेष तैयारी",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350002",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-16T08:04:58.259847+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "748de016f3a190cb02be",
-      "title": "पर्यटन मंत्रालय ने चीन के हाइकोउ में आयोजित चीन इंटरनेशनल ट्रैवल मार्ट (सीआईटीएम) 2026 में हिस्सा लिया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350060",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-16T08:04:58.259838+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "caa6a6bd30f38131613b",
-      "title": "केंद्रीय स्वास्थ्य मंत्री श्री जगत प्रकाश नड्डा ने नई दिल्ली स्थित एम्स की प्रगति की समीक्षा की; उन्नत स्वास्थ्य सुविधाओं का उद्घाटन किया और स्वदेशी एआई एप्लिकेशनों के प्रदर्शन को देखा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350139",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-16T08:04:58.259827+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "9fd253361d01a6004460",
-      "title": "भारत मौसम विज्ञान विभाग (आईएमडी) और क्लाइमेट ट्रेंड्स ने अल नीनो एवं भारत के मौसम संबंधी जोखिमों पर मीडिया कार्यशाला का आयोजन किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350144",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-16T08:04:58.259814+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "76fe8c1682744cc75236",
-      "title": "भारतीय रेलवे ने यात्रियों की सुविधा के लिए प्रमुख मार्गों पर 22 विशेष ट्रेन ट्रिप्स की व्यवस्था की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350097",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-16T08:04:58.259803+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "9448fe2527585084b21f",
-      "title": "केन्द्रीय मंत्री सर्बानंद सोनोवाल ने स्वराज द्वीप पर आधुनिक समुद्री बंदरगाह टर्मिनल का उद्घाटन किया, जिससे द्वीप की कनेक्टिविटी और पर्यटन को बढ़ावा मिलेगा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350138",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-16T08:04:58.259793+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "91050f71bc7edfa36d46",
-      "title": "नक्शा 2026 पर राष्ट्रीय संगोष्ठी, इसके कार्यान्वयन की प्रगति और 1,000 शहरी स्थानीय निकायों तक इसके विस्तार पर केंद्रित होगी",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350137",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-16T08:04:58.259773+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "d562bb0ade4b4d6c9d0a",
-      "title": "गृहिणी से राष्ट्रीय प्रेरणा तक: एक महान मानवीय उद्देश्य के लिए साइकिल यात्रा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350143",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-16T08:04:58.259762+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b3899f6f38b8662166eb",
-      "title": "भारत ने मियामी में पहली एसीआईटीआई लीडर्स समिट की मेजबानी की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350141",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-16T08:04:58.259751+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "d106f9abfe92431b3105",
-      "title": "संयुक्त वक्तव्य : नेताओं के स्तर पर एसीआईटीआई त्रिपक्षीय बैठक",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350140",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-16T08:04:58.259740+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "03c90fa520955e8bb5b1",
-      "title": "वायु गुणवत्ता प्रबंधन आयोग (सीएक्यूएम) ने वायु प्रदूषण को कम करने के लिए फरीदाबाद, पलवल और नूंह के नगर निगमों और शहरी स्थानीय निकायों (यूएलबी) को और अधिक जवाबदेही के साथ काम करने को कहा है",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350142",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-16T08:04:58.259729+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "93a71047cf913e69ae14",
-      "title": "G20 समिट के दौरान प्रधानमंत्री की टिप्पणी: Session 2 “Energy Abundance\"",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350135",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-16T08:04:58.259716+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "91620a0acc4762c7f976",
-      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने मियामी में जी-20 नेताओं के शिखर सम्मेलन के दूसरे दिन पूर्ण सत्रों में भाग लिया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350148",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-16T08:04:58.259700+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "636092f03ea19344618a",
-      "title": "जल शक्ति मंत्रालय ने जल संचय जन भागीदारी: कैच द रेन (जेएसजेबी:सीटीआर) – 2026 पर नागरिक प्रतिक्रिया लेना शुरू किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350221",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-16T08:04:58.259662+00:00",
       "kind": "automatic"
     },
     {
@@ -2459,46 +2499,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-11T05:52:40.461275+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "dac17298c47a5d48b5a4",
-      "title": "संचार मंत्रालय ने लगभग 50 करोड़ नागरिकों के गरीबी से बाहर निकलने की भारत की ऐतिहासिक उपलब्धि का जश्न मनाया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348036",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-11T05:52:40.461267+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "04403c0f7f37630f2d01",
-      "title": "औषध विभाग में हिंदी कार्यशाला का आयोजन",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347879",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-11T03:50:38.838187+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "aa14c8f91720e8c1e359",
-      "title": "दूसरे रक्षा संपदा शताब्दी व्याख्यान का मुख्य विषय कुशल भूमि प्रबंधन और भविष्य की कार्ययोजना पर केंद्रित रहा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348033",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-11T03:50:38.838180+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "fffc227341171315e986",
-      "title": "श्री सतीश चंद्र दुबे ने खनिज अन्वेषण और नवाचार पर आयोजित राष्ट्रीय सम्मेलन में राष्ट्रीय कोर रिपोजिटरी कार्यक्रम एवं लक्षित अन्वेषण पहलों की शुरुआत की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347946",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-11T03:50:38.838172+00:00",
       "kind": "automatic"
     }
   ],
