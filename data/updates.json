@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-17T14:04:58.889192+00:00",
+  "updatedAt": "2026-12-17T14:55:46.494606+00:00",
   "items": [
+    {
+      "id": "e1aba9d51fe20da1caa8",
+      "title": "अंतरिक्ष विभाग की वर्षांत समीक्षा 2026",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351137",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-17T14:55:43.896435+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "d3dc50c33e3e9cc6c459",
+      "title": "एनसीए-एफ में विशेष आधारभूत पाठ्यक्रम 2026 का समापन; केंद्रीय संचार मंत्री श्री ज्योतिरादित्य एम. सिंधिया ने समापन समारोह की अध्यक्षता की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351103",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-17T14:55:43.896428+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "2e44d9f068baff23fe1f",
+      "title": "भारतीय राष्ट्रीय राजमार्ग प्राधिकरण ने सुदृढ़ीकृत मृदा दीवारों की संरचनात्मक निगरानी प्रणाली लागू की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351062",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-17T14:55:43.896419+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "42ff6fc30ee4509a85c4",
+      "title": "डॉ. जितेंद्र सिंह 18 दिसंबर, 2026 को ‘सुशासन की कार्यप्रणालियों पर राष्ट्रीय कार्यक्रम’ का उद्घाटन करेंगे",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351112",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-17T14:55:43.896410+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "19093c3ddd504dfb4c6d",
+      "title": "केंद्रीय संचार मंत्री श्री ज्योतिरादित्य एम. सिंधिया भूमि पूजन समारोह से पहले दूरसंचार विनिर्माण क्षेत्र की तैयारियों की समीक्षा करेंगे",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351013",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-17T14:55:43.896401+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "3f6ebe5711396cd744c4",
+      "title": "डीएफएस ने नवंबर 2026 के लिए सीपीजीआरएएमएस शिकायत निवारण मूल्यांकन में सर्वोच्च श्रेणी हासिल की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351073",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-17T14:55:43.896392+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "cf620b8c4ad7f2360e0b",
+      "title": "जनजातीय कार्य मंत्रालय 18 दिसंबर, 2026 को नई दिल्ली के भारत मंडपम में रानी दुर्गावती महिला सम्मेलन आयोजित करेगा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351107",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-17T14:55:43.896384+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "5671a3eed84a78b7bccf",
+      "title": "नीति आयोग ने भारत के डिजिटल विश्वास और क्वांटम लचीलेपन को मजबूत करने के लिए क्वांटम जोखिम मूल्यांकन रूपरेखा जारी की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351101",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-17T14:55:43.896376+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "9cd42cdefc8dab0a641b",
+      "title": "भारत की राष्ट्रपति चेन्नई में ब्रह्माकुमारीज की एक पहल, ‘वैल्यू-बेस्ड सोसाइटी फॉर गोल्डन एरा ऑफ तमिलनाडु’ के राज्यस्तरीय उद्घाटन समारोह में शामिल हुईं",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351044",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-17T14:55:43.896368+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "1916eb6af8875957881c",
+      "title": "प्रधानमंत्री ने बेल्जियम के महामहिम किंग फिलिप से मुलाकात की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351128",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-17T14:55:43.896359+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "ec1ebcf77d31ef48ffe1",
+      "title": "केंद्रीय रेल मंत्री श्री अश्विनी वैष्णव और राज्य मंत्री श्री जितेंद्र सिंह ने जम्मू तवी-श्रीनगर मार्ग पर तीसरी वंदे भारत रेलगाड़ियों को हरी झंडी दिखाकर रवाना किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351127",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-17T14:55:43.896351+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b5cb24baa5abcae19a43",
+      "title": "भारतीय नौसेना विशाखापत्तनम में पनडुब्बी रोधी उथले जल के युद्धपोत अमीनी और गोताखोरी सहायता पोत डीएससी ए22 को नौसेना में शामिल करेगी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351145",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-17T14:55:43.896341+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "ac87f6b3c853273fcb3f",
+      "title": "एपीडा (एपीईडीए) ने पश्चिम बंगाल से अमेरिका को 5 मीट्रिक टन -टैग वाले तुलाईपंजी चावल और 8 मीट्रिक टन गोबिंदभोग चावल के पहले निर्यात की सुविधा प्रदान की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351104",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-17T14:55:43.896332+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "8ec63bdfbb9c2afe8a74",
+      "title": "एम्स मदुरै वर्ष 2027 में अपनी प्रमुख परिचालन उपलब्धियों के लिए तैयार: इसकी ओपीडी सेवाएँ पोंगल पर और आईपीडी सेवाएँ तमिल नववर्ष पर शुरू होंगी — केंद्रीय स्वास्थ्य मंत्री श्री जे.पी. नड्डा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351125",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-17T14:55:43.896323+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "d52d7d566d52f5dd76b0",
+      "title": "लगभग 50 करोड़ भारतीय गरीबी से बाहर निकले, जो कल्याण से सशक्तीकरण की दिशा में निर्णायक बदलाव को दर्शाता है: सर्बानंद सोनोवाल",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351140",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-17T14:55:43.896313+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "98478dde98324c8e5c3b",
+      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने नई दिल्ली में नेफेड के नवीनीकृत मुख्यालय का उद्घाटन किया तथा दिल्ली, गुजरात और हरियाणा में तीन सहकारी परियोजनाओं का भूमिपूजन एवं शिलान्यास किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351095",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-17T14:55:43.896303+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "906786555fd321d1f1a7",
+      "title": "कौशल विकास और उद्यमिता मंत्रालय ने गरीबी उन्मूलन में भारत की उपलब्धि का उत्सव मनाया; अधिकारियों, कर्मचारियों, हितधारकों और लाभार्थियों के योगदान को सराहा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351146",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-17T14:55:43.896293+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "3772646959df90253e95",
+      "title": "وزیر اعظم مودی کا ’’کشمیر تک ریل گاڑی‘‘ کا خواب دلوں کے اتحاد کی علامت ہے: ڈاکٹر جتیندر سنگھ، جموں اور سری نگر کے درمیان تیسری وندے بھارت ریل گاڑی کے آغاز کے موقع پر خطاب",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351149",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-17T14:55:43.896282+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "3d4013ab0bd622df51b6",
+      "title": "दिशा 2.0 योजना के अंतर्गत राष्ट्रीय विधि विश्वविद्यालय, जोधपुर में क्षेत्रीय कार्यशाला आयोजित",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351123",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-17T14:55:43.896269+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "99f3852f9a692d562308",
+      "title": "इंजीननयररंग सेवा परीक्षा, 2026",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351144",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-17T14:55:43.896239+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "2733cfecdeef5d5c0ac7",
       "title": "इस्पात मंत्रालय 23 दिसंबर को इस्पात आयात संबंधी मुद्दों पर ओपन हाउस आयोजित करेगा",
@@ -69,136 +269,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-17T14:04:56.809944+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "d3dc50c33e3e9cc6c459",
-      "title": "एनसीए-एफ में विशेष आधारभूत पाठ्यक्रम 2026 का समापन; केंद्रीय संचार मंत्री श्री ज्योतिरादित्य एम. सिंधिया ने समापन समारोह की अध्यक्षता की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351103",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-17T14:04:56.809933+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "2e44d9f068baff23fe1f",
-      "title": "भारतीय राष्ट्रीय राजमार्ग प्राधिकरण ने सुदृढ़ीकृत मृदा दीवारों की संरचनात्मक निगरानी प्रणाली लागू की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351062",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-17T14:04:56.809923+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "42ff6fc30ee4509a85c4",
-      "title": "डॉ. जितेंद्र सिंह 18 दिसंबर, 2026 को ‘सुशासन की कार्यप्रणालियों पर राष्ट्रीय कार्यक्रम’ का उद्घाटन करेंगे",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351112",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-17T14:04:56.809913+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "19093c3ddd504dfb4c6d",
-      "title": "केंद्रीय संचार मंत्री श्री ज्योतिरादित्य एम. सिंधिया भूमि पूजन समारोह से पहले दूरसंचार विनिर्माण क्षेत्र की तैयारियों की समीक्षा करेंगे",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351013",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-17T14:04:56.809903+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "3f6ebe5711396cd744c4",
-      "title": "डीएफएस ने नवंबर 2026 के लिए सीपीजीआरएएमएस शिकायत निवारण मूल्यांकन में सर्वोच्च श्रेणी हासिल की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351073",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-17T14:04:56.809892+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "cf620b8c4ad7f2360e0b",
-      "title": "जनजातीय कार्य मंत्रालय 18 दिसंबर, 2026 को नई दिल्ली के भारत मंडपम में रानी दुर्गावती महिला सम्मेलन आयोजित करेगा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351107",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-17T14:04:56.809882+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "5671a3eed84a78b7bccf",
-      "title": "नीति आयोग ने भारत के डिजिटल विश्वास और क्वांटम लचीलेपन को मजबूत करने के लिए क्वांटम जोखिम मूल्यांकन रूपरेखा जारी की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351101",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-17T14:04:56.809871+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "9cd42cdefc8dab0a641b",
-      "title": "भारत की राष्ट्रपति चेन्नई में ब्रह्माकुमारीज की एक पहल, ‘वैल्यू-बेस्ड सोसाइटी फॉर गोल्डन एरा ऑफ तमिलनाडु’ के राज्यस्तरीय उद्घाटन समारोह में शामिल हुईं",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351044",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-17T14:04:56.809860+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ec1ebcf77d31ef48ffe1",
-      "title": "केंद्रीय रेल मंत्री श्री अश्विनी वैष्णव और राज्य मंत्री श्री जितेंद्र सिंह ने जम्मू तवी-श्रीनगर मार्ग पर तीसरी वंदे भारत रेलगाड़ियों को हरी झंडी दिखाकर रवाना किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351127",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-17T14:04:56.809849+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ac87f6b3c853273fcb3f",
-      "title": "एपीडा (एपीईडीए) ने पश्चिम बंगाल से अमेरिका को 5 मीट्रिक टन -टैग वाले तुलाईपंजी चावल और 8 मीट्रिक टन गोबिंदभोग चावल के पहले निर्यात की सुविधा प्रदान की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351104",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-17T14:04:56.809837+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "8ec63bdfbb9c2afe8a74",
-      "title": "एम्स मदुरै वर्ष 2027 में अपनी प्रमुख परिचालन उपलब्धियों के लिए तैयार: इसकी ओपीडी सेवाएँ पोंगल पर और आईपीडी सेवाएँ तमिल नववर्ष पर शुरू होंगी — केंद्रीय स्वास्थ्य मंत्री श्री जे.पी. नड्डा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351125",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-17T14:04:56.809825+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "98478dde98324c8e5c3b",
-      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने नई दिल्ली में नेफेड के नवीनीकृत मुख्यालय का उद्घाटन किया तथा दिल्ली, गुजरात और हरियाणा में तीन सहकारी परियोजनाओं का भूमिपूजन एवं शिलान्यास किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351095",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-17T14:04:56.809808+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "3d4013ab0bd622df51b6",
-      "title": "दिशा 2.0 योजना के अंतर्गत राष्ट्रीय विधि विश्वविद्यालय, जोधपुर में क्षेत्रीय कार्यशाला आयोजित",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351123",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-17T14:04:56.809769+00:00",
       "kind": "automatic"
     },
     {
@@ -2430,76 +2500,6 @@
       "category": "news",
       "publishedAt": "2026-12-12T23:09:07.585283+00:00",
       "kind": "automatic"
-    },
-    {
-      "id": "30d5066cf1d20e483d86",
-      "title": "केन्द्रीय स्वास्थ्य एवं परिवार कल्याण मंत्रालय ने लगभग 50 करोड़ लोगों को गरीबी से बाहर निकालने की भारत की एक ऐतिहासिक उपलब्धि का उत्सव मनाया और इसमें सुलभ एवं किफायती स्वास्थ्य सेवाओं की भूमिका को रेखांकित किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348911",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-12T21:18:21.779797+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "d42e3dfec070bef3ebb0",
-      "title": "मिट्टी के संरक्षण और टिकाऊ भूमि प्रबंधन को बढ़ावा देने के लिए 'सॉइलथॉन 2026' का आयोजन किया गया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348803",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-12T16:24:12.971918+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "9a685ae25147bc1e47aa",
-      "title": "भारत ने वैज्ञानिक प्रजनन और पशुपालन विकास को सुदृढ़ करने के उद्देश्य से भूटान को पांच उत्कृष्ट नस्ल के एलीट मिथुन बैल सौंपे",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348762",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-12T15:15:36.214057+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b8b66f9d22b3bb45ca5f",
-      "title": "एनएलएमसी द्वारा चेन्नई और प्रयागराज में अपनी 12 आवासीय संपत्तियों की ई-नीलामी सफलतापूर्वक पूरी की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348737",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-12T15:15:36.214050+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "3a0acebbd7e94cd0469a",
-      "title": "नई दिल्ली में बांध सुरक्षा पर राष्ट्रीय समिति (एनसीडीएस) की 13वीं बैठक संपन्न",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348736",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-12T15:15:36.214042+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "09dd7f0f259f400094cf",
-      "title": "प्रधानमंत्री ने यूएनडब्ल्यूटीओ द्वारा धोलावीरा को 'सर्वश्रेष्ठ पर्यटन गांव 2026' के रूप में मान्यता मिलने पर खुशी जताई",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348747",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-12T15:15:36.214036+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b43f89da7fe8f14f4611",
-      "title": "आत्मनिर्भर भारत की दहाड़ : पूरी तरह से स्वदेशी एके-203 असॉल्ट राइफल 'शेर' रक्षा मंत्री को सौंपी गई",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348767",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-12T15:15:36.214028+00:00",
-      "kind": "automatic"
     }
   ],
   "sources": [
@@ -2512,5 +2512,7 @@
       "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1"
     }
   ],
-  "feedErrors": []
+  "feedErrors": [
+    "PIB English: ParseError: not well-formed (invalid token): line 8, column 766"
+  ]
 }
