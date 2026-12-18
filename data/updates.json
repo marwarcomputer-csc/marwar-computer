@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T09:55:22.963844+00:00",
+  "updatedAt": "2026-12-18T10:52:31.863742+00:00",
   "items": [
     {
       "id": "7c0e73332ae4500398fc",
@@ -2512,5 +2512,8 @@
       "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1"
     }
   ],
-  "feedErrors": []
+  "feedErrors": [
+    "PIB Hindi: ParseError: not well-formed (invalid token): line 8, column 766",
+    "PIB English: TimeoutError: The read operation timed out"
+  ]
 }
