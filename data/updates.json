@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-19T03:49:35.357767+00:00",
+  "updatedAt": "2026-12-19T04:49:15.618997+00:00",
   "items": [
+    {
+      "id": "5a7011275921c57a65da",
+      "title": "नई दिल्ली के सेंट्रल कॉटेज इंडस्ट्रीज एम्पोरियम में ‘गांधी शिल्प बाजार’ का उद्घाटन किया गया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351632",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T04:49:13.397848+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "ad781a7cfa97880847a9",
+      "title": "त्रिपुरा कौशल महोत्सव 2026 में 20,000 से अधिक युवाओं ने पंजीकरण कराया; नियोक्ताओं ने 3,000 से अधिक उम्मीदवारों को चुना",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351690",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T04:49:13.397842+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "1156073568a0852d86c0",
+      "title": "अनुसंधान और साक्ष्य-आधारित चिकित्सा आयुर्वेद की वैश्विक विश्वसनीयता को मज़बूत करने की कुंजी: वैद्य राजेश कोटेचा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351628",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T04:49:13.397835+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "4e7ed016a45fe9f58daa",
+      "title": "आयुष मंत्रालय ने 21 दिसंबर को “सिद्ध दिवस” घोषित किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351619",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T04:49:13.397829+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "2fc48adee4856bf3521c",
+      "title": "सीएसआईआर-एनआईएससीपीआर द्वारा डी-स्पेस सॉफ्टवेयर की मूलभूत जानकारी पर कौशल प्रशिक्षण कार्यक्रम का आयोजन",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351629",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T04:49:13.397823+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "38ca10fb2f349579279a",
+      "title": "अल्पसंख्यक कार्य मंत्रालय ने पीएमजेवीके की जमीनी निगरानी मजबूत करने के लिए केंद्रीय प्रभारी अधिकारियों के लिए उन्मुखीकरण कार्यक्रम आयोजित किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351693",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T04:49:13.397817+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b67e6482c67c9bf65a6b",
+      "title": "राष्ट्रीय अल्पसंख्यक आयोग ने 'अल्पसंख्यक अधिकार दिवस 2026' मनाया; 'विकसित भारत 2047' में अल्पसंख्यक समुदायों की भूमिका पर प्रकाश डाला",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351665",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T04:49:13.397810+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "2619994bb3b3cbb2987f",
+      "title": "एम्प्लॉयमेंट न्यूज़ ने नई वेबसाइट लॉन्च की, युवाओं को सरकारी नौकरी के अवसरों से जोड़ने के 50 वर्ष पूरे होने का उत्सव मनाया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351631",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T04:49:13.397803+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "3e0ac5e9721669952982",
+      "title": "राष्ट्रीय मानवाधिकार आयोग ने बेंगलुरु में कर्नाटक की दो दिन की खुली सुनवाई और शिविर बैठक का समापन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351648",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T04:49:13.397797+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "4c448f78aa49f5846d3f",
+      "title": "एनसीसी ने झारखंड में स्वतंत्र निदेशालय की स्थापना की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351660",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T04:49:13.397790+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "35fabbf63c9960e8889c",
+      "title": "IWAI तथा जम्मू और कश्मीर सरकार ने रिवर क्रूज पर्यटन तथा श्रीनगर वाटर मेट्रो परियोजना की प्रगति की समीक्षा की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351694",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-19T04:49:13.397784+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "aa3f1f397d3866c76413",
+      "title": "उपराष्ट्रपति ने उपराष्ट्रपति भवन में आईआईटी मद्रास के छात्रों से बातचीत की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351655",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T04:49:13.397776+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "a3df6ff62f589db48fc5",
+      "title": "गृह मंत्रालय के राजभाषा विभाग ने आज नई दिल्ली में सभी राज्यों/संघ राज्य क्षेत्रों के साथ राजभाषा संगोष्ठी का आयोजन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351634",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T04:49:13.397770+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "35ad5b52ffb12c1a1d7f",
+      "title": "छोटे व्यवसाय से वित्तीय आत्मनिर्भरता तक",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351766",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T04:49:13.397763+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "1468f6673fa0d6c542ad",
+      "title": "राष्ट्रव्यापी ‘नशा मुक्त भारत प्रश्नोत्तरी’ में करीब 24 हजार प्रतिभागियों ने हिस्सा लिया; सामाजिक न्‍याय और अधिकारिता मंत्रालय ने नशामुक्त भारत के निर्माण के लिए अधिक जनभागीदारी की अपील की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351765",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T04:49:13.397757+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "410c4d3cc2a0cf0c7bfa",
+      "title": "भारत वर्ष 2047 तक गुणवत्ता से कोई समझौता किए बिना ‘विश्व की फार्मेसी’ से वैश्विक औषधि महाशक्ति बनने की दिशा में आगे बढ़े: 75वीं भारतीय फार्मास्युटिकल कांग्रेस में लोक सभा अध्यक्ष",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351670",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T04:49:13.397748+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "72abdb5daabe5937b393",
+      "title": "डीआरआई ने मिजोरम में लगभग 67,000 किलोग्राम सब्सिडी वाला यूरिया जब्त किया; इसे म्यांमार में अनधिकृत रूप से निर्यात करने के लिए भेजे जाने की आशंका है",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351768",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T04:49:13.397741+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "5736959276c7c7f9c70e",
+      "title": "इंडियाAI मिशन और आईआईटी दिल्ली ने “एक अरब उद्यमियों के लिए विश्वसनीय और उद्देश्यपूर्ण एआई का निर्माण” विषय पर डॉ. विशाल सिक्का का विशेष व्याख्यान आयोजित किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351762",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T04:49:13.397732+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "1153c5807a6c199fc66a",
+      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज महाराष्ट्र के मुंबई में ‘वर्ल्ड हिंदू कांग्रेस – 2026’ को संबोधित किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351745",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T04:49:13.397721+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "36114fe5283d0ade51a1",
+      "title": "केंद्रीय मंत्री श्री अश्विनी वैष्णव ने सेमीकॉन इंडिया कार्यक्रम (सेमीकॉन 2.0) के दूसरे चरण के तहत स्तंभ 1 (डिजाइन) की शुरुआत की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351767",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T04:49:13.397687+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "4f08dcde43570b705f93",
       "title": "भारत को वैश्विक पर्यटन एवं सिनेमाई गंतव्य के रूप में बढ़ावा देने के लिए पर्यटन मंत्रालय ने अमेज़न के साथ समझौता ज्ञापन(ओमओयू) पर हस्ताक्षर किया",
@@ -49,156 +249,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-19T03:49:33.703574+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "5a7011275921c57a65da",
-      "title": "नई दिल्ली के सेंट्रल कॉटेज इंडस्ट्रीज एम्पोरियम में ‘गांधी शिल्प बाजार’ का उद्घाटन किया गया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351632",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T03:49:33.703567+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ad781a7cfa97880847a9",
-      "title": "त्रिपुरा कौशल महोत्सव 2026 में 20,000 से अधिक युवाओं ने पंजीकरण कराया; नियोक्ताओं ने 3,000 से अधिक उम्मीदवारों को चुना",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351690",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T03:49:33.703560+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "1156073568a0852d86c0",
-      "title": "अनुसंधान और साक्ष्य-आधारित चिकित्सा आयुर्वेद की वैश्विक विश्वसनीयता को मज़बूत करने की कुंजी: वैद्य राजेश कोटेचा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351628",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T03:49:33.703553+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "4e7ed016a45fe9f58daa",
-      "title": "आयुष मंत्रालय ने 21 दिसंबर को “सिद्ध दिवस” घोषित किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351619",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T03:49:33.703547+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "2fc48adee4856bf3521c",
-      "title": "सीएसआईआर-एनआईएससीपीआर द्वारा डी-स्पेस सॉफ्टवेयर की मूलभूत जानकारी पर कौशल प्रशिक्षण कार्यक्रम का आयोजन",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351629",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T03:49:33.703541+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "38ca10fb2f349579279a",
-      "title": "अल्पसंख्यक कार्य मंत्रालय ने पीएमजेवीके की जमीनी निगरानी मजबूत करने के लिए केंद्रीय प्रभारी अधिकारियों के लिए उन्मुखीकरण कार्यक्रम आयोजित किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351693",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T03:49:33.703535+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b67e6482c67c9bf65a6b",
-      "title": "राष्ट्रीय अल्पसंख्यक आयोग ने 'अल्पसंख्यक अधिकार दिवस 2026' मनाया; 'विकसित भारत 2047' में अल्पसंख्यक समुदायों की भूमिका पर प्रकाश डाला",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351665",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T03:49:33.703528+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "2619994bb3b3cbb2987f",
-      "title": "एम्प्लॉयमेंट न्यूज़ ने नई वेबसाइट लॉन्च की, युवाओं को सरकारी नौकरी के अवसरों से जोड़ने के 50 वर्ष पूरे होने का उत्सव मनाया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351631",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T03:49:33.703520+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "3e0ac5e9721669952982",
-      "title": "राष्ट्रीय मानवाधिकार आयोग ने बेंगलुरु में कर्नाटक की दो दिन की खुली सुनवाई और शिविर बैठक का समापन किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351648",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T03:49:33.703513+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "4c448f78aa49f5846d3f",
-      "title": "एनसीसी ने झारखंड में स्वतंत्र निदेशालय की स्थापना की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351660",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T03:49:33.703506+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "35fabbf63c9960e8889c",
-      "title": "IWAI तथा जम्मू और कश्मीर सरकार ने रिवर क्रूज पर्यटन तथा श्रीनगर वाटर मेट्रो परियोजना की प्रगति की समीक्षा की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351694",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-19T03:49:33.703499+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "aa3f1f397d3866c76413",
-      "title": "उपराष्ट्रपति ने उपराष्ट्रपति भवन में आईआईटी मद्रास के छात्रों से बातचीत की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351655",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T03:49:33.703491+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "a3df6ff62f589db48fc5",
-      "title": "गृह मंत्रालय के राजभाषा विभाग ने आज नई दिल्ली में सभी राज्यों/संघ राज्य क्षेत्रों के साथ राजभाषा संगोष्ठी का आयोजन किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351634",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T03:49:33.703483+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "410c4d3cc2a0cf0c7bfa",
-      "title": "भारत वर्ष 2047 तक गुणवत्ता से कोई समझौता किए बिना ‘विश्व की फार्मेसी’ से वैश्विक औषधि महाशक्ति बनने की दिशा में आगे बढ़े: 75वीं भारतीय फार्मास्युटिकल कांग्रेस में लोक सभा अध्यक्ष",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351670",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T03:49:33.703472+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "1153c5807a6c199fc66a",
-      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज महाराष्ट्र के मुंबई में ‘वर्ल्ड हिंदू कांग्रेस – 2026’ को संबोधित किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351745",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T03:49:33.703441+00:00",
       "kind": "automatic"
     },
     {
@@ -2450,56 +2500,6 @@
       "category": "news",
       "publishedAt": "2026-12-14T15:04:44.565195+00:00",
       "kind": "automatic"
-    },
-    {
-      "id": "2834493f87c07d80d56b",
-      "title": "प्रधानमंत्री ने भारत-कनाडा व्यापक आर्थिक साझेदारी समझौते (सीईपीए) से भारतीय वस्तुओं और सेवाओं के लिए बाजार तक पहुंच के विस्तार होने संबंधी लेख साझा किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349447",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-14T15:04:44.565186+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "667f2f6f584f43dfa361",
-      "title": "पूर्वोत्तर के विशाल कृषि एवं खाद्य संसाधनों की प्रौद्योगिकी आधारित खोज विकास के नए अवसरों के द्वार खोल सकती है: डॉ. जितेंद्र सिंह",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349471",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-14T15:04:44.565177+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "1ff2bc37177f2e6103a3",
-      "title": "पश्चिमी वायु कमान मुख्यालय ने राष्ट्र निर्माण में एयरोस्पेस की भूमिका को रेखांकित करने के लिए ‘वायु विद्वता 2026’ का शुभारंभ किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349468",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-14T15:04:44.565169+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "706ef6850439d13bee79",
-      "title": "पदार्थों के नए संयोजन सुदृढ़ इलेक्ट्रॉनिक्स और स्वयं-संचालित सेंसरों के लिए संभावनाएं दर्शाते हैं",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349522",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-14T15:04:44.565161+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "066e396a45ef47daf3df",
-      "title": "वाइस एडमिरल सीआर प्रवीण नायर ने नई दिल्ली स्थित राष्ट्रीय रक्षा महाविद्यालय के कमांडेंट का पदभार संभाला",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349484",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-14T15:04:44.565153+00:00",
-      "kind": "automatic"
     }
   ],
   "sources": [
@@ -2512,7 +2512,5 @@
       "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1"
     }
   ],
-  "feedErrors": [
-    "PIB English: ParseError: not well-formed (invalid token): line 8, column 766"
-  ]
+  "feedErrors": []
 }
