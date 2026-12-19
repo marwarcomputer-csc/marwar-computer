@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-19T10:41:17.425938+00:00",
+  "updatedAt": "2026-12-19T11:41:46.665208+00:00",
   "items": [
+    {
+      "id": "3e0ac5e9721669952982",
+      "title": "राष्ट्रीय मानवाधिकार आयोग ने बेंगलुरु में कर्नाटक की दो दिन की खुली सुनवाई और शिविर बैठक का समापन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351648",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T11:41:45.179315+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "4c448f78aa49f5846d3f",
+      "title": "एनसीसी ने झारखंड में स्वतंत्र निदेशालय की स्थापना की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351660",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T11:41:45.179307+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "35fabbf63c9960e8889c",
+      "title": "IWAI तथा जम्मू और कश्मीर सरकार ने रिवर क्रूज पर्यटन तथा श्रीनगर वाटर मेट्रो परियोजना की प्रगति की समीक्षा की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351694",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-19T11:41:45.179300+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "aa3f1f397d3866c76413",
+      "title": "उपराष्ट्रपति ने उपराष्ट्रपति भवन में आईआईटी मद्रास के छात्रों से बातचीत की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351655",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T11:41:45.179291+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "a3df6ff62f589db48fc5",
+      "title": "गृह मंत्रालय के राजभाषा विभाग ने आज नई दिल्ली में सभी राज्यों/संघ राज्य क्षेत्रों के साथ राजभाषा संगोष्ठी का आयोजन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351634",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T11:41:45.179284+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "35ad5b52ffb12c1a1d7f",
+      "title": "छोटे व्यवसाय से वित्तीय आत्मनिर्भरता तक",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351766",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T11:41:45.179277+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "1468f6673fa0d6c542ad",
+      "title": "राष्ट्रव्यापी ‘नशा मुक्त भारत प्रश्नोत्तरी’ में करीब 24 हजार प्रतिभागियों ने हिस्सा लिया; सामाजिक न्‍याय और अधिकारिता मंत्रालय ने नशामुक्त भारत के निर्माण के लिए अधिक जनभागीदारी की अपील की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351765",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T11:41:45.179270+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "410c4d3cc2a0cf0c7bfa",
+      "title": "भारत वर्ष 2047 तक गुणवत्ता से कोई समझौता किए बिना ‘विश्व की फार्मेसी’ से वैश्विक औषधि महाशक्ति बनने की दिशा में आगे बढ़े: 75वीं भारतीय फार्मास्युटिकल कांग्रेस में लोक सभा अध्यक्ष",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351670",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T11:41:45.179261+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "72abdb5daabe5937b393",
+      "title": "डीआरआई ने मिजोरम में लगभग 67,000 किलोग्राम सब्सिडी वाला यूरिया जब्त किया; इसे म्यांमार में अनधिकृत रूप से निर्यात करने के लिए भेजे जाने की आशंका है",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351768",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T11:41:45.179253+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "73e77bfee220f926c45f",
+      "title": "डीजीजीआई कोयंबटूर जोनल इकाई ने सब्सिडी वाले यूरिया को पशु आहार निर्माताओं को डायवर्ट किए जाने के खिलाफ एक बड़ी कार्रवाई करते हुए 115 टन कृषि ग्रेड यूरिया (एजीयू) जब्त किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351770",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T11:41:45.179245+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "5736959276c7c7f9c70e",
+      "title": "इंडियाAI मिशन और आईआईटी दिल्ली ने “एक अरब उद्यमियों के लिए विश्वसनीय और उद्देश्यपूर्ण एआई का निर्माण” विषय पर डॉ. विशाल सिक्का का विशेष व्याख्यान आयोजित किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351762",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T11:41:45.179237+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "ea61da65ee651c52b0e7",
+      "title": "जापान ने दिल्ली मास रैपिड ट्रांसपोर्ट सिस्टम प्रोजेक्ट (चरण 5ए) (एक) के लिए भारत को 6,624.22 करोड़ रुपये की आधिकारिक विकास सहायता (ओडीए) देने की प्रतिबद्धता जताई",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351773",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T11:41:45.179229+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "1153c5807a6c199fc66a",
+      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज महाराष्ट्र के मुंबई में ‘वर्ल्ड हिंदू कांग्रेस – 2026’ को संबोधित किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351745",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T11:41:45.179221+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "bd72f0de04bd4a90b83c",
+      "title": "प्रधानमंत्री ने वरिष्ठ पत्रकार श्री प्रशांत मिश्र के निधन पर शोक व्यक्त किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351801",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T11:41:45.179212+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "64e9baaba8011d2ed79c",
+      "title": "प्रधानमंत्री ने गोवा मुक्ति दिवस पर शुभकामनाएं दीं",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351799",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T11:41:45.179205+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "e4ad473e5ec81033a8ce",
+      "title": "भारत में डिजाइन, भारत के स्वामित्व में, विश्व के लिए निर्माण: केंद्रीय मंत्री अश्विनी वैष्णव ने सेमीकॉन 2.0 के अंर्तगत 'डिज़ाइन पिलर' का शुभारंभ किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351847",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T11:41:45.179197+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "da10b43132385c1712ec",
+      "title": "‘सारस शक्ति कलेक्शन’ पैवेलियन का उद्घाटन किया गया। यह इंडिया विमेन ट्रेड फेयर 2026 में बेहतरीन हथकरघा और हस्तशिल्प उत्पाद लेकर आया है",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351833",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T11:41:45.179188+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "15d8861a578f05f39fe8",
+      "title": "वाणिज्य और उद्योग राज्य मंत्री श्री जितिन प्रसाद ने मोरक्को के विदेश व्यापार मंत्री (प्रतिनिधि) के साथ द्विपक्षीय बैठक की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351843",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T11:41:45.179179+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "975e68fb544ac748168c",
+      "title": "भारतीय नौसेना ने मॉरीशस के तट पर मादक पदार्थों के खिलाफ चलाए गए अभियान में मॉरीशस नेशनल कोस्ट गार्ड की मदद की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351857",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T11:41:45.179167+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "9447c25b122dde39b4e8",
+      "title": "निर्यात ऋण को सुदृढ़ करने और निर्यात वृद्धि को बढ़ावा देने के लिए सरकार ने प्रयास तेज किए",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351890",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-19T11:41:45.179136+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "38ca10fb2f349579279a",
       "title": "अल्पसंख्यक कार्य मंत्रालय ने पीएमजेवीके की जमीनी निगरानी मजबूत करने के लिए केंद्रीय प्रभारी अधिकारियों के लिए उन्मुखीकरण कार्यक्रम आयोजित किया",
@@ -29,176 +229,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-19T09:44:59.287753+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "3e0ac5e9721669952982",
-      "title": "राष्ट्रीय मानवाधिकार आयोग ने बेंगलुरु में कर्नाटक की दो दिन की खुली सुनवाई और शिविर बैठक का समापन किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351648",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T09:44:59.287747+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "4c448f78aa49f5846d3f",
-      "title": "एनसीसी ने झारखंड में स्वतंत्र निदेशालय की स्थापना की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351660",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T09:44:59.287740+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "35fabbf63c9960e8889c",
-      "title": "IWAI तथा जम्मू और कश्मीर सरकार ने रिवर क्रूज पर्यटन तथा श्रीनगर वाटर मेट्रो परियोजना की प्रगति की समीक्षा की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351694",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-19T09:44:59.287735+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "aa3f1f397d3866c76413",
-      "title": "उपराष्ट्रपति ने उपराष्ट्रपति भवन में आईआईटी मद्रास के छात्रों से बातचीत की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351655",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T09:44:59.287728+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "a3df6ff62f589db48fc5",
-      "title": "गृह मंत्रालय के राजभाषा विभाग ने आज नई दिल्ली में सभी राज्यों/संघ राज्य क्षेत्रों के साथ राजभाषा संगोष्ठी का आयोजन किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351634",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T09:44:59.287722+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "35ad5b52ffb12c1a1d7f",
-      "title": "छोटे व्यवसाय से वित्तीय आत्मनिर्भरता तक",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351766",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T09:44:59.287716+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "1468f6673fa0d6c542ad",
-      "title": "राष्ट्रव्यापी ‘नशा मुक्त भारत प्रश्नोत्तरी’ में करीब 24 हजार प्रतिभागियों ने हिस्सा लिया; सामाजिक न्‍याय और अधिकारिता मंत्रालय ने नशामुक्त भारत के निर्माण के लिए अधिक जनभागीदारी की अपील की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351765",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T09:44:59.287711+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "410c4d3cc2a0cf0c7bfa",
-      "title": "भारत वर्ष 2047 तक गुणवत्ता से कोई समझौता किए बिना ‘विश्व की फार्मेसी’ से वैश्विक औषधि महाशक्ति बनने की दिशा में आगे बढ़े: 75वीं भारतीय फार्मास्युटिकल कांग्रेस में लोक सभा अध्यक्ष",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351670",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T09:44:59.287703+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "72abdb5daabe5937b393",
-      "title": "डीआरआई ने मिजोरम में लगभग 67,000 किलोग्राम सब्सिडी वाला यूरिया जब्त किया; इसे म्यांमार में अनधिकृत रूप से निर्यात करने के लिए भेजे जाने की आशंका है",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351768",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T09:44:59.287696+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "73e77bfee220f926c45f",
-      "title": "डीजीजीआई कोयंबटूर जोनल इकाई ने सब्सिडी वाले यूरिया को पशु आहार निर्माताओं को डायवर्ट किए जाने के खिलाफ एक बड़ी कार्रवाई करते हुए 115 टन कृषि ग्रेड यूरिया (एजीयू) जब्त किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351770",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T09:44:59.287689+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "5736959276c7c7f9c70e",
-      "title": "इंडियाAI मिशन और आईआईटी दिल्ली ने “एक अरब उद्यमियों के लिए विश्वसनीय और उद्देश्यपूर्ण एआई का निर्माण” विषय पर डॉ. विशाल सिक्का का विशेष व्याख्यान आयोजित किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351762",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T09:44:59.287681+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ea61da65ee651c52b0e7",
-      "title": "जापान ने दिल्ली मास रैपिड ट्रांसपोर्ट सिस्टम प्रोजेक्ट (चरण 5ए) (एक) के लिए भारत को 6,624.22 करोड़ रुपये की आधिकारिक विकास सहायता (ओडीए) देने की प्रतिबद्धता जताई",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351773",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T09:44:59.287674+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "1153c5807a6c199fc66a",
-      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज महाराष्ट्र के मुंबई में ‘वर्ल्ड हिंदू कांग्रेस – 2026’ को संबोधित किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351745",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T09:44:59.287666+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "bd72f0de04bd4a90b83c",
-      "title": "प्रधानमंत्री ने वरिष्ठ पत्रकार श्री प्रशांत मिश्र के निधन पर शोक व्यक्त किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351801",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T09:44:59.287659+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "64e9baaba8011d2ed79c",
-      "title": "प्रधानमंत्री ने गोवा मुक्ति दिवस पर शुभकामनाएं दीं",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351799",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T09:44:59.287650+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "da10b43132385c1712ec",
-      "title": "‘सारस शक्ति कलेक्शन’ पैवेलियन का उद्घाटन किया गया। यह इंडिया विमेन ट्रेड फेयर 2026 में बेहतरीन हथकरघा और हस्तशिल्प उत्पाद लेकर आया है",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351833",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T09:44:59.287641+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "15d8861a578f05f39fe8",
-      "title": "वाणिज्य और उद्योग राज्य मंत्री श्री जितिन प्रसाद ने मोरक्को के विदेश व्यापार मंत्री (प्रतिनिधि) के साथ द्विपक्षीय बैठक की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351843",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T09:44:59.287608+00:00",
       "kind": "automatic"
     },
     {
@@ -2470,36 +2500,6 @@
       "category": "news",
       "publishedAt": "2026-12-15T04:48:03.942038+00:00",
       "kind": "automatic"
-    },
-    {
-      "id": "5cb5f0e0fbae5190ca17",
-      "title": "अप्रैल-नवंबर 2026-27 के दौरान कुल निर्यात (वस्तु और सेवा) 645.07 बिलियन अमेरिकी डॉलर होने का अनुमान है, जबकि अप्रैल-नवंबर 2025-26 में यह 559.69 बिलियन अमेरिकी डॉलर था, कुल निर्यात में यह 15.26 प्रतिशत की अनुमानित वृद्धि है",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349517",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-15T04:48:03.942028+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ce652f2f3dbacb51ff94",
-      "title": "जापान मैरीटाइम सेल्फ-डिफेंस फोर्स के चीफ ऑफ स्टाफ एडमिरल सैतो अकीरा की भारत यात्रा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349526",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-15T04:48:03.942006+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "1118fd980072cbdb6413",
-      "title": "भारत-भूटान मैत्री को मजबूत करने के लिए एनसीसी और ग्यालसुंग ने पहली संयुक्त अंतरराष्ट्रीय साइकिल यात्रा शुरू की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349527",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-15T02:54:26.571520+00:00",
-      "kind": "automatic"
     }
   ],
   "sources": [
@@ -2512,7 +2512,5 @@
       "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1"
     }
   ],
-  "feedErrors": [
-    "PIB Hindi: ParseError: not well-formed (invalid token): line 8, column 766"
-  ]
+  "feedErrors": []
 }
