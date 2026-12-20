@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-20T05:44:12.235522+00:00",
+  "updatedAt": "2026-12-20T06:59:29.025175+00:00",
   "items": [
+    {
+      "id": "bc37c017fb180552ed95",
+      "title": "केंद्रीय स्वास्थ्य मंत्री श्री जे. पी. नड्डा ने एम्स, नई दिल्ली के 52वें दीक्षांत समारोह को संबोधित किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351921",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T06:59:27.584463+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "9447c25b122dde39b4e8",
+      "title": "निर्यात ऋण को सुदृढ़ करने और निर्यात वृद्धि को बढ़ावा देने के लिए सरकार ने प्रयास तेज किए",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351890",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T06:59:27.584456+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "9138763fdfc0ac2f7105",
+      "title": "भारत, किफायती स्वास्थ्य सेवाओं, औषधीय नवाचार और निवारक चिकित्सा के क्षेत्र में वैश्विक गंतव्य के रूप में उभर रहा है: डॉ. जितेंद्र सिंह",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351943",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T06:59:27.584449+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "f7d8feeed5fc54f663d8",
+      "title": "आर्टिफिशियल इंटैलिजेंस, डीप टेक और क्वांटम टेक्नोलॉजी अगली औद्योगिक क्रांति को आकार देंगी: केंद्रीय मंत्री डॉ. जितेंद्र सिंह",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351918",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T06:59:27.584441+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "aca29e4fe3f1b60c0c6b",
+      "title": "भारतीय नौसेना ने एएसडब्ल्यू शैलो वॉटर क्राफ्ट आईएनएस अमिनी और डाइविंग सपोर्ट क्राफ्ट डीएससी ए22 को नौसेना में शामिल किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351926",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T06:59:27.584434+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "60fc348ded0525e6c732",
+      "title": "गति शक्ति विश्वविद्यालय विनिर्माण क्षेत्र, टनल इंजीनियरिंग, रक्षा लॉजिस्टिक्स और समाधान की सोच को आगे बढ़ाएगा: श्री अश्विनी वैष्णव",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351938",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T06:59:27.584426+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "f1572fd6ef8770451857",
+      "title": "प्रधानमंत्री ने डोमिनिका के प्रधानमंत्री के रूप में पुनः निर्वाचित होने पर रूजवेल्ट स्केरिट को बधाई दी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351915",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T06:59:27.584419+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "58123578b8c8226528ee",
+      "title": "उपराष्ट्रपति श्री सी. पी. राधाकृष्णन ने उपराष्ट्रपति भवन में क्रिसमस भोज का आयोजन किया; क्रिसमस की शुभकामनाएं दीं",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351925",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T06:59:27.584411+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "9018e57df6dbb3b3a041",
+      "title": "राष्ट्रीय समाज रक्षा संस्थान ने वरिष्ठ नागरिकों की देखभाल के लिए कुशल कार्यबल तैयार करने के उद्देश्य से ‘जेरियाट्रिक केयर प्रोवाइडर’ (बुजुर्गों की देखभाल करने वाले) पाठ्यक्रम हेतु आवेदन आमंत्रित किए",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351976",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T06:59:27.584404+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "1c2bc83e391eff6e813e",
+      "title": "राष्ट्रीय औषधीय शिक्षा एवं अनुसंधान संस्थान (नाइपर) हाजीपुर में 8वां वार्षिक दीक्षांत समारोह आयोजित किया गया 70 छात्रों को डिग्रियां प्रदान की गईं, चार को स्वर्ण पदक मिले",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351979",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T06:59:27.584389+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "1391f8f317e7c5a372e8",
+      "title": "नवनियुक्त वैज्ञानिकों के लिए अभिमुखीकरण कार्यक्रम, 14-19 दिसंबर, 2026 सीएसआईआर-एचआरडीसी परिसर, गाजियाबाद",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351975",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T06:59:27.584381+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "6124ee058ff756b8293d",
+      "title": "सोशल मीडिया और गेमिंग प्लेटफॉर्म के लिए बच्चों की सुरक्षा से जुड़े दिशा-निर्देशों के मसौदे पर आम लोगों से सुझाव आमंत्रित",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351978",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T06:59:27.584374+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "6d7d85c8c45637319c6e",
+      "title": "रक्षा राज्य मंत्री श्री संजय सेठ ने रांची में पूर्व सैनिकों के लिए रोजगार मेले का शुभारंभ किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352023",
+      "source": "PIB Hindi",
+      "category": "jobs",
+      "publishedAt": "2026-12-20T06:59:27.584366+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "cb646a81aca4d941197b",
+      "title": "वित्तीय समावेशन परिपूर्णता अभियान की प्रगति - 21 अक्टूबर 2026 से 15 जनवरी 2027 तक",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352040",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T06:59:27.584359+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "8b2554d59be2cad7ecc7",
+      "title": "वैज्ञानिक प्रगति और नैतिक उत्तरदायित्व को साथ-साथ आगे बढ़ना चाहिए: लोक सभा अध्यक्ष",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351987",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T06:59:27.584352+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "2b3444240c28c0f122f6",
+      "title": "आईएचएम लखनऊ ने वाराणसी की पाक कला विरासत को बढ़ावा देने के लिए कार्यक्रम का आयोजन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352022",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T06:59:27.584344+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "a32de1eee7819e2fa387",
+      "title": "रक्षा मंत्री नई दिल्ली में मिस्र के रक्षा मंत्री के साथ द्विपक्षीय वार्ता करेंगे",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352024",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T06:59:27.584336+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "2c6768820114440371f1",
+      "title": "भारतीय वायु सेना तांबरम एयर फोर्स स्टेशन में स्वदेशी एचटीटी-40 (अंकुर) बुनियादी प्रशिक्षक विमान को अपने बेड़े में शामिल करेगी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352038",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T06:59:27.584327+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "e7d175be46d566584abc",
+      "title": "प्रधानमंत्री ने गीता जयंती पर नागरिकों को शुभकामनाएँ दीं",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352035",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T06:59:27.584316+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "43316dcd411b09f02fec",
+      "title": "प्रधानमंत्री ने राजस्थान के नागौर में घटी दुर्घटना में लोगों की मृत्यु पर शोक व्यक्त किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352036",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T06:59:27.584285+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "da10b43132385c1712ec",
       "title": "‘सारस शक्ति कलेक्शन’ पैवेलियन का उद्घाटन किया गया। यह इंडिया विमेन ट्रेड फेयर 2026 में बेहतरीन हथकरघा और हस्तशिल्प उत्पाद लेकर आया है",
@@ -39,166 +239,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-20T05:44:10.713949+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "bc37c017fb180552ed95",
-      "title": "केंद्रीय स्वास्थ्य मंत्री श्री जे. पी. नड्डा ने एम्स, नई दिल्ली के 52वें दीक्षांत समारोह को संबोधित किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351921",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T05:44:10.713939+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "9447c25b122dde39b4e8",
-      "title": "निर्यात ऋण को सुदृढ़ करने और निर्यात वृद्धि को बढ़ावा देने के लिए सरकार ने प्रयास तेज किए",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351890",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T05:44:10.713930+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "9138763fdfc0ac2f7105",
-      "title": "भारत, किफायती स्वास्थ्य सेवाओं, औषधीय नवाचार और निवारक चिकित्सा के क्षेत्र में वैश्विक गंतव्य के रूप में उभर रहा है: डॉ. जितेंद्र सिंह",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351943",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T05:44:10.713921+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "f7d8feeed5fc54f663d8",
-      "title": "आर्टिफिशियल इंटैलिजेंस, डीप टेक और क्वांटम टेक्नोलॉजी अगली औद्योगिक क्रांति को आकार देंगी: केंद्रीय मंत्री डॉ. जितेंद्र सिंह",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351918",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T05:44:10.713910+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "aca29e4fe3f1b60c0c6b",
-      "title": "भारतीय नौसेना ने एएसडब्ल्यू शैलो वॉटर क्राफ्ट आईएनएस अमिनी और डाइविंग सपोर्ट क्राफ्ट डीएससी ए22 को नौसेना में शामिल किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351926",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T05:44:10.713901+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "60fc348ded0525e6c732",
-      "title": "गति शक्ति विश्वविद्यालय विनिर्माण क्षेत्र, टनल इंजीनियरिंग, रक्षा लॉजिस्टिक्स और समाधान की सोच को आगे बढ़ाएगा: श्री अश्विनी वैष्णव",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351938",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T05:44:10.713891+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "f1572fd6ef8770451857",
-      "title": "प्रधानमंत्री ने डोमिनिका के प्रधानमंत्री के रूप में पुनः निर्वाचित होने पर रूजवेल्ट स्केरिट को बधाई दी",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351915",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T05:44:10.713881+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "58123578b8c8226528ee",
-      "title": "उपराष्ट्रपति श्री सी. पी. राधाकृष्णन ने उपराष्ट्रपति भवन में क्रिसमस भोज का आयोजन किया; क्रिसमस की शुभकामनाएं दीं",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351925",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T05:44:10.713872+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "9018e57df6dbb3b3a041",
-      "title": "राष्ट्रीय समाज रक्षा संस्थान ने वरिष्ठ नागरिकों की देखभाल के लिए कुशल कार्यबल तैयार करने के उद्देश्य से ‘जेरियाट्रिक केयर प्रोवाइडर’ (बुजुर्गों की देखभाल करने वाले) पाठ्यक्रम हेतु आवेदन आमंत्रित किए",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351976",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T05:44:10.713862+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "1c2bc83e391eff6e813e",
-      "title": "राष्ट्रीय औषधीय शिक्षा एवं अनुसंधान संस्थान (नाइपर) हाजीपुर में 8वां वार्षिक दीक्षांत समारोह आयोजित किया गया 70 छात्रों को डिग्रियां प्रदान की गईं, चार को स्वर्ण पदक मिले",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351979",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T05:44:10.713844+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "1391f8f317e7c5a372e8",
-      "title": "नवनियुक्त वैज्ञानिकों के लिए अभिमुखीकरण कार्यक्रम, 14-19 दिसंबर, 2026 सीएसआईआर-एचआरडीसी परिसर, गाजियाबाद",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351975",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T05:44:10.713833+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "6124ee058ff756b8293d",
-      "title": "सोशल मीडिया और गेमिंग प्लेटफॉर्म के लिए बच्चों की सुरक्षा से जुड़े दिशा-निर्देशों के मसौदे पर आम लोगों से सुझाव आमंत्रित",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351978",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T05:44:10.713822+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "6d7d85c8c45637319c6e",
-      "title": "रक्षा राज्य मंत्री श्री संजय सेठ ने रांची में पूर्व सैनिकों के लिए रोजगार मेले का शुभारंभ किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352023",
-      "source": "PIB Hindi",
-      "category": "jobs",
-      "publishedAt": "2026-12-20T05:44:10.713811+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "8b2554d59be2cad7ecc7",
-      "title": "वैज्ञानिक प्रगति और नैतिक उत्तरदायित्व को साथ-साथ आगे बढ़ना चाहिए: लोक सभा अध्यक्ष",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351987",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T05:44:10.713801+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "2b3444240c28c0f122f6",
-      "title": "आईएचएम लखनऊ ने वाराणसी की पाक कला विरासत को बढ़ावा देने के लिए कार्यक्रम का आयोजन किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352022",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T05:44:10.713786+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "a32de1eee7819e2fa387",
-      "title": "रक्षा मंत्री नई दिल्ली में मिस्र के रक्षा मंत्री के साथ द्विपक्षीय वार्ता करेंगे",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352024",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T05:44:10.713752+00:00",
       "kind": "automatic"
     },
     {
@@ -2459,46 +2499,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-15T10:55:16.828891+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "5067a3f146ba885f77cf",
-      "title": "नेशनल RAMP कॉन्क्लेव और नेशनल MSME काउंसिल की 6वीं बैठक में डिजिटलीकरण, सस्टेनेबिलिटी, उद्यमिता और MSME विकास के क्षेत्र में राज्यों की ओर से किए गए नवाचारों को प्रदर्शित किया गया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349738",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-15T10:55:16.828861+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "55d276e23339d3aae7cd",
-      "title": "माय भारत की ओर से 15 से 30 दिसंबर तक पूरे उत्तराखंड में 'विकसित भारत युवा संवाद - नारी शक्ति संस्करण' का आयोजन किया जाएगा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349665",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-15T10:55:16.828828+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ff1ddcdae4052976ffa0",
-      "title": "G20 समिट के दौरान प्रधानमंत्री की टिप्पणी: Session 1 “Growth and Deregulation\"",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349656",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-15T10:55:16.828803+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b5004c6f81d21058147d",
-      "title": "प्रधानमंत्री ने मियामी में जी-20 लीडर्स के शिखर सम्मेलन के उद्घाटन पूर्ण सत्र को संबोधित किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349736",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-15T10:55:16.828782+00:00",
       "kind": "automatic"
     }
   ],
