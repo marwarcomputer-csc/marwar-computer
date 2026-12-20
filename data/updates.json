@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-20T15:45:32.625416+00:00",
+  "updatedAt": "2026-12-20T17:02:13.257886+00:00",
   "items": [
+    {
+      "id": "6124ee058ff756b8293d",
+      "title": "सोशल मीडिया और गेमिंग प्लेटफॉर्म के लिए बच्चों की सुरक्षा से जुड़े दिशा-निर्देशों के मसौदे पर आम लोगों से सुझाव आमंत्रित",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351978",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T17:02:11.678565+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "6d7d85c8c45637319c6e",
+      "title": "रक्षा राज्य मंत्री श्री संजय सेठ ने रांची में पूर्व सैनिकों के लिए रोजगार मेले का शुभारंभ किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352023",
+      "source": "PIB Hindi",
+      "category": "jobs",
+      "publishedAt": "2026-12-20T17:02:11.678557+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "cb646a81aca4d941197b",
+      "title": "वित्तीय समावेशन परिपूर्णता अभियान की प्रगति - 21 अक्टूबर 2026 से 15 जनवरी 2027 तक",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352040",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T17:02:11.678550+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "8b2554d59be2cad7ecc7",
+      "title": "वैज्ञानिक प्रगति और नैतिक उत्तरदायित्व को साथ-साथ आगे बढ़ना चाहिए: लोक सभा अध्यक्ष",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351987",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T17:02:11.678543+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "2b3444240c28c0f122f6",
+      "title": "आईएचएम लखनऊ ने वाराणसी की पाक कला विरासत को बढ़ावा देने के लिए कार्यक्रम का आयोजन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352022",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T17:02:11.678535+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "a32de1eee7819e2fa387",
+      "title": "रक्षा मंत्री नई दिल्ली में मिस्र के रक्षा मंत्री के साथ द्विपक्षीय वार्ता करेंगे",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352024",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T17:02:11.678528+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "2c6768820114440371f1",
+      "title": "भारतीय वायु सेना तांबरम एयर फोर्स स्टेशन में स्वदेशी एचटीटी-40 (अंकुर) बुनियादी प्रशिक्षक विमान को अपने बेड़े में शामिल करेगी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352038",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T17:02:11.678520+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "e7d175be46d566584abc",
+      "title": "प्रधानमंत्री ने गीता जयंती पर नागरिकों को शुभकामनाएँ दीं",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352035",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T17:02:11.678513+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "43316dcd411b09f02fec",
+      "title": "प्रधानमंत्री ने राजस्थान के नागौर में घटी दुर्घटना में लोगों की मृत्यु पर शोक व्यक्त किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352036",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T17:02:11.678506+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "ea79d497931de0560c54",
+      "title": "एक हज़ार यूएलबी तक कवरेज का विस्तार करने और संगोष्ठी से प्राप्त सीख के आधार पर शहरी भूमि प्रशासन को मजबूत बनाने पर ध्यान केंद्रित करते हुए नक्शा पर राष्ट्रीय संगोष्ठी संपन्न",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352083",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T17:02:11.678498+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "37546f8a17339ebaebd5",
+      "title": "राष्ट्रीय जैव विविधता प्राधिकरण ने जैव विविधता संरक्षण और सामुदायिक कल्याण के लिए पहुँच और लाभ साझाकरण व्यवस्था के तहत 13.97 करोड़ रुपये वितरित किए",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352085",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T17:02:11.678490+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "e6df87962209cbf65784",
+      "title": "भारत 'विश्व की फार्मेसी' से 'ग्लोबल फार्मा पावरहाउस' बनने की ओर अग्रसर; फार्मास्युटिकल उद्योग को अगली पीढ़ी के स्वास्थ्य नवाचारों में भागीदार बनना होगा: डॉ. जितेंद्र सिंह",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352109",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T17:02:11.678483+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "d6c9f47c0ff8901a56c6",
+      "title": "आज, 20 दिसंबर 2026 को संसद में सभी राजनीतिक दलों के नेताओं के साथ बैठक हुई",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352108",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T17:02:11.678474+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "2c225223f802e3c102a4",
+      "title": "10वां ‘सिद्ध दिवस’ कल चेन्नई में ‘सिद्ध फॉर वन हेल्थ’ थीम के साथ मनाया जाएगा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352122",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T17:02:11.678466+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "f9cc65dd3e3ec9274184",
+      "title": "केंद्रीय स्वास्थ्य सचिव पुण्य सलिला श्रीवास्तव ने एनडीडीटीसी, एम्स नई दिल्ली का दौरा किया, देशभर में नशा मुक्ति उपचार सेवाओं को मजबूत करने की पहलों की समीक्षा की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352159",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T17:02:11.678459+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "c7367ba2d2944ea624b6",
+      "title": "भारतीय वन सेवा संघ की केंद्रीय इकाई की वार्षिक आम सभा की बैठक नई दिल्ली में आयोजित",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352139",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T17:02:11.678450+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "3867216481832815261e",
+      "title": "प्रधानमंत्री ने सशस्त्र सीमा बल के स्थापना दिवस पर जवानों को शुभकामनाएँ दीं",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352141",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T17:02:11.678443+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "11b1e887fbb030cdb709",
+      "title": "वन्यजीव संरक्षण जागरूकता और प्रकृति शिक्षा को बढ़ावा देने के लिए राष्ट्रीय प्राणी उद्यान ने 26वीं ‘संडे बर्ड वॉक’ का आयोजन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352147",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T17:02:11.678434+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b27a72237a8222e65e79",
+      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने गुजरात के सूरत में हुई एक दुर्घटना में लोगों की जान जाने पर शोक व्यक्त किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352179",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T17:02:11.678423+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "d9d7f058a196dce20e89",
+      "title": "शिक्षा प्रत्येक बच्चे तक पहुंचनी चाहिए; भौगोलिक परिस्थितियां अथवा आर्थिक सीमाएं शिक्षा प्राप्ति में बाधक नहीं बननी चाहिए: लोक सभा अध्यक्ष",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352160",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-20T17:02:11.678385+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "9018e57df6dbb3b3a041",
       "title": "राष्ट्रीय समाज रक्षा संस्थान ने वरिष्ठ नागरिकों की देखभाल के लिए कुशल कार्यबल तैयार करने के उद्देश्य से ‘जेरियाट्रिक केयर प्रोवाइडर’ (बुजुर्गों की देखभाल करने वाले) पाठ्यक्रम हेतु आवेदन आमंत्रित किए",
@@ -29,176 +229,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-20T15:45:30.967063+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "6124ee058ff756b8293d",
-      "title": "सोशल मीडिया और गेमिंग प्लेटफॉर्म के लिए बच्चों की सुरक्षा से जुड़े दिशा-निर्देशों के मसौदे पर आम लोगों से सुझाव आमंत्रित",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351978",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T15:45:30.967053+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "6d7d85c8c45637319c6e",
-      "title": "रक्षा राज्य मंत्री श्री संजय सेठ ने रांची में पूर्व सैनिकों के लिए रोजगार मेले का शुभारंभ किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352023",
-      "source": "PIB Hindi",
-      "category": "jobs",
-      "publishedAt": "2026-12-20T15:45:30.967043+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "cb646a81aca4d941197b",
-      "title": "वित्तीय समावेशन परिपूर्णता अभियान की प्रगति - 21 अक्टूबर 2026 से 15 जनवरी 2027 तक",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352040",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T15:45:30.967036+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "8b2554d59be2cad7ecc7",
-      "title": "वैज्ञानिक प्रगति और नैतिक उत्तरदायित्व को साथ-साथ आगे बढ़ना चाहिए: लोक सभा अध्यक्ष",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351987",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T15:45:30.967027+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "2b3444240c28c0f122f6",
-      "title": "आईएचएम लखनऊ ने वाराणसी की पाक कला विरासत को बढ़ावा देने के लिए कार्यक्रम का आयोजन किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352022",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T15:45:30.967018+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "a32de1eee7819e2fa387",
-      "title": "रक्षा मंत्री नई दिल्ली में मिस्र के रक्षा मंत्री के साथ द्विपक्षीय वार्ता करेंगे",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352024",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T15:45:30.967009+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "2c6768820114440371f1",
-      "title": "भारतीय वायु सेना तांबरम एयर फोर्स स्टेशन में स्वदेशी एचटीटी-40 (अंकुर) बुनियादी प्रशिक्षक विमान को अपने बेड़े में शामिल करेगी",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352038",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T15:45:30.967000+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "e7d175be46d566584abc",
-      "title": "प्रधानमंत्री ने गीता जयंती पर नागरिकों को शुभकामनाएँ दीं",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352035",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T15:45:30.966990+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "43316dcd411b09f02fec",
-      "title": "प्रधानमंत्री ने राजस्थान के नागौर में घटी दुर्घटना में लोगों की मृत्यु पर शोक व्यक्त किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352036",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T15:45:30.966981+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ea79d497931de0560c54",
-      "title": "एक हज़ार यूएलबी तक कवरेज का विस्तार करने और संगोष्ठी से प्राप्त सीख के आधार पर शहरी भूमि प्रशासन को मजबूत बनाने पर ध्यान केंद्रित करते हुए नक्शा पर राष्ट्रीय संगोष्ठी संपन्न",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352083",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T15:45:30.966971+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "37546f8a17339ebaebd5",
-      "title": "राष्ट्रीय जैव विविधता प्राधिकरण ने जैव विविधता संरक्षण और सामुदायिक कल्याण के लिए पहुँच और लाभ साझाकरण व्यवस्था के तहत 13.97 करोड़ रुपये वितरित किए",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352085",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T15:45:30.966959+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "e6df87962209cbf65784",
-      "title": "भारत 'विश्व की फार्मेसी' से 'ग्लोबल फार्मा पावरहाउस' बनने की ओर अग्रसर; फार्मास्युटिकल उद्योग को अगली पीढ़ी के स्वास्थ्य नवाचारों में भागीदार बनना होगा: डॉ. जितेंद्र सिंह",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352109",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T15:45:30.966948+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "d6c9f47c0ff8901a56c6",
-      "title": "आज, 20 दिसंबर 2026 को संसद में सभी राजनीतिक दलों के नेताओं के साथ बैठक हुई",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352108",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T15:45:30.966936+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "2c225223f802e3c102a4",
-      "title": "10वां ‘सिद्ध दिवस’ कल चेन्नई में ‘सिद्ध फॉर वन हेल्थ’ थीम के साथ मनाया जाएगा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352122",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T15:45:30.966926+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "c7367ba2d2944ea624b6",
-      "title": "भारतीय वन सेवा संघ की केंद्रीय इकाई की वार्षिक आम सभा की बैठक नई दिल्ली में आयोजित",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352139",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T15:45:30.966915+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "3867216481832815261e",
-      "title": "प्रधानमंत्री ने सशस्त्र सीमा बल के स्थापना दिवस पर जवानों को शुभकामनाएँ दीं",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352141",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T15:45:30.966901+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "11b1e887fbb030cdb709",
-      "title": "वन्यजीव संरक्षण जागरूकता और प्रकृति शिक्षा को बढ़ावा देने के लिए राष्ट्रीय प्राणी उद्यान ने 26वीं ‘संडे बर्ड वॉक’ का आयोजन किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352147",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T15:45:30.966863+00:00",
       "kind": "automatic"
     },
     {
@@ -2469,36 +2499,6 @@
       "source": "PIB Hindi",
       "category": "schemes",
       "publishedAt": "2026-12-15T12:42:00.602923+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "59dbcd1378786caaa2c1",
-      "title": "ओएफबी से गठित 7 नए रक्षा सार्वजनिक क्षेत्र के उपक्रमों (डीपीएसयू) के पांच वर्ष पूरे होने पर रक्षा मंत्री ने कहा—उत्पादन-केंद्रित संगठनों से नवाचार-संचालित उद्यमों के रूप में विकसित होने के लिए स्वदेशी अनुसंधान एवं विकास, उन्नत विनिर्माण और ",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349826",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-15T12:42:00.602911+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "f43025a9eaad77a9f723",
-      "title": "मेरा युवा भारत के ‘विकसित भारत के लिए नशा मुक्त युवा’ अभियान के 13वें सप्ताह में 53,300 से अधिक युवाओं ने लिया भाग",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349831",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-15T12:42:00.602897+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "4d9ca35344ac23e4873a",
-      "title": "प्रधानमंत्री मोदी के विजन से हैदराबाद में भारत के पहले दुर्लभ मृदा स्थाई चुबंक विनिर्माण संयंत्र की स्थापना को मिली गति",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349850",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-15T12:42:00.602885+00:00",
       "kind": "automatic"
     }
   ],
