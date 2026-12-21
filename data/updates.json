@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-21T10:59:38.257978+00:00",
+  "updatedAt": "2026-12-21T11:54:20.831332+00:00",
   "items": [
+    {
+      "id": "8d25aca9960919263d71",
+      "title": "राष्ट्रीय एकीकृत आतिथ्य उद्योग डेटाबेस (निधि+) को बढ़ावा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352338",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T11:54:19.235278+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b87a9f4eb415d77b6094",
+      "title": "केरलम में पर्यटन स्थलों का विकास",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352339",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T11:54:19.235267+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "9dada5c8f73b9b01c5a1",
+      "title": "हिमालयी राज्यों में विदेशी पर्यटन को बढ़ावा देना",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352402",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T11:54:19.235256+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "d1e07449f0013be577be",
+      "title": "नवीनतम 2022-23 आधार वर्ष श्रृंखला में कार्यप्रणाली संबंधी सुधार और नए डेटासेट शामिल किए जाने के परिणामस्वरूप विनिर्माण सहित प्रमुख क्षेत्रों के लिए सकल मूल्य वर्धन अनुमान में संशोधन",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352322",
+      "source": "PIB Hindi",
+      "category": "results",
+      "publishedAt": "2026-12-21T11:54:19.235245+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "c0228f8ed1118d8f8964",
+      "title": "सरकार अनौपचारिक क्षेत्र विशेष रूप से ग्रामीण और कम विकसित क्षेत्रों में सूक्ष्म और लघु उद्यमों की उत्पादकता, प्रतिस्पर्धा करने की क्षमता और रोजगार क्षमता को बेहतर बनाने के लिए कई पहल क्रियान्वित कर रही है",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352341",
+      "source": "PIB Hindi",
+      "category": "jobs",
+      "publishedAt": "2026-12-21T11:54:19.235231+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "82e23b9bf2c80ffe9e2a",
+      "title": "सांख्यिकीय रूपांतरण, विश्लेषण और अनुसंधान हेतु विकसित भारत पहल",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352295",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T11:54:19.235219+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "f3617e54d0327d868b0a",
+      "title": "एमएसएमई के लिए सार्वजनिक खरीद लक्ष्यों का अनुपालन",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352324",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T11:54:19.235208+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "66a3a818d112d78ba736",
+      "title": "एमएसएमई बजट घोषणाओं का कार्यान्वयन",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352310",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T11:54:19.235197+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "dea6055d7982d33109d8",
+      "title": "सीटीआईएल ने भारत की अंतरराष्ट्रीय आर्थिक संधियों के घरेलू कार्यान्वयन पर सम्मेलन आयोजित किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352340",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T11:54:19.235186+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "5d13ca620a1e8f401711",
+      "title": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय के स्टार्टअप हब की जेनेसिस इन्वेस्टर कनेक्ट श्रृंखला का लखनऊ में शुभारंभ, 50 से अधिक स्टार्टअप और 20 से अधिक निवेशक एक मंच पर एकत्रित",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352380",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T11:54:19.235165+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b57a8c8e0e2b1b6595c2",
+      "title": "प्रधानमंत्री 22 दिसंबर को वाराणसी का दौरा करेंगे",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352383",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T11:54:19.235091+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "dc6974aeb17f0f7b1109",
+      "title": "कौशल विकास एवं उद्यमशीलता मंत्रालय का रोजगार के लिए तैयार कार्यबल के निर्माण हेतु 60,000 करोड़ रुपये की पीएम-सेतु योजना में उद्योग जगत की अधिक भागीदारी पर जोर",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352369",
+      "source": "PIB Hindi",
+      "category": "jobs",
+      "publishedAt": "2026-12-21T11:54:19.235080+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "2a63705be42b65ffd101",
+      "title": "पत्रकार कल्याण योजना (जेडब्ल्यूएस) के तहत दिवंगत पत्रकारों के 35 परिवारों और गंभीर बीमारियों से पीड़ित दो पत्रकारों को वित्तीय सहायता देने की मंजूरी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352370",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-21T11:54:19.235068+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "d512eb93bbf4c962c87e",
+      "title": "आईआईटी बॉम्बे में नेशनल आयुर्वेद एआई चैलेंज संपन्न",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352425",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T11:54:19.235045+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "943b96cb133a14185a68",
+      "title": "संपीड़ित बायोगैस (सीबीजी) को बढ़ावा देने की दिशा में पेट्रोलियम और प्राकृतिक गैस मंत्रालय की पहल",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352381",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T11:54:19.235034+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "3b294a81a2da7fff9c1b",
+      "title": "राष्ट्रीय खेल प्रशासन अधिनियम, 2025 का कार्यान्वयन",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352415",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T11:54:19.235020+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "1475f8cc39e0c80db0a4",
+      "title": "शंघाई में आयोजित विश्व कौशल प्रतियोगिता 2026 में भारत का प्रदर्शन",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352422",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T11:54:19.235007+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "5ec011214e9f03be9719",
+      "title": "समुद्री सांस्कृतिक विरासत की खोज एवं पड़ताल",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352433",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T11:54:19.234994+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "8483fcd92af0eb968a6c",
+      "title": "भारतीय पुरातत्व सर्वेक्षण (एएसआई) के संरक्षणाधीन केंद्रीय संरक्षित स्मारक",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352443",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T11:54:19.234978+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "ba637cd7d957bb0589ea",
+      "title": "माननीय वाणिज्य एवं उद्योग मंत्री श्री पीयूष गोयल द्वारा राज्य सभा में 'व्यापार समझौतों' पर स्वतः संज्ञान (suo moto) वक्तव्य",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352435",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T11:54:19.234940+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "ba9d31a737d56cf58d21",
       "title": "‘समृद्ध गांव – विकसित भारत’ नामक राष्ट्रीय संवाद में समृद्ध, आत्मनिर्भर एवं सशक्त गांवों से संबंधित ‘विजन 2047’ को प्रस्तुत किया गया",
@@ -29,176 +229,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-21T10:59:36.453404+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "8d25aca9960919263d71",
-      "title": "राष्ट्रीय एकीकृत आतिथ्य उद्योग डेटाबेस (निधि+) को बढ़ावा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352338",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T10:59:36.453387+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b87a9f4eb415d77b6094",
-      "title": "केरलम में पर्यटन स्थलों का विकास",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352339",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T10:59:36.453359+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "9dada5c8f73b9b01c5a1",
-      "title": "हिमालयी राज्यों में विदेशी पर्यटन को बढ़ावा देना",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352402",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T10:59:36.453344+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "d1e07449f0013be577be",
-      "title": "नवीनतम 2022-23 आधार वर्ष श्रृंखला में कार्यप्रणाली संबंधी सुधार और नए डेटासेट शामिल किए जाने के परिणामस्वरूप विनिर्माण सहित प्रमुख क्षेत्रों के लिए सकल मूल्य वर्धन अनुमान में संशोधन",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352322",
-      "source": "PIB Hindi",
-      "category": "results",
-      "publishedAt": "2026-12-21T10:59:36.453329+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "c0228f8ed1118d8f8964",
-      "title": "सरकार अनौपचारिक क्षेत्र विशेष रूप से ग्रामीण और कम विकसित क्षेत्रों में सूक्ष्म और लघु उद्यमों की उत्पादकता, प्रतिस्पर्धा करने की क्षमता और रोजगार क्षमता को बेहतर बनाने के लिए कई पहल क्रियान्वित कर रही है",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352341",
-      "source": "PIB Hindi",
-      "category": "jobs",
-      "publishedAt": "2026-12-21T10:59:36.453311+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "82e23b9bf2c80ffe9e2a",
-      "title": "सांख्यिकीय रूपांतरण, विश्लेषण और अनुसंधान हेतु विकसित भारत पहल",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352295",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T10:59:36.453302+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "f3617e54d0327d868b0a",
-      "title": "एमएसएमई के लिए सार्वजनिक खरीद लक्ष्यों का अनुपालन",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352324",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T10:59:36.453292+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "66a3a818d112d78ba736",
-      "title": "एमएसएमई बजट घोषणाओं का कार्यान्वयन",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352310",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T10:59:36.453282+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "dea6055d7982d33109d8",
-      "title": "सीटीआईएल ने भारत की अंतरराष्ट्रीय आर्थिक संधियों के घरेलू कार्यान्वयन पर सम्मेलन आयोजित किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352340",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T10:59:36.453272+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "5d13ca620a1e8f401711",
-      "title": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय के स्टार्टअप हब की जेनेसिस इन्वेस्टर कनेक्ट श्रृंखला का लखनऊ में शुभारंभ, 50 से अधिक स्टार्टअप और 20 से अधिक निवेशक एक मंच पर एकत्रित",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352380",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T10:59:36.453261+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b57a8c8e0e2b1b6595c2",
-      "title": "प्रधानमंत्री 22 दिसंबर को वाराणसी का दौरा करेंगे",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352383",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T10:59:36.453248+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "dc6974aeb17f0f7b1109",
-      "title": "कौशल विकास एवं उद्यमशीलता मंत्रालय का रोजगार के लिए तैयार कार्यबल के निर्माण हेतु 60,000 करोड़ रुपये की पीएम-सेतु योजना में उद्योग जगत की अधिक भागीदारी पर जोर",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352369",
-      "source": "PIB Hindi",
-      "category": "jobs",
-      "publishedAt": "2026-12-21T10:59:36.453237+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "2a63705be42b65ffd101",
-      "title": "पत्रकार कल्याण योजना (जेडब्ल्यूएस) के तहत दिवंगत पत्रकारों के 35 परिवारों और गंभीर बीमारियों से पीड़ित दो पत्रकारों को वित्तीय सहायता देने की मंजूरी",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352370",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-21T10:59:36.453227+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "d512eb93bbf4c962c87e",
-      "title": "आईआईटी बॉम्बे में नेशनल आयुर्वेद एआई चैलेंज संपन्न",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352425",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T10:59:36.453214+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "943b96cb133a14185a68",
-      "title": "संपीड़ित बायोगैस (सीबीजी) को बढ़ावा देने की दिशा में पेट्रोलियम और प्राकृतिक गैस मंत्रालय की पहल",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352381",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T10:59:36.453202+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "3b294a81a2da7fff9c1b",
-      "title": "राष्ट्रीय खेल प्रशासन अधिनियम, 2025 का कार्यान्वयन",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352415",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T10:59:36.453185+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "1475f8cc39e0c80db0a4",
-      "title": "शंघाई में आयोजित विश्व कौशल प्रतियोगिता 2026 में भारत का प्रदर्शन",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352422",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T10:59:36.453140+00:00",
       "kind": "automatic"
     },
     {
@@ -2469,36 +2499,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-16T10:57:19.351657+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "bfe5c1bb0d68290bc873",
-      "title": "360वें प्रकाश पर्व के लिए भारतीय रेल की विशेष तैयारी",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350002",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-16T09:59:16.559120+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "334675e93d67ad03edf2",
-      "title": "केंद्रीय मंत्री श्री सी. आर. पाटिल ने लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकालने की भारत की ऐतिहासिक उपलब्धि का उत्सव मनाया और इसमें जल व स्वच्छता की भूमिका को रेखांकित किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350049",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-16T09:05:00.801264+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "7c856c8f8cdfdc6bb8ec",
-      "title": "भारत की राष्ट्रपति 16 से 24 दिसंबर, 2026 तक तमिलनाडु, पुडुचेरी और तेलंगाना का दौरा करेंगी",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349986",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-16T09:05:00.801255+00:00",
       "kind": "automatic"
     }
   ],
