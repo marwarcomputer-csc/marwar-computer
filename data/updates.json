@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-21T14:12:30.481674+00:00",
+  "updatedAt": "2026-12-21T15:00:16.213555+00:00",
   "items": [
+    {
+      "id": "3614e685bec908b9b223",
+      "title": "देश में बिजली की बढ़ती मांग को पूरा करने के लिए विद्युत की उपलब्धता",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352619",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T15:00:14.742113+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "8d354750553d9a9ed5ae",
+      "title": "एमएसएमई का बंद होना और पंजीकरण रद्द होना",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352647",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T15:00:14.742105+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "403489e767493ea271a2",
+      "title": "एमएसएमई की सार्वजनिक खरीद और डिजिटल कॉमर्स तक पहुंच",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352489",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T15:00:14.742098+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "dda6a845dd9d3da45861",
+      "title": "भारतीय तटरक्षक बल ने गोवा शिपयार्ड लिमिटेड द्वारा निर्मित नई पीढ़ी के तीव्र गश्ती पोत ‘अपराजित’ को अपने बेड़े में शामिल किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352537",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T15:00:14.742091+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "964b05667575f81d8481",
+      "title": "कार्मिक एवं प्रशिक्षण विभाग की वर्षांत समीक्षा 2026",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352614",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T15:00:14.742083+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "ba637cd7d957bb0589ea",
+      "title": "माननीय वाणिज्य एवं उद्योग मंत्री श्री पीयूष गोयल द्वारा राज्य सभा में 'व्यापार समझौतों' पर स्वतः संज्ञान (suo moto) वक्तव्य",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352435",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T15:00:14.742076+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "d895a3b72b9ebb988317",
+      "title": "प्रधानमंत्री ने दिल्ली के संगम विहार में हुई जनहानि पर शोक व्यक्त किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352544",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T15:00:14.742069+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "8b6af452abb390c598da",
+      "title": "राष्ट्रीय सोवा-रिग्पा संस्थान ने आरोग्य भारती के अखिल भारतीय प्रतिनिधि सम्मेलन में भाग लिया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352541",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T15:00:14.742062+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "df4d3ccfa21b9f0f5956",
+      "title": "घरेलू पीएनजी कनेक्शनों की प्रगति: देशभर में 3.2 लाख से अधिक कनेक्शन और 4.8 लाख से अधिक बिल किए गए कनेक्शन दर्ज",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352611",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T15:00:14.742054+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "87fbdcdd29fd30ca97dc",
+      "title": "चेन्नई में “स्वस्थ जीवन के लिए सिद्ध चिकित्सा” (Siddha for One Health) थीम के साथ 10वाँ सिद्ध दिवस मनाया गया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352600",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T15:00:14.742047+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "0fe279e0ec9f4e6cd073",
+      "title": "\"गृह मामलों से संबंधित विभागीय संसदीय स्थायी समिति की 262वीं और 263वीं रिपोर्ट पर प्रेस विज्ञप्ति\"",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352502",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T15:00:14.742039+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "e406751958cd1ab74881",
+      "title": "केन-बेतवा नदी जोड़ो परियोजना की प्रगति",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352514",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-21T15:00:14.742031+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "37d5eccfb32336344e0e",
+      "title": "नमामि गंगे कार्यक्रम की प्रगति तथा प्रदूषित नदी खंडों का उपचार",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352520",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T15:00:14.742024+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "7aeaeec395aff85fb295",
+      "title": "मैसूरु नगर निगम ने धार्मिक चित्रों के सम्मानजनक निपटान की पहल का नेतृत्व किया, आस्था के साथ पर्यावरणीय जिम्मेदारी का समन्वय",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352595",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T15:00:14.742016+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "ba03c17143ae29dbf696",
+      "title": "भारतीय अंतर्देशीय जलमार्ग प्राधिकरण ने 'स्टैच्यू ऑफ यूनिटी' को 'स्टैच्यू ऑफ वननेस' से जोड़ने वाले नर्मदा नदी क्रूज सर्किट की प्रगति की समीक्षा की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352631",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T15:00:14.742008+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "8364c7fa44b75b1a8b02",
+      "title": "केंद्रीय योग एवं प्राकृतिक चिकित्सा अनुसंधान परिषद में विश्व मेडिटेशन दिवस 2026 मनाया गया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352616",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T15:00:14.741999+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "f12541f285d370924802",
+      "title": "वर्षांत समीक्षा 2026 - सहकारिता मंत्रालय: “सहकार से समृद्धि”",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352563",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T15:00:14.741991+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "1a8e944bd19f7dbabdfa",
+      "title": "सीईओ गोलमेज बैठक में भारत के घरेलू चिकित्सा उपकरण विनिर्माण इकोसिस्टम को सुदृढ़ बनाने के लिए पीएलआई-एमडी 2.0 के तहत अवसरों पर चर्चा की गई",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352643",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T15:00:14.741974+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "d066071082197e81af4c",
+      "title": "भारत की राष्ट्रपति हैदराबाद स्थित अंग्रेजी एवं विदेशी भाषा विश्वविद्यालय के द्वितीय दीक्षांत समारोह में शामिल हुईं",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352644",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T15:00:14.741962+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "c6ad2e46b5fdd4297d60",
+      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज वीडियो कॉन्फ्रेंसिंग के माध्यम से श्री स्वामीनारायण गुरुकुल, मेमनगर के स्वर्ण जयंती महोत्सव को संबोधित किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352646",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-21T15:00:14.741929+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "6740b3a4d9db35caaa9e",
       "title": "महाराष्ट्र में कागल-सतारा खंड को छह लेन बनाने का शेष कार्य पूरा करने के लिए एनएचएआई को ठेका आवंटित किया गया",
@@ -29,176 +229,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-21T14:12:29.149771+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "3614e685bec908b9b223",
-      "title": "देश में बिजली की बढ़ती मांग को पूरा करने के लिए विद्युत की उपलब्धता",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352619",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T14:12:29.149762+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "403489e767493ea271a2",
-      "title": "एमएसएमई की सार्वजनिक खरीद और डिजिटल कॉमर्स तक पहुंच",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352489",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T14:12:29.149754+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "dda6a845dd9d3da45861",
-      "title": "भारतीय तटरक्षक बल ने गोवा शिपयार्ड लिमिटेड द्वारा निर्मित नई पीढ़ी के तीव्र गश्ती पोत ‘अपराजित’ को अपने बेड़े में शामिल किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352537",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T14:12:29.149745+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "964b05667575f81d8481",
-      "title": "कार्मिक एवं प्रशिक्षण विभाग की वर्षांत समीक्षा 2026",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352614",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T14:12:29.149735+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ba637cd7d957bb0589ea",
-      "title": "माननीय वाणिज्य एवं उद्योग मंत्री श्री पीयूष गोयल द्वारा राज्य सभा में 'व्यापार समझौतों' पर स्वतः संज्ञान (suo moto) वक्तव्य",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352435",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T14:12:29.149725+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "d895a3b72b9ebb988317",
-      "title": "प्रधानमंत्री ने दिल्ली के संगम विहार में हुई जनहानि पर शोक व्यक्त किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352544",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T14:12:29.149715+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "8b6af452abb390c598da",
-      "title": "राष्ट्रीय सोवा-रिग्पा संस्थान ने आरोग्य भारती के अखिल भारतीय प्रतिनिधि सम्मेलन में भाग लिया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352541",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T14:12:29.149705+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "df4d3ccfa21b9f0f5956",
-      "title": "घरेलू पीएनजी कनेक्शनों की प्रगति: देशभर में 3.2 लाख से अधिक कनेक्शन और 4.8 लाख से अधिक बिल किए गए कनेक्शन दर्ज",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352611",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T14:12:29.149696+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "87fbdcdd29fd30ca97dc",
-      "title": "चेन्नई में “स्वस्थ जीवन के लिए सिद्ध चिकित्सा” (Siddha for One Health) थीम के साथ 10वाँ सिद्ध दिवस मनाया गया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352600",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T14:12:29.149688+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "0fe279e0ec9f4e6cd073",
-      "title": "\"गृह मामलों से संबंधित विभागीय संसदीय स्थायी समिति की 262वीं और 263वीं रिपोर्ट पर प्रेस विज्ञप्ति\"",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352502",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T14:12:29.149679+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "e406751958cd1ab74881",
-      "title": "केन-बेतवा नदी जोड़ो परियोजना की प्रगति",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352514",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-21T14:12:29.149669+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "37d5eccfb32336344e0e",
-      "title": "नमामि गंगे कार्यक्रम की प्रगति तथा प्रदूषित नदी खंडों का उपचार",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352520",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T14:12:29.149660+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "7aeaeec395aff85fb295",
-      "title": "मैसूरु नगर निगम ने धार्मिक चित्रों के सम्मानजनक निपटान की पहल का नेतृत्व किया, आस्था के साथ पर्यावरणीय जिम्मेदारी का समन्वय",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352595",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T14:12:29.149650+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ba03c17143ae29dbf696",
-      "title": "भारतीय अंतर्देशीय जलमार्ग प्राधिकरण ने 'स्टैच्यू ऑफ यूनिटी' को 'स्टैच्यू ऑफ वननेस' से जोड़ने वाले नर्मदा नदी क्रूज सर्किट की प्रगति की समीक्षा की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352631",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T14:12:29.149634+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "8364c7fa44b75b1a8b02",
-      "title": "केंद्रीय योग एवं प्राकृतिक चिकित्सा अनुसंधान परिषद में विश्व मेडिटेशन दिवस 2026 मनाया गया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352616",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T14:12:29.149591+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "f12541f285d370924802",
-      "title": "वर्षांत समीक्षा 2026 - सहकारिता मंत्रालय: “सहकार से समृद्धि”",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352563",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T14:12:29.149575+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "1a8e944bd19f7dbabdfa",
-      "title": "सीईओ गोलमेज बैठक में भारत के घरेलू चिकित्सा उपकरण विनिर्माण इकोसिस्टम को सुदृढ़ बनाने के लिए पीएलआई-एमडी 2.0 के तहत अवसरों पर चर्चा की गई",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352643",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T14:12:29.149541+00:00",
       "kind": "automatic"
     },
     {
@@ -2469,36 +2499,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-16T14:57:43.218305+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "1de32b93e976f4331f8f",
-      "title": "विधि एवं न्याय मंत्रालय का न्याय विभाग राजस्थान के जोधपुर स्थित राष्ट्रीय विधि विश्वविद्यालय (एनएलयू) में दिशा 2.0 के अंतर्गत क्षेत्रीय कार्यशाला आयोजित करेगा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350285",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-16T14:04:00.716645+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "5cc8961614d395d22bd2",
-      "title": "गोबरधन योजना के तहत 5,000 करोड़ रुपये का निवेश संभावित",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350323",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-16T14:04:00.716633+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "afe060ea2ac4d410088e",
-      "title": "हिमालयी ग्लेशियर से गंगा तक: राष्ट्रीय स्वच्छ गंगा मिशन ने दीर्घकालिक नदी संरक्षण के लिए वैज्ञानिक निगरानी को गति दी",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350363",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-16T14:04:00.716622+00:00",
       "kind": "automatic"
     }
   ],
