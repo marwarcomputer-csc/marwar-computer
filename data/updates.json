@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-22T10:54:53.170381+00:00",
+  "updatedAt": "2026-12-22T11:52:29.373490+00:00",
   "items": [
+    {
+      "id": "e9ec1582cb13f27274d3",
+      "title": "थल सेनाध्यक्ष जनरल धीरज सेठ मोरक्को के आधिकारिक दौरे पर रवाना हुए",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353014",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-22T11:52:27.576223+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "a0f7f29378803626fb02",
+      "title": "वाराणसी में सद्गुरु नेत्र चिकित्सालय के उद्घाटन के दौरान प्रधानमंत्री के भाषण का मूल पाठ",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352936",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-22T11:52:27.576211+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "382ab1b074975cc06495",
+      "title": "ग्राम पंचायतों का सुदृढ़ीकरण",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353056",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-22T11:52:27.576200+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "a5fb8d7bbc917ab00b50",
+      "title": "डिजिटल पंचायत पहल",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353052",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-22T11:52:27.576189+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "76e6715ab8fbf6dee6c8",
+      "title": "पंद्रहवें वित्त आयोग के अनुदान",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353110",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-22T11:52:27.576179+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "ce2bd3e75cd548d0e492",
+      "title": "श्री शिवराज सिंह चौहान 24 दिसंबर को श्री अन्न और तिलहन के क्षेत्र में वैज्ञानिकों, किसानों और उद्यमियों से हैदराबाद में करेंगे संवाद",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352950",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-22T11:52:27.576168+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "a8b22f2f75daf0adbc5c",
+      "title": "समर्थ योजना के अंतर्गत प्रशिक्षण",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353010",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-22T11:52:27.576156+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "3d54330784ad25089cea",
+      "title": "तसर रेशम उद्योग का पुनरुद्धार",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353067",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-22T11:52:27.576146+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "33f2978cbb7e48d987ac",
+      "title": "पीएम मित्र पार्कों में निवेश",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353049",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-22T11:52:27.576136+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "dc95492e5c924d1a8ed3",
+      "title": "दुर्लभ बीमारियों से संबंधित राष्ट्रीय नीति विस्तारित कर 68 बीमारियां शामिल की गई; पांच और बीमारियां सरकारी सहायता के दायरे में लाई गई",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353090",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-22T11:52:27.576126+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "a1c1ca4fc798bb41eb39",
+      "title": "प्रधानमंत्री श्री नरेंद्र मोदी के नेतृत्व में खेती-किसानी ने रचा इतिहास, खाद्यान्न व बागवानी में टूटे सारे रिकॉर्ड- श्री शिवराज सिंह चौहान",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352968",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-22T11:52:27.576114+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "70ce018d7a320bf7bf41",
+      "title": "उद्यम संसाधन नियोजन एकीकरण सुदृढ़ीकरण और भुगतान प्रणालियां सुव्यवस्थित बनाने के लिए गवर्नमेंट ई-मार्केटप्लेस का 27 केंद्रीय सार्वजनिक क्षेत्र उद्यमों के साथ क्रेता संवाद",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353061",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-22T11:52:27.576101+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "aefa911dbc547c2d6e3d",
+      "title": "ट्राई ने “घरेलू लीज्ड सर्किट (डीएलसी) के लिए शुल्क दरों” के संबंध में दूरसंचार शुल्क दर (73वां संशोधन) आदेश, 2026 जारी किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353006",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-22T11:52:27.576088+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "5ac4a78e1dfa1486acac",
+      "title": "प्रधानमंत्री ने वाराणसी में सद्गुरु नेत्र चिकित्सालय का उद्घाटन किया; इसे वाराणसी, पूर्वांचल और उत्तर प्रदेश की जनता को समर्पित किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353102",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-22T11:52:27.576075+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "9108c2a9ba33aa341e87",
+      "title": "साइबर धोखाधड़ी निवारण केंद्र",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353080",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-22T11:52:27.576062+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "c01d41e0c534701ec48e",
+      "title": "भारत-बांग्लादेश सीमा पर फेंसिंग",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353086",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-22T11:52:27.576050+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "1d8d3ddc8d84b1f34dd5",
+      "title": "केंद्रीय पर्यावरण मंत्री ने राष्ट्रीय वन्यजीव बोर्ड की स्थायी समिति की 93वीं बैठक की अध्यक्षता की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353083",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-22T11:52:27.576037+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "c494c9e33c53ab372958",
+      "title": "सरकार ने पीएलआई योजनाओं के ज़रिए फार्मास्यूटिकल और मेडिकल डिवाइस के निर्माण को बढ़ावा दिया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353113",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-22T11:52:27.576023+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "5c4a0cfd679c706a31b8",
+      "title": "वाराणसी में नारी सम्मान कार्यक्रम में प्रधानमंत्री के भाषण का मूल पाठ",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353059",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-22T11:52:27.576005+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "7acc5eef09dc14292c58",
+      "title": "माननीय वाणिज्य एवं उद्योग मंत्री श्री पीयूष गोयल द्वारा लोक सभा में 'व्यापार समझौतों' पर स्वतः संज्ञान (suo moto) वक्तव्य",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353063",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-22T11:52:27.575970+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "f7ca5987af32c50d2f39",
       "title": "वर्षांत समीक्षा 2026: युवा कार्यक्रम विभाग की प्रमुख उपलब्धियां और महत्वपूर्ण पड़ाव",
@@ -69,136 +269,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-22T10:54:51.118839+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "e9ec1582cb13f27274d3",
-      "title": "थल सेनाध्यक्ष जनरल धीरज सेठ मोरक्को के आधिकारिक दौरे पर रवाना हुए",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353014",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-22T10:54:51.118834+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "a0f7f29378803626fb02",
-      "title": "वाराणसी में सद्गुरु नेत्र चिकित्सालय के उद्घाटन के दौरान प्रधानमंत्री के भाषण का मूल पाठ",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352936",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-22T10:54:51.118828+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "382ab1b074975cc06495",
-      "title": "ग्राम पंचायतों का सुदृढ़ीकरण",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353056",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-22T10:54:51.118821+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "a5fb8d7bbc917ab00b50",
-      "title": "डिजिटल पंचायत पहल",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353052",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-22T10:54:51.118815+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ce2bd3e75cd548d0e492",
-      "title": "श्री शिवराज सिंह चौहान 24 दिसंबर को श्री अन्न और तिलहन के क्षेत्र में वैज्ञानिकों, किसानों और उद्यमियों से हैदराबाद में करेंगे संवाद",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352950",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-22T10:54:51.118810+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "a8b22f2f75daf0adbc5c",
-      "title": "समर्थ योजना के अंतर्गत प्रशिक्षण",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353010",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-22T10:54:51.118802+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "3d54330784ad25089cea",
-      "title": "तसर रेशम उद्योग का पुनरुद्धार",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353067",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-22T10:54:51.118795+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "33f2978cbb7e48d987ac",
-      "title": "पीएम मित्र पार्कों में निवेश",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353049",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-22T10:54:51.118789+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "a1c1ca4fc798bb41eb39",
-      "title": "प्रधानमंत्री श्री नरेंद्र मोदी के नेतृत्व में खेती-किसानी ने रचा इतिहास, खाद्यान्न व बागवानी में टूटे सारे रिकॉर्ड- श्री शिवराज सिंह चौहान",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352968",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-22T10:54:51.118782+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "70ce018d7a320bf7bf41",
-      "title": "उद्यम संसाधन नियोजन एकीकरण सुदृढ़ीकरण और भुगतान प्रणालियां सुव्यवस्थित बनाने के लिए गवर्नमेंट ई-मार्केटप्लेस का 27 केंद्रीय सार्वजनिक क्षेत्र उद्यमों के साथ क्रेता संवाद",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353061",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-22T10:54:51.118775+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "aefa911dbc547c2d6e3d",
-      "title": "ट्राई ने “घरेलू लीज्ड सर्किट (डीएलसी) के लिए शुल्क दरों” के संबंध में दूरसंचार शुल्क दर (73वां संशोधन) आदेश, 2026 जारी किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353006",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-22T10:54:51.118766+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "5c4a0cfd679c706a31b8",
-      "title": "वाराणसी में नारी सम्मान कार्यक्रम में प्रधानमंत्री के भाषण का मूल पाठ",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353059",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-22T10:54:51.118754+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "7acc5eef09dc14292c58",
-      "title": "माननीय वाणिज्य एवं उद्योग मंत्री श्री पीयूष गोयल द्वारा लोक सभा में 'व्यापार समझौतों' पर स्वतः संज्ञान (suo moto) वक्तव्य",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353063",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-22T10:54:51.118719+00:00",
       "kind": "automatic"
     },
     {
@@ -2429,76 +2499,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-17T10:52:16.651787+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "e83dfb48b3daa7026c6d",
-      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी की ब्रुसेल्स (यूरोपीय संघ) दौरे के परिणामों की सूची",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350750",
-      "source": "PIB Hindi",
-      "category": "results",
-      "publishedAt": "2026-12-17T10:52:16.651779+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ca7f5f5bbc2e379d02ff",
-      "title": "प्रधानमंत्री ने उदारता, पराक्रम, करुणा और क्षमा के गुणों को दर्शाने वाला संस्कृत सुभाषितम् साझा किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350785",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-17T10:52:16.651771+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "a4fa38d195d32d2b5537",
-      "title": "क्रांतिकारी ‘स्मार्ट ग्लास’ भवनों को ठंडा रखने के साथ ऊर्जा की बचत करता है और स्वयं की सफाई भी करता है",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350813",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-17T10:52:16.651763+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "14fe3f2520e013b9e736",
-      "title": "माय भारत-एनएसएस के 'विकसित भारत के लिए नशा-मुक्त युवा' अभियान के 13वें सप्ताह में 70,000 से अधिक युवाओं को जोड़ा गया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350882",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-17T10:52:16.651753+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "6d1cc977338ea7cc9f4b",
-      "title": "भारत की संप्रभु भाषा एआई प्रणाली का कोरिया-भारत एआई संवाद 2026 में प्रदर्शन किया गया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350841",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-17T10:52:16.651744+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "4224f052eecd5b115007",
-      "title": "रक्षा मंत्री ने रक्षा मंत्रालय के अंतर्गत वित्तीय शक्तियों के प्रत्यायोजन के संशोधित प्रावधान जारी किए",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350844",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-17T10:52:16.651735+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ab9649687869c90572c4",
-      "title": "रक्षा राज्य मंत्री रांची में स्वतंत्र एनसीसी निदेशालय के स्थापना समारोह में भाग लेंगे",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350896",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-17T10:52:16.651725+00:00",
       "kind": "automatic"
     }
   ],
