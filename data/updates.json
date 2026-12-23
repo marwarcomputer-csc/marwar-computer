@@ -1,6 +1,176 @@
 {
-  "updatedAt": "2026-12-23T02:57:27.304824+00:00",
+  "updatedAt": "2026-12-23T03:58:12.227296+00:00",
   "items": [
+    {
+      "id": "590b4f1b14d9607f9136",
+      "title": "रबी 2026–27 के दौरान उत्तर प्रदेश सहित पूरे देश में उर्वरकों की पर्याप्त उपलब्धता है",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353533",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T03:58:10.489562+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "2231f5df7391791becf8",
+      "title": "पीएम- प्रणाम से रासायनिक उर्वरकों के उपयोग में उल्लेखनीय कमी आई है: श्री जगत प्रकाश नड्डा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353590",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T03:58:10.489545+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "7510286e3d05aec8585f",
+      "title": "पंजाब में सब्सिडी वाले यूरिया के अन्यत्र उपयोग के खिलाफ सख्त कार्रवाई: श्रीमती अनुप्रिया पटेल",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353588",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T03:58:10.489527+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b02b4f762c3783bb041e",
+      "title": "राष्ट्रीय खेल बोर्ड ने ‘राष्ट्रीय खेल निकायों की मान्यता एवं नवीनीकरण तथा उनकी संबद्ध इकाइयों के पंजीकरण विनियम, 2026 के मसौदे’ पर आम जनता से सुझाव आमंत्रित किए",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353461",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T03:58:10.489509+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "7d67a3dd1350d2120b2d",
+      "title": "केंद्रीय कृषि मंत्री श्री शिवराज सिंह चौहान ने दिल्ली में की भारतीय कृषि अनुसंधान परिषद की मासिक समीक्षा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353340",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T03:58:10.489499+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "6f46fd47145f4e8b58f4",
+      "title": "एमओएसजेई ने पोस्ट-मैट्रिक छात्रवृत्ति योजना के माध्यम से अनुसूचित जाति के विद्यार्थियों के शैक्षिक सशक्तिकरण को बढ़ावा दिया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353591",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-23T03:58:10.489490+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "53970e3eebd7ed26c6d1",
+      "title": "प्रधानमंत्री ने वाराणसी में नारी सम्मान कार्यक्रम में भाग लिया; सीएम कमल योजना का शुभारंभ किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353466",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-23T03:58:10.489481+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "95534a5e1068dba52059",
+      "title": "संस्कृति सचिव श्री विवेक अग्रवाल ने नई दिल्ली स्थित एनजीएमए में ‘वैन गॉग एंड डच मास्टर्स: विजन्स ऑफ क्लाउड्स एंड ट्रीज’ नामक प्रदर्शनी का उद्घाटन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353525",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T03:58:10.489472+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "08c4a6d120abc4988f84",
+      "title": "एमओएसजेई, श्रेष्ठ योजना के माध्यम से अनुसूचित जाति के छात्रों के शैक्षिक सशक्तिकरण को मजबूत कर रहा है",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353534",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-23T03:58:10.489462+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "68d7960e6fff3e1d9776",
+      "title": "भिलाई इस्पात संयंत्र से भूमि हस्तांतरण",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353424",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T03:58:10.489453+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "d746086ebb832095b655",
+      "title": "इस्पात उद्योगों को प्रोत्साहित करने की योजना",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353427",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-23T03:58:10.489443+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "472371ede991e2af5cf2",
+      "title": "सेल के स्कूलों को बंद किया जाना",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353430",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T03:58:10.489433+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "8d3b80b28b5acaa08f0a",
+      "title": "पीएलआई-एमडी 2.0 के अंतर्गत भारत की चिकित्सा उपकरण विनिर्माण क्षमता की संभावनाओं पर चर्चा के लिए सात शहरों में सीईओ गोलमेज सम्मेलन",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353592",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T03:58:10.489424+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "ee904436512a63bda1a4",
+      "title": "पीएलआई-एमडी 2.0 के तहत निवेश के अवसरों और क्रियान्वयन की रूपरेखा पर कोच्चि फोरम का जोर",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353589",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T03:58:10.489414+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "23cd2a03df4e0b225784",
+      "title": "भारत की राष्ट्रपति खेलो इंडिया यूथ गेम्स के समापन समारोह में शामिल हुईं",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353455",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T03:58:10.489401+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "5b05cbece6b8a6c76b91",
+      "title": "कोयला कंपनियों के लिए सुरक्षा सर्वोपरि है; फंड की उपलब्धता कोई बाधा नहीं है",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353593",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T03:58:10.489383+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "9f10d3db6d9f9fffab88",
+      "title": "खेलो इंडिया यूथ गेम्स 2026 के समापन समारोह में राष्ट्रपति द्रौपदी मुर्मु ने कहा कि बेटी की जीत परिवार और समाज का नजरिया बदल देती है",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353587",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T03:58:10.489314+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "05ac2cb65989883f6a09",
       "title": "भारत सरकार के अंतर-मंत्रालयी दल ने प्रस्तावित सियांग अपर बहुउद्देशीय परियोजना के संबंध में हितधारकों से संवाद के लिए अरुणाचल प्रदेश का अपना दौरा संपन्न किया",
@@ -59,106 +229,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-23T02:57:25.824812+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "590b4f1b14d9607f9136",
-      "title": "रबी 2026–27 के दौरान उत्तर प्रदेश सहित पूरे देश में उर्वरकों की पर्याप्त उपलब्धता है",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353533",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T02:57:25.824805+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b02b4f762c3783bb041e",
-      "title": "राष्ट्रीय खेल बोर्ड ने ‘राष्ट्रीय खेल निकायों की मान्यता एवं नवीनीकरण तथा उनकी संबद्ध इकाइयों के पंजीकरण विनियम, 2026 के मसौदे’ पर आम जनता से सुझाव आमंत्रित किए",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353461",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T02:57:25.824791+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "7d67a3dd1350d2120b2d",
-      "title": "केंद्रीय कृषि मंत्री श्री शिवराज सिंह चौहान ने दिल्ली में की भारतीय कृषि अनुसंधान परिषद की मासिक समीक्षा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353340",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T02:57:25.824782+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "53970e3eebd7ed26c6d1",
-      "title": "प्रधानमंत्री ने वाराणसी में नारी सम्मान कार्यक्रम में भाग लिया; सीएम कमल योजना का शुभारंभ किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353466",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-23T02:57:25.824774+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "95534a5e1068dba52059",
-      "title": "संस्कृति सचिव श्री विवेक अग्रवाल ने नई दिल्ली स्थित एनजीएमए में ‘वैन गॉग एंड डच मास्टर्स: विजन्स ऑफ क्लाउड्स एंड ट्रीज’ नामक प्रदर्शनी का उद्घाटन किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353525",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T02:57:25.824767+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "08c4a6d120abc4988f84",
-      "title": "एमओएसजेई, श्रेष्ठ योजना के माध्यम से अनुसूचित जाति के छात्रों के शैक्षिक सशक्तिकरण को मजबूत कर रहा है",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353534",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-23T02:57:25.824758+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "68d7960e6fff3e1d9776",
-      "title": "भिलाई इस्पात संयंत्र से भूमि हस्तांतरण",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353424",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T02:57:25.824751+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "d746086ebb832095b655",
-      "title": "इस्पात उद्योगों को प्रोत्साहित करने की योजना",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353427",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-23T02:57:25.824742+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "472371ede991e2af5cf2",
-      "title": "सेल के स्कूलों को बंद किया जाना",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353430",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T02:57:25.824731+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "23cd2a03df4e0b225784",
-      "title": "भारत की राष्ट्रपति खेलो इंडिया यूथ गेम्स के समापन समारोह में शामिल हुईं",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353455",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T02:57:25.824698+00:00",
       "kind": "automatic"
     },
     {
@@ -2429,76 +2499,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-18T11:49:29.889732+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "1f19f4447ff4949ef966",
-      "title": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय द्वारा साइबर सुरक्षा नवाचार चुनौती 2.0 का शुभारंभ",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351360",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-18T11:49:29.889710+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "e0ff629f6c76027d52aa",
-      "title": "कोयला मंत्रालय ने चिनाकुरी खदान विस्फोट की जांच के लिए उच्चस्तरीय समिति गठित की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351378",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-18T11:49:29.889689+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b1adf1170f156abcfcd8",
-      "title": "पीएम-सेतु योजना के तहत 320 करोड़ रुपये के कुरुक्षेत्र आईटीआई क्लस्टर के लिए कौशल विकास और उद्यमि‍यता मंत्रालय, हरियाणा सरकार और जिंदल नवीन अवसर लिमिटेड ने शेयरधारक समझौते पर हस्ताक्षर किए",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351404",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-18T11:49:29.889674+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "4cd5c4c1793d37714743",
-      "title": "उपराष्ट्रपति ने इंडिया वुमेन ट्रेड फेयर 2026 का उद्घाटन किया और रानी दुर्गावती आदिवासी महिला सम्मेलन में भाग लिया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351363",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-18T11:49:29.889650+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "7c0e73332ae4500398fc",
-      "title": "श्री शिवराज सिंह चौहान ने 'नक्शा' के कार्यान्वयन को मजबूत करने के लिए केंद्र और राज्यों के बीच बेहतर समन्वय पर जोर दिया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351175",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-18T09:55:21.368409+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "99f3852f9a692d562308",
-      "title": "इंजीननयररंग सेवा परीक्षा, 2026",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351144",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-18T09:55:21.368402+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "cad332d1da6af43bb20d",
-      "title": "सामाजिक न्याय एवं अधिकारिता मंत्रालय ने गरीबी से बाहर निकलने वाले लगभग 50 करोड़ लोगों की ऐतिहासिक उपलब्धि का प्रदर्शन के लिए विशेष चर्चा कार्यक्रम आयोजित किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351244",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-18T09:55:21.368395+00:00",
       "kind": "automatic"
     }
   ],
