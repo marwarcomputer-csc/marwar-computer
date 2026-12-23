@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-23T14:08:18.892425+00:00",
+  "updatedAt": "2026-12-23T15:00:26.664277+00:00",
   "items": [
+    {
+      "id": "cc382901ce4f7efa758f",
+      "title": "एनसीडीसी का 25 वर्षीय रोडमैप",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353918",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T15:00:25.162630+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "0b6be9def9ff39eb5737",
+      "title": "पंजाब की सहकारी समितियों द्वारा सृजित अनाज भंडारण क्षमता",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353921",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T15:00:25.162624+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "f3e1d627248a3713f53d",
+      "title": "रखरखाव कमान, कमांडरों का सम्मेलन",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354113",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T15:00:25.162617+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "3c7b9d509f1250370273",
+      "title": "बहुराज्यीय सहकारी समितियों में विनियामक अनुपालन और वित्तीय रक्षोपाय",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353927",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T15:00:25.162610+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "4a641fe185662e0790a8",
+      "title": "वन नेशन वन सब्सक्रिप्शन",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354202",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T15:00:25.162603+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "968f20cd54f595ceeb61",
+      "title": "उच्च शिक्षा संस्थानों द्वारा अनुसंधान और विकास (आरएंडडी) के क्षेत्र में की गई प्रगति",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354215",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T15:00:25.162596+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "378d6ce5cf98c67f34ac",
+      "title": "दक्षता-आधारित शिक्षा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354176",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T15:00:25.162589+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "9644408cce64182c2e1a",
+      "title": "एआई भाषा प्लेटफॉर्म के माध्यम से भारतीय भाषाओं को प्रोत्साहन",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354108",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T15:00:25.162583+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "ee981c1117e5454c8132",
+      "title": "आयुष मंत्रालय ने लगभग 50 करोड़ लोगों को गरीबी से बाहर निकालने की भारत की ऐतिहासिक उपलब्धि का उत्सव मनाया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354110",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T15:00:25.162575+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "f769b08736fb33aa3b5c",
+      "title": "केंद्रीय गृह मंत्री श्री अमित शाह 24 दिसंबर 2026 को ग्वालियर में एशिया के पहले दूरसंचार विनिर्माण क्षेत्र के भूमिपूजन समारोह में शामिल होंगे",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354134",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T15:00:25.162568+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "553595c62a8d11627767",
+      "title": "सामाजिक न्‍याय और अधिकारिता मंत्रालय ने व्यापक सहायता पहलों के माध्यम से वरिष्ठ नागरिकों के कल्याण, सामाजिक समावेशन और गरिमापूर्ण वृद्धावस्था को बढ़ावा दिया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354218",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T15:00:25.162560+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "57a3d84edf45eee639fb",
+      "title": "वैज्ञानिकों ने पदार्थों के अवस्था-व्यवहार को बदलने का एक अनोखे तरीके का पता लगाया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354127",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T15:00:25.162552+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "2b3ecea7fad2c72af760",
+      "title": "पीएम सूर्य घर: मुफ्त बिजली योजना ने 75 लाख लाभार्थी घरों का लक्ष्य प्राप्त किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354183",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-23T15:00:25.162544+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "4b268aee4b1ebaf6bbeb",
+      "title": "मुस्लिम वर्ल्ड लीग के महासचिव ने माननीय उपराष्ट्रपति से भेंट की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354194",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T15:00:25.162537+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b06391f0c78bc817badd",
+      "title": "सरकार ने उच्च शिक्षण संस्थानों में एससी/एसटी छात्रो के विरुद्ध जाति-आधारित भेदभाव को रोकने के उपायों को किया सशक्त",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354200",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T15:00:25.162529+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "740108f3082658bb6a9f",
+      "title": "सिल्क फैब राज्य हैंडलूम एक्सपो– जयपुर",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354175",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T15:00:25.162521+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "7fb2dd773500ffb77b03",
+      "title": "लद्दाख की कृषि, बागवानी और ग्रामीण विकास को नई गति देने के लिए केंद्र सरकार मिशन मोड में करेगी काम: शिवराज सिंह चौहान",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354068",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T15:00:25.162513+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "0d3fdee212cae88df609",
+      "title": "सामाजिक न्याय और अधिकारिता मंत्रालय ने पोस्ट-मैट्रिक छात्रवृत्ति योजना के माध्यम से अनुसूचित जाति के विद्यार्थियों के शैक्षिक सशक्तीकरण को और मजबूत किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354205",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-23T15:00:25.162504+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "939b924228fce947959b",
+      "title": "व्यापक कल्याणकारी योजनाओं के माध्यम से अनुसूचित जातियों और अन्य पिछड़े वर्गों के शैक्षिक एवं आर्थिक सशक्तिकरण को मजबूती",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354208",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-23T15:00:25.162492+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "7922f6e1f103114ba61f",
+      "title": "वाइस एडमिरल अनिल जग्गी ने पश्चिमी नौसेना कमान के चीफ ऑफ स्टाफ के रूप में पदभार संभाला",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354196",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T15:00:25.162462+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "dc2fe23d6c18fdfa9984",
       "title": "प्रशासनिक सुधार एवं लोक शिकायत विभाग ने प्रधानमंत्री पुरस्कार 2026 के अंतर्गत नामांकन प्रक्रिया में तेजी लाने के लिए राज्यों, केंद्र शासित प्रदेशों और केंद्रीय मंत्रालयों के प्रतिनिधियों के साथ बैठक की",
@@ -109,96 +309,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-23T14:08:17.016286+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "cc382901ce4f7efa758f",
-      "title": "एनसीडीसी का 25 वर्षीय रोडमैप",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353918",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T14:08:17.016280+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "0b6be9def9ff39eb5737",
-      "title": "पंजाब की सहकारी समितियों द्वारा सृजित अनाज भंडारण क्षमता",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353921",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T14:08:17.016274+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "f3e1d627248a3713f53d",
-      "title": "रखरखाव कमान, कमांडरों का सम्मेलन",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354113",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T14:08:17.016268+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "3c7b9d509f1250370273",
-      "title": "बहुराज्यीय सहकारी समितियों में विनियामक अनुपालन और वित्तीय रक्षोपाय",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353927",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T14:08:17.016262+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "9644408cce64182c2e1a",
-      "title": "एआई भाषा प्लेटफॉर्म के माध्यम से भारतीय भाषाओं को प्रोत्साहन",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354108",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T14:08:17.016256+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ee981c1117e5454c8132",
-      "title": "आयुष मंत्रालय ने लगभग 50 करोड़ लोगों को गरीबी से बाहर निकालने की भारत की ऐतिहासिक उपलब्धि का उत्सव मनाया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354110",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T14:08:17.016249+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "f769b08736fb33aa3b5c",
-      "title": "केंद्रीय गृह मंत्री श्री अमित शाह 24 दिसंबर 2026 को ग्वालियर में एशिया के पहले दूरसंचार विनिर्माण क्षेत्र के भूमिपूजन समारोह में शामिल होंगे",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354134",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T14:08:17.016242+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "57a3d84edf45eee639fb",
-      "title": "वैज्ञानिकों ने पदार्थों के अवस्था-व्यवहार को बदलने का एक अनोखे तरीके का पता लगाया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354127",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T14:08:17.016231+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "7fb2dd773500ffb77b03",
-      "title": "लद्दाख की कृषि, बागवानी और ग्रामीण विकास को नई गति देने के लिए केंद्र सरकार मिशन मोड में करेगी काम: शिवराज सिंह चौहान",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354068",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T14:08:17.016200+00:00",
       "kind": "automatic"
     },
     {
@@ -2389,116 +2499,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-20T09:43:55.919505+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "bc37c017fb180552ed95",
-      "title": "केंद्रीय स्वास्थ्य मंत्री श्री जे. पी. नड्डा ने एम्स, नई दिल्ली के 52वें दीक्षांत समारोह को संबोधित किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351921",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T08:51:27.129382+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "da10b43132385c1712ec",
-      "title": "‘सारस शक्ति कलेक्शन’ पैवेलियन का उद्घाटन किया गया। यह इंडिया विमेन ट्रेड फेयर 2026 में बेहतरीन हथकरघा और हस्तशिल्प उत्पाद लेकर आया है",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351833",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T05:44:10.713978+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "15d8861a578f05f39fe8",
-      "title": "वाणिज्य और उद्योग राज्य मंत्री श्री जितिन प्रसाद ने मोरक्को के विदेश व्यापार मंत्री (प्रतिनिधि) के साथ द्विपक्षीय बैठक की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351843",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T05:44:10.713968+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "975e68fb544ac748168c",
-      "title": "भारतीय नौसेना ने मॉरीशस के तट पर मादक पदार्थों के खिलाफ चलाए गए अभियान में मॉरीशस नेशनल कोस्ट गार्ड की मदद की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351857",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T05:44:10.713958+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "fa7eee8d959bd39ef239",
-      "title": "ग्रामीण विकास में एआई के उपयोग पर राष्ट्रीय कार्यशाला 2.0",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351980",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T05:44:10.713949+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "bd72f0de04bd4a90b83c",
-      "title": "प्रधानमंत्री ने वरिष्ठ पत्रकार श्री प्रशांत मिश्र के निधन पर शोक व्यक्त किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351801",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T04:49:04.125394+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "64e9baaba8011d2ed79c",
-      "title": "प्रधानमंत्री ने गोवा मुक्ति दिवस पर शुभकामनाएं दीं",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351799",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T04:49:04.125382+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "e4ad473e5ec81033a8ce",
-      "title": "भारत में डिजाइन, भारत के स्वामित्व में, विश्व के लिए निर्माण: केंद्रीय मंत्री अश्विनी वैष्णव ने सेमीकॉन 2.0 के अंर्तगत 'डिज़ाइन पिलर' का शुभारंभ किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351847",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T04:49:04.125371+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "1153c5807a6c199fc66a",
-      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज महाराष्ट्र के मुंबई में ‘वर्ल्ड हिंदू कांग्रेस – 2026’ को संबोधित किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351745",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T15:41:42.524064+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "410c4d3cc2a0cf0c7bfa",
-      "title": "भारत वर्ष 2047 तक गुणवत्ता से कोई समझौता किए बिना ‘विश्व की फार्मेसी’ से वैश्विक औषधि महाशक्ति बनने की दिशा में आगे बढ़े: 75वीं भारतीय फार्मास्युटिकल कांग्रेस में लोक सभा अध्यक्ष",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351670",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T14:42:25.890765+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "72abdb5daabe5937b393",
-      "title": "डीआरआई ने मिजोरम में लगभग 67,000 किलोग्राम सब्सिडी वाला यूरिया जब्त किया; इसे म्यांमार में अनधिकृत रूप से निर्यात करने के लिए भेजे जाने की आशंका है",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351768",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-19T14:42:25.890756+00:00",
       "kind": "automatic"
     }
   ],
