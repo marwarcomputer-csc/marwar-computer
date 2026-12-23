@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-23T10:54:45.109036+00:00",
+  "updatedAt": "2026-12-23T11:51:19.506048+00:00",
   "items": [
+    {
+      "id": "8d76fd6ebde0a340a619",
+      "title": "सक्षम आंगनवाड़ी और पोषण 2.0 मिशन के तहत दो लाख आंगनवाड़ी केंद्रों को सक्षम आंगनवाड़ी के रूप में उन्नत करने की मंजूरी दी गई",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353852",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T11:51:17.269286+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "677006c30f26874fabdc",
+      "title": "प्रधानमंत्री ने मुस्लिम वर्ल्ड लीग के महासचिव डॉ. मोहम्मद बिन अब्दुलकरीम अल-ईसा से मुलाकात की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353863",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T11:51:17.269274+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "dba542de8624c29a52a2",
+      "title": "राष्ट्रीय बाल अधिकार संरक्षण आयोग ने बच्चों द्वारा सोशल मीडिया और गेमिंग प्लेटफॉर्म के जिम्मेदार, सुरक्षित और आयु-उपयुक्त उपयोग पर मसौदा दिशानिर्देश विकसित करने के लिए कई चरणों में हितधारकों से परामर्श किए हैं",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353795",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T11:51:17.269261+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "c99987ebf7619a3dccfe",
+      "title": "प्रधानमंत्री ने ओडिशा के कंधमाल जिले में हुई दुर्घटना में जनहानि पर शोक व्यक्त किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353859",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T11:51:17.269247+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b7ab4dd9e150ff59ca13",
+      "title": "लोक सभा अध्यक्ष ने पूर्व प्रधानमंत्री चौधरी चरण सिंह को पुष्पांजलि अर्पित की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353701",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T11:51:17.269235+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "340d6f26eeecc28632ed",
+      "title": "प्रधानमंत्री विकसित ग्राम स्वराज योजना",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353710",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-23T11:51:17.269224+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "a3515c432de34d06e93b",
+      "title": "ग्राम पंचायतों में 'सभासार' का उपयोग",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353713",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T11:51:17.269213+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "6c3fcce5778aefb34d56",
+      "title": "महिला-आरक्षित स्थानीय निकायों में ‘प्रॉक्सी गवर्नेंस’",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353715",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T11:51:17.269202+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "0d02577f16ff1439a832",
+      "title": "पंचायती राज संस्थाओं का राजस्व",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353717",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T11:51:17.269191+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "78621505263e264efffd",
+      "title": "भारत के मीडिया और मनोरंजन क्षेत्र में वित्त वर्ष 2027 में प्रत्यक्ष रोजगार के 29.5 लाख अवसर सृजित होने का अनुमान",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353858",
+      "source": "PIB Hindi",
+      "category": "jobs",
+      "publishedAt": "2026-12-23T11:51:17.269179+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "bfeed09f97a1b9669658",
+      "title": "कर्नाटक में राष्ट्रीय राजमार्ग-75 पर दुर्घटना संभावित स्थलों पर सड़क सुधार करेगा भारतीय राष्ट्रीय राजमार्ग प्राधिकरण",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353853",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T11:51:17.269169+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "0a98ec18af50e85936f3",
+      "title": "आवासन और शहरी कार्य मंत्री श्री मनोहर लाल ने शहरी चुनौती कोष के तहत शहरी स्थानीय निकायों को सशक्त करने के लिए व्यापक सुधार कार्यक्रम को मंजूरी दी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353869",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T11:51:17.269157+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "a17a8ca09acfe189460d",
+      "title": "पीएमकेवीवाई 4.0 और अप्रेंटिसशिप प्रशिक्षण के बाद आय",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353861",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T11:51:17.269143+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "20cd992f5455b13d9500",
+      "title": "संसद प्रश्न: भारत की उपग्रह आपूर्ति श्रृंखला",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353872",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T11:51:17.269131+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "80cf623a3a68a2572ffe",
+      "title": "पीआईबी प्रिंट मीडिया विज्ञापन नीति, 2020 के अनुसार पैनल में शामिल समाचार पत्रों और प्रकाशनों को विज्ञापन जारी करता है",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353864",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T11:51:17.269119+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "13f66fe942bfc416ac5a",
+      "title": "सरकारी आश्वासनों संबंधी समिति की 80वीं रिपोर्ट पर प्रेस विज्ञप्ति",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353803",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T11:51:17.269104+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "76435012eb3535e11db3",
+      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज अयोध्या में श्री राम जन्मभूमि मंदिर में रामलला के दर्शन एवं पूजन किए और श्रीराम जन्मभूमि आंदोलन में अपना जीवन समर्पित करने वाले कारसेवकों की स्मृति में निर्मित 'हुतात्मा स्मारक' का लोकार्",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353855",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T11:51:17.269090+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "2449eb87eb5d23384206",
+      "title": "राष्ट्रीय किसान दिवस पर केंद्रीय मंत्री श्री शिवराज सिंह ने किया अनूठा सम्मान: गुंटूर (आंध्र प्रदेश) के किसान को अपनी कुर्सी पर बैठाकर पहनाई पगड़ी, कहा- मंत्री नहीं, अन्नदाता ही असली मुख्य अतिथि",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353862",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T11:51:17.269072+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "04436f667df8ace0e874",
+      "title": "बहु-राज्य सहकारी सोसाइटी (लेखापरीक्षक की रिपोर्ट) आदेश, 2026",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353904",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-23T11:51:17.269052+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "28df810dd7cd24d9aee1",
+      "title": "ग्रामीण पाइप जलापूर्ति योजनाओं के संचालन और रख-रखाव में पीएसीएस की भागीदारी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353908",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-23T11:51:17.269012+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "8d3b80b28b5acaa08f0a",
       "title": "पीएलआई-एमडी 2.0 के अंतर्गत भारत की चिकित्सा उपकरण विनिर्माण क्षमता की संभावनाओं पर चर्चा के लिए सात शहरों में सीईओ गोलमेज सम्मेलन",
@@ -129,76 +329,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-23T10:54:43.211238+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "dba542de8624c29a52a2",
-      "title": "राष्ट्रीय बाल अधिकार संरक्षण आयोग ने बच्चों द्वारा सोशल मीडिया और गेमिंग प्लेटफॉर्म के जिम्मेदार, सुरक्षित और आयु-उपयुक्त उपयोग पर मसौदा दिशानिर्देश विकसित करने के लिए कई चरणों में हितधारकों से परामर्श किए हैं",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353795",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T10:54:43.211229+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b7ab4dd9e150ff59ca13",
-      "title": "लोक सभा अध्यक्ष ने पूर्व प्रधानमंत्री चौधरी चरण सिंह को पुष्पांजलि अर्पित की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353701",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T10:54:43.211219+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "340d6f26eeecc28632ed",
-      "title": "प्रधानमंत्री विकसित ग्राम स्वराज योजना",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353710",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-23T10:54:43.211210+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "a3515c432de34d06e93b",
-      "title": "ग्राम पंचायतों में 'सभासार' का उपयोग",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353713",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T10:54:43.211201+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "6c3fcce5778aefb34d56",
-      "title": "महिला-आरक्षित स्थानीय निकायों में ‘प्रॉक्सी गवर्नेंस’",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353715",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T10:54:43.211191+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "0d02577f16ff1439a832",
-      "title": "पंचायती राज संस्थाओं का राजस्व",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353717",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T10:54:43.211155+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "13f66fe942bfc416ac5a",
-      "title": "सरकारी आश्वासनों संबंधी समिति की 80वीं रिपोर्ट पर प्रेस विज्ञप्ति",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353803",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T10:54:43.211126+00:00",
       "kind": "automatic"
     },
     {
@@ -2369,136 +2499,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-18T13:58:59.114298+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "9b8960b64c6b406b20a8",
-      "title": "सरकारी स्वामित्व वाले भारत के सबसे बड़े वाणिज्यिक डेटा सेंटर का उद्घाटन",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351472",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-18T13:58:59.114286+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "fc8cb32f2ec0984b5305",
-      "title": "केन्‍द्रीय मंत्री डॉ. जितेंद्र सिंह ने कहा सुशासन का अर्थ केवल शिकायतों का निपटारा नहीं, बल्कि नागरिकों की वास्तविक आकांक्षाएं पूरी करना है; कहा, भारत नागरिक-केंद्रित प्रशासन की दिशा में आगे बढ़ रहा है",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351556",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-18T13:58:59.114276+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "2a6ee47f104d34e51df3",
-      "title": "जनजातीय समुदायों की पारंपरिक उपचार पद्धतियों को सशक्त बनाने की पहल: भुवनेश्वर में जनहित के अंतर्गत जनजातीय पारंपरिक उपचारकों के लिए दूसरा क्षमता निर्माण कार्यक्रम शुरू",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351550",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-18T13:58:59.114263+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "64655ebecefaae57c4ec",
-      "title": "केंद्रीय संचार मंत्री श्री ज्योतिरादित्य एम. सिंधिया ने भूमिपूजन समारोह से पहले ग्वालियर में दूरसंचार विनिर्माण क्षेत्र की तैयारियों की समीक्षा की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351530",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-18T13:58:59.114251+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "779d9c1b1356d7424d2b",
-      "title": "पीएम सूर्य घर: मुफ्त बिजली योजना: नए आवेदनों पर अभी रोक, नवीन एवं नवीकरणीय ऊर्जा मंत्रालय आवेदकों के लिए जगह बनाने हेतु लंबित आवेदनों के निस्तारण के लिए कदम उठा रहा है",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351462",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-18T13:58:59.114240+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "13e01fe354a0147a93d4",
-      "title": "भारत ने स्वदेशी रूप से उत्पादित सतत विमानन ईंधन का उपयोग करके पहली अंतरराष्ट्रीय वाणिज्यिक उड़ान के साथ सतत विमानन के क्षेत्र में महत्वपूर्ण उपलब्धि अर्जित की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351552",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-18T13:58:59.114229+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "17e818ddf283b18fb9e0",
-      "title": "औषधि विभाग ने मुंबई में चिकित्सा उपकरणों के लिए पीएलआई योजना 2.0 पर उद्योग जागरूकता मंच का आयोजन किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351610",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-18T13:58:59.114217+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "43fc5523f5a48cdda5d3",
-      "title": "इलेक्ट्रॉन के स्पिन को नियंत्रित करने के लिए कम लागत वाली पर्यावरण-अनुकूल सामग्री ऊर्जा-कुशल इलेक्ट्रॉनिक उपकरणों के विकास को संभव बना सकती है",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351615",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-18T13:58:59.114206+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "d326b9f32b62d07f47c5",
-      "title": "जवाहरलाल नेहरू उन्नत वैज्ञानिक अनुसंधान केंद्र (जेएनसीएएसआर), बेंगलुरु में 12वें भारत अंतरराष्ट्रीय विज्ञान महोत्सव (आईआईएसएफ 2026) का शुभारंभ कार्यक्रम आयोजित",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351613",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-18T13:58:59.114195+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "f79548b3bdbbf814ae8a",
-      "title": "उत्तर प्रदेश और छत्तीसगढ़ के किसानों को बड़ा तोहफा: केंद्रीय मंत्री श्री शिवराज सिंह चौहान ने MSP पर 3 लाख मीट्रिक टन से अधिक दाल-तिलहन खरीद को दी मंजूरी",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351485",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-18T13:58:59.114183+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ba1c9c41600d156ede4d",
-      "title": "डीडीडब्ल्यूएस ने ‘सुजल ग्राम संवाद’ के 14वें संस्करण में सामुदायिक स्वामित्व और सतत ग्रामीण जलापूर्ति पर बल दिया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351616",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-18T13:58:59.114172+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "a8d56c1b4d7435af5a51",
-      "title": "केंद्रीय मंत्री श्री हरदीप सिंह पुरी और श्री किंजरापु राम मोहन नायडू ने स्वदेशी रूप से उत्पादित सतत विमानन ईंधन से संचालित भारत की पहली अंतरराष्ट्रीय वाणिज्यिक उड़ान का शुभारंभ किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351574",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-18T13:58:59.114160+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ecb3b762b7b6510fafd5",
-      "title": "केन्द्रीय औद्योगिक सुरक्षा बल (CISF) की कल्याणकारी संस्था ‘संरक्षिका’ (CISF Wives Welfare Association) द्वारा अंतरराष्ट्रीय दिव्यांगजन दिवस के उपलक्ष्य में नई दिल्ली में ‘एक्यम’ समारोह का आयोजन",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351504",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-18T13:58:59.114147+00:00",
       "kind": "automatic"
     }
   ],
