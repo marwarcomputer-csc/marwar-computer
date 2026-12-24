@@ -1,16 +1,6 @@
 {
-  "updatedAt": "2026-12-24T02:58:15.367270+00:00",
+  "updatedAt": "2026-12-24T03:58:07.514822+00:00",
   "items": [
-    {
-      "id": "9644408cce64182c2e1a",
-      "title": "एआई भाषा प्लेटफॉर्म के माध्यम से भारतीय भाषाओं को प्रोत्साहन",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354108",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T02:58:13.750428+00:00",
-      "kind": "automatic"
-    },
     {
       "id": "ee981c1117e5454c8132",
       "title": "आयुष मंत्रालय ने लगभग 50 करोड़ लोगों को गरीबी से बाहर निकालने की भारत की ऐतिहासिक उपलब्धि का उत्सव मनाया",
@@ -18,7 +8,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354110",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2026-12-24T02:58:13.750420+00:00",
+      "publishedAt": "2026-12-24T03:58:05.643538+00:00",
       "kind": "automatic"
     },
     {
@@ -28,7 +18,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354134",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2026-12-24T02:58:13.750412+00:00",
+      "publishedAt": "2026-12-24T03:58:05.643528+00:00",
       "kind": "automatic"
     },
     {
@@ -38,7 +28,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354218",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2026-12-24T02:58:13.750403+00:00",
+      "publishedAt": "2026-12-24T03:58:05.643517+00:00",
       "kind": "automatic"
     },
     {
@@ -48,7 +38,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354127",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2026-12-24T02:58:13.750394+00:00",
+      "publishedAt": "2026-12-24T03:58:05.643506+00:00",
       "kind": "automatic"
     },
     {
@@ -58,7 +48,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354183",
       "source": "PIB Hindi",
       "category": "schemes",
-      "publishedAt": "2026-12-24T02:58:13.750386+00:00",
+      "publishedAt": "2026-12-24T03:58:05.643497+00:00",
       "kind": "automatic"
     },
     {
@@ -68,7 +58,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354194",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2026-12-24T02:58:13.750378+00:00",
+      "publishedAt": "2026-12-24T03:58:05.643488+00:00",
       "kind": "automatic"
     },
     {
@@ -78,7 +68,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354200",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2026-12-24T02:58:13.750370+00:00",
+      "publishedAt": "2026-12-24T03:58:05.643479+00:00",
       "kind": "automatic"
     },
     {
@@ -88,7 +78,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354175",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2026-12-24T02:58:13.750362+00:00",
+      "publishedAt": "2026-12-24T03:58:05.643469+00:00",
       "kind": "automatic"
     },
     {
@@ -98,7 +88,17 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354260",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2026-12-24T02:58:13.750355+00:00",
+      "publishedAt": "2026-12-24T03:58:05.643460+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "beb748a03a811087598d",
+      "title": "महिलाओं के खिलाफ साइबर अपराध और ऑनलाइन उत्पीड़न की रोकथाम",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354345",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-24T03:58:05.643451+00:00",
       "kind": "automatic"
     },
     {
@@ -108,7 +108,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354307",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2026-12-24T02:58:13.750346+00:00",
+      "publishedAt": "2026-12-24T03:58:05.643442+00:00",
       "kind": "automatic"
     },
     {
@@ -118,7 +118,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354308",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2026-12-24T02:58:13.750339+00:00",
+      "publishedAt": "2026-12-24T03:58:05.643433+00:00",
       "kind": "automatic"
     },
     {
@@ -128,7 +128,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354068",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2026-12-24T02:58:13.750330+00:00",
+      "publishedAt": "2026-12-24T03:58:05.643424+00:00",
       "kind": "automatic"
     },
     {
@@ -138,7 +138,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354205",
       "source": "PIB Hindi",
       "category": "schemes",
-      "publishedAt": "2026-12-24T02:58:13.750321+00:00",
+      "publishedAt": "2026-12-24T03:58:05.643413+00:00",
       "kind": "automatic"
     },
     {
@@ -148,7 +148,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354208",
       "source": "PIB Hindi",
       "category": "schemes",
-      "publishedAt": "2026-12-24T02:58:13.750312+00:00",
+      "publishedAt": "2026-12-24T03:58:05.643402+00:00",
       "kind": "automatic"
     },
     {
@@ -158,7 +158,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354196",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2026-12-24T02:58:13.750303+00:00",
+      "publishedAt": "2026-12-24T03:58:05.643391+00:00",
       "kind": "automatic"
     },
     {
@@ -168,7 +168,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354247",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2026-12-24T02:58:13.750294+00:00",
+      "publishedAt": "2026-12-24T03:58:05.643381+00:00",
       "kind": "automatic"
     },
     {
@@ -178,7 +178,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354303",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2026-12-24T02:58:13.750283+00:00",
+      "publishedAt": "2026-12-24T03:58:05.643368+00:00",
       "kind": "automatic"
     },
     {
@@ -188,7 +188,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354314",
       "source": "PIB Hindi",
       "category": "results",
-      "publishedAt": "2026-12-24T02:58:13.750271+00:00",
+      "publishedAt": "2026-12-24T03:58:05.643352+00:00",
       "kind": "automatic"
     },
     {
@@ -198,7 +198,17 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354313",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2026-12-24T02:58:13.750238+00:00",
+      "publishedAt": "2026-12-24T03:58:05.643317+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "9644408cce64182c2e1a",
+      "title": "एआई भाषा प्लेटफॉर्म के माध्यम से भारतीय भाषाओं को प्रोत्साहन",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354108",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-24T02:58:13.750428+00:00",
       "kind": "automatic"
     },
     {
@@ -2489,16 +2499,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-20T15:45:30.967073+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "1391f8f317e7c5a372e8",
-      "title": "नवनियुक्त वैज्ञानिकों के लिए अभिमुखीकरण कार्यक्रम, 14-19 दिसंबर, 2026 सीएसआईआर-एचआरडीसी परिसर, गाजियाबाद",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351975",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-20T15:45:30.967063+00:00",
       "kind": "automatic"
     }
   ],
