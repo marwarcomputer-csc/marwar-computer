@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-24T09:57:31.687212+00:00",
+  "updatedAt": "2026-12-24T10:58:29.955372+00:00",
   "items": [
+    {
+      "id": "336bb2aaa20e7308fe45",
+      "title": "प्रधानमंत्री ने भारत की डिजिटल शासन यात्रा और नागरिक-केंद्रित सुधारों पर प्रकाश डालने वाला लेख साझा किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354558",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-24T10:58:27.867151+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "31106505ef6bf9433dc1",
+      "title": "प्रधानमंत्री ग्राम सड़क योजना (पीएमजीएसवाई)",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354501",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-24T10:58:27.867144+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "65e652373eb11f902bea",
+      "title": "सीएसआईआर-एचआरडीसी, गाजियाबाद ने आईएसओ/आईईसी 17025:2017 और मापन में अनिश्चितता के मूल्यांकन पर प्रशिक्षण कार्यक्रम आयोजित किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354578",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-24T10:58:27.867139+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "8abbb71ca5045f09fe4e",
+      "title": "संसद प्रश्न: बायोई3 नीति और देश में जैव-अर्थव्यवस्था की स्थिति",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354584",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-24T10:58:27.867132+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "2e727f9ad9a4f59df052",
+      "title": "संसद प्रश्न: स्वदेशी कैंसर अनुसंधान को सुदृढ़ बनाना",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354583",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-24T10:58:27.867126+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "6afd52226bae8d3fe02b",
+      "title": "संसदीय प्रश्न: चक्रवात चेतावनी और समुद्री मौसम सेवाएं",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354628",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-24T10:58:27.867120+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "7fd3c4b7d1dedf6c9990",
+      "title": "संसद प्रश्न: आईएमडी में लेटरल एंट्री",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354645",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-24T10:58:27.867114+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "35a282c3c43a729fa3ea",
+      "title": "मंत्रालय ने नमस्ते योजना के तहत सीवर और सेप्टिक टैंक की खतरनाक सफाई के दौरान जान गंवाने वाले सफाई कर्मचारियों के परिवारों को मुआवजा देने और सुरक्षा उपायों की जानकारी दी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354593",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-24T10:58:27.867107+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "7c493d614e898a4232ed",
+      "title": "संसद प्रश्न: अंतरिक्ष क्षेत्र में निजी कंपनियों की भागीदारी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354625",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-24T10:58:27.867099+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "ed65b65f9b83fd7f0bfb",
+      "title": "संसद में प्रश्न: राष्ट्र के अंतरिक्ष पारिस्थितिकी तंत्र में सार्वजनिक-निजी भागीदारी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354667",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-24T10:58:27.867092+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "9d4b4724d9487c56ed50",
+      "title": "परमाणु ऊर्जा क्षेत्र में निजी क्षेत्र की भागीदारी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354594",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-24T10:58:27.867086+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "d8081fdf96bf9411187a",
+      "title": "आर्थिक कठिनाइयों से पेशेवर सफलता तक का सफर",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354641",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-24T10:58:27.867080+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "4e65f0622766d0d29040",
+      "title": "फास्ट ट्रैक और पॉक्सो अदालतों की कार्यप्रणाली और दायरा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354636",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-24T10:58:27.867074+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "f5ff6cf8003631974f98",
+      "title": "पांडुलिपियों का मशीन-पठनीय और सत्यापित पाठ",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354622",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-24T10:58:27.867067+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "860e9948871951f60f4e",
+      "title": "सेवा भोज योजना",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354637",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-24T10:58:27.867061+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "163fa9be989525a281bd",
+      "title": "केंद्रीय मंत्री श्री मनोहर लाल ने गरीबी से 50 करोड़ लोगों को बाहर निकालने की भारत की उपलब्धि के उपलक्ष्य में अपने आवास पर पीएम स्वनिधि के 200 से अधिक लाभार्थियों की मेजबानी की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354649",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-24T10:58:27.867054+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "ac516fd4fc09f9a047b6",
+      "title": "राजस्थान और हरियाणा के बीच यमुना नदी के पानी का बंटवारा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354614",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-24T10:58:27.867046+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b89f395bf925bae30fe4",
+      "title": "किशाऊ बहुउद्देशीय बांध परियोजना",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354620",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-24T10:58:27.867036+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "968fdfca859804ad2df4",
+      "title": "पोलावरम राष्ट्रीय सिंचाई परियोजना",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354624",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-24T10:58:27.867027+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "775fd39f1cbc65cfb36f",
+      "title": "विभाग-संबंधित विज्ञान और प्रौद्योगिकी, पर्यावरण, वन और जलवायु परिवर्तन संबंधी संसदीय स्थायी समिति की 416वीं-423वीं रिपोर्ट पर प्रेस विज्ञप्ति",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354631",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-24T10:58:27.866990+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "829fc3a4b8a0a99df3e7",
       "title": "प्रधानमंत्री श्री नरेन्द्र मोदी से आज कैप्टन स्मित मच्छार ने भेंट की, श्री मोदी ने कैप्टन स्मित के साहस की प्रशंसा की",
@@ -149,56 +349,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-24T09:57:30.070421+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "336bb2aaa20e7308fe45",
-      "title": "प्रधानमंत्री ने भारत की डिजिटल शासन यात्रा और नागरिक-केंद्रित सुधारों पर प्रकाश डालने वाला लेख साझा किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354558",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T09:57:30.070413+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "31106505ef6bf9433dc1",
-      "title": "प्रधानमंत्री ग्राम सड़क योजना (पीएमजीएसवाई)",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354501",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-24T09:57:30.070405+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "65e652373eb11f902bea",
-      "title": "सीएसआईआर-एचआरडीसी, गाजियाबाद ने आईएसओ/आईईसी 17025:2017 और मापन में अनिश्चितता के मूल्यांकन पर प्रशिक्षण कार्यक्रम आयोजित किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354578",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T09:57:30.070396+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "8abbb71ca5045f09fe4e",
-      "title": "संसद प्रश्न: बायोई3 नीति और देश में जैव-अर्थव्यवस्था की स्थिति",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354584",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T09:57:30.070386+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "2e727f9ad9a4f59df052",
-      "title": "संसद प्रश्न: स्वदेशी कैंसर अनुसंधान को सुदृढ़ बनाना",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354583",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T09:57:30.070351+00:00",
       "kind": "automatic"
     },
     {
@@ -2349,156 +2499,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-21T11:54:19.235186+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "5d13ca620a1e8f401711",
-      "title": "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय के स्टार्टअप हब की जेनेसिस इन्वेस्टर कनेक्ट श्रृंखला का लखनऊ में शुभारंभ, 50 से अधिक स्टार्टअप और 20 से अधिक निवेशक एक मंच पर एकत्रित",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352380",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T11:54:19.235165+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b57a8c8e0e2b1b6595c2",
-      "title": "प्रधानमंत्री 22 दिसंबर को वाराणसी का दौरा करेंगे",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352383",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T11:54:19.235091+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "dc6974aeb17f0f7b1109",
-      "title": "कौशल विकास एवं उद्यमशीलता मंत्रालय का रोजगार के लिए तैयार कार्यबल के निर्माण हेतु 60,000 करोड़ रुपये की पीएम-सेतु योजना में उद्योग जगत की अधिक भागीदारी पर जोर",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352369",
-      "source": "PIB Hindi",
-      "category": "jobs",
-      "publishedAt": "2026-12-21T11:54:19.235080+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "2a63705be42b65ffd101",
-      "title": "पत्रकार कल्याण योजना (जेडब्ल्यूएस) के तहत दिवंगत पत्रकारों के 35 परिवारों और गंभीर बीमारियों से पीड़ित दो पत्रकारों को वित्तीय सहायता देने की मंजूरी",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352370",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-21T11:54:19.235068+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "d512eb93bbf4c962c87e",
-      "title": "आईआईटी बॉम्बे में नेशनल आयुर्वेद एआई चैलेंज संपन्न",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352425",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T11:54:19.235045+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "943b96cb133a14185a68",
-      "title": "संपीड़ित बायोगैस (सीबीजी) को बढ़ावा देने की दिशा में पेट्रोलियम और प्राकृतिक गैस मंत्रालय की पहल",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352381",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T11:54:19.235034+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ba9d31a737d56cf58d21",
-      "title": "‘समृद्ध गांव – विकसित भारत’ नामक राष्ट्रीय संवाद में समृद्ध, आत्मनिर्भर एवं सशक्त गांवों से संबंधित ‘विजन 2047’ को प्रस्तुत किया गया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352419",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T10:59:36.453433+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "980513e63638518461a0",
-      "title": "स्वदेश दर्शन 2.0 के अंतर्गत पर्यटन परियोजनाओं के कार्यान्वयन की समीक्षा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352334",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-21T10:59:36.453420+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "75655b978920a65e82b9",
-      "title": "चिकित्सा मूल्य यात्रा को बढ़ावा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352305",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T10:59:36.453404+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "11b1e887fbb030cdb709",
-      "title": "वन्यजीव संरक्षण जागरूकता और प्रकृति शिक्षा को बढ़ावा देने के लिए राष्ट्रीय प्राणी उद्यान ने 26वीं ‘संडे बर्ड वॉक’ का आयोजन किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352147",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T10:08:11.028792+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b27a72237a8222e65e79",
-      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने गुजरात के सूरत में हुई एक दुर्घटना में लोगों की जान जाने पर शोक व्यक्त किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352179",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T10:08:11.028784+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "6b8a0f06490246b477fa",
-      "title": "चिराग पासवान ने फिक्की फ्लो रोजगार मेले का उद्घाटन किया; युवाओं को दृढ़ संकल्प के साथ चुनौतियों का सामना करने के लिए प्रेरित किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352211",
-      "source": "PIB Hindi",
-      "category": "jobs",
-      "publishedAt": "2026-12-21T10:08:11.028776+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "d9d7f058a196dce20e89",
-      "title": "शिक्षा प्रत्येक बच्चे तक पहुंचनी चाहिए; भौगोलिक परिस्थितियां अथवा आर्थिक सीमाएं शिक्षा प्राप्ति में बाधक नहीं बननी चाहिए: लोक सभा अध्यक्ष",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352160",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T10:08:11.028771+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ee651ce972f2b44fe931",
-      "title": "प्रधानमंत्री ने वरिष्ठ पत्रकार और लेखक श्री अच्युतानंद मिश्र जी के निधन पर शोक व्यक्त किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352209",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T10:08:11.028762+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "6d5d5ce620fbed1f4830",
-      "title": "प्रधानमंत्री ने हाल ही में हुए तीन व्यापार समझौतों से खुले वैश्विक अवसरों पर प्रकाश डाला",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352210",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-21T10:08:11.028755+00:00",
       "kind": "automatic"
     }
   ],
