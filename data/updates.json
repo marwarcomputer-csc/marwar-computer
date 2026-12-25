@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-25T12:58:59.469817+00:00",
+  "updatedAt": "2026-12-25T13:58:23.855306+00:00",
   "items": [
+    {
+      "id": "efc204f27800a1273220",
+      "title": "प्रधानमंत्री ने भारत रत्न महामना पंडित मदन मोहन मालवीय को उनकी जयंती पर श्रद्धांजलि अर्पित की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355167",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T13:58:22.160313+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "d65d2de0f542ee275bae",
+      "title": "प्रधानमंत्री ने भौतिक संपदा से परे अमूल्य निधियों को रेखांकित करते हुए एक संस्कृत सुभाषितम् साझा किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355171",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T13:58:22.160301+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "5c0936da5826e3fb0cd6",
+      "title": "प्रधानमंत्री ने क्रिसमस के अवसर पर शुभकामनाएँ दीं",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355173",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T13:58:22.160288+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "3367ddf282f6a0c39e74",
+      "title": "उनकी प्रगति, भारत की प्रगति",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355143",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T13:58:22.160276+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "14dbc0e3868f4a783210",
+      "title": "शहरी अवसंरचना के वित्तपोषण के लिए कार्बन क्रेडिट का लाभ उठाने हेतु आवासन और शहरी कार्य मंत्रालय ने शहरी स्थानीय निकायों की क्षमता को मजबूत किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355176",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T13:58:22.160265+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "64109e68c180103b97b3",
+      "title": "वर्षांत समीक्षा 2026 - आयुष मंत्रालय",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355280",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T13:58:22.160253+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "966e76b65b9c2130dd77",
+      "title": "वर्षांत समीक्षा 2026: नवीन और नवीकरणीय ऊर्जा मंत्रालय",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355239",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T13:58:22.160242+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b5ad92bfdb5c8c9db210",
+      "title": "प्रधानमंत्री 26-27 दिसंबर को दिल्ली में मुख्य सचिवों के छठे राष्ट्रीय सम्मेलन की अध्यक्षता करेंगे",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355221",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T13:58:22.160230+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "2e1a45eb7ab4e6b3526d",
+      "title": "महिला एवं बाल विकास मंत्रालय राष्ट्रीय स्तर पर ‘वीर बाल दिवस’ मनाएगा; कल ‘प्रधानमंत्री राष्ट्रीय बाल पुरस्कार’ प्रदान किए जाएंगे",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355238",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T13:58:22.160218+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "220a1dec529a7437285e",
+      "title": "रक्षा अनुसंधान एवं विकास संगठन ने हाई एंड्योरेंस ऑटोनॉमस अंडरवाटर व्हीकल के गहरे समुद्र में सफल परीक्षण किए",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355222",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T13:58:22.160205+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "11fbe46aac4a2d91d984",
+      "title": "प्रधानमंत्री ने एक केस स्टडी साझा कर बताया कि कैसे भारत ने दुनिया की सबसे व्यापक डिजिटल गवर्नेंस प्रणालियों में से एक का निर्माण किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355246",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T13:58:22.160192+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b70823388e23e683c18a",
+      "title": "व्यापार और निवेश कानून केन्द्र तथा चाणक्य राष्ट्रीय विधि विश्वविदयालय ने जेंडर और अंतरराष्ट्रीय व्यापार पर पहली 'भारत-पेरू संयुक्त डब्ल्यूटीओ चेयर प्रोग्राम एकेडमिक रिसर्च कॉन्फ्रेंस' का आयोजन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355277",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T13:58:22.160179+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "cbc5624b12708d32fbb5",
+      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह आज मध्य प्रदेश के भोपाल में सशस्त्र सीमा बल (SSB) के 63वें स्थापना दिवस समारोह में मुख्य अतिथि के रूप में शामिल हुए",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355236",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T13:58:22.160155+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "f991cf2f23fa286af518",
+      "title": "उपराष्ट्रपति ने बेंगलुरु में 'ग्लोबल एक्सेलेरेटर्स एंड विज़न समिट' (जीएवीएस) में युवाओं से सफल उद्यमों के निर्माता बनने का आह्वान किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355298",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T13:58:22.160141+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "d44ddb16dba0ef5a913f",
+      "title": "लोक सभा अध्यक्ष ने महामना पंडित मदन मोहन मालवीय और श्री अटल बिहारी वाजपेयी को पुष्पांजलि अर्पित की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355289",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T13:58:22.160128+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "ed0bbc2742e6c29e0a3a",
+      "title": "उपराष्ट्रपति ने बेंगलुरु में पिंछी परिवर्तन समारोह में भाग लिया; विश्व शांति के मार्ग के रूप में जैन धर्म के अहिंसा और अनेकांतवाद के सिद्धांतों को रेखांकित किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355331",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T13:58:22.160115+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "66cbe3760c23e0f35289",
+      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज मध्य प्रदेश के नीमच में असम के वीर अहोम सेनापति लाचित बरफुकन की प्रतिमा का अनावरण किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355300",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T13:58:22.160100+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "4cfe2a5d236af2a9f82c",
+      "title": "अटल जी की जयंती पर तेलंगाना को बड़ी सौगात: केंद्रीय मंत्री श्री शिवराज सिंह चौहान ने सौंपी 401 करोड़ रुपए की ग्रामीण सड़कें और 43 पुलों की स्वीकृति",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355309",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T13:58:22.160083+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "fb1d68ae9cefbfd9169c",
+      "title": "भारत ने पेंशन सुधारों में बड़ी छलांग लगाई; 'एक पेंशनर, एक पोर्टल' से कई पेंशन सेवाएं एक डिजिटल प्लेटफॉर्म के अंतर्गत आएंगी: केंद्रीय मंत्री डॉ. जितेंद्र सिंह",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355347",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T13:58:22.160052+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "cd9d839dcdc82a3a68e9",
+      "title": "केन्द्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने पूर्व प्रधानमंत्री भारत रत्न अटल बिहारी वाजपेयी जी की जयंती पर उन्हें श्रद्धांजलि अर्पित की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355330",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T13:58:22.159982+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "99ee1a951308ee238e53",
       "title": "डीआरआई ने असम में 18 किलोग्राम मेथंफेटामाइन की गोलियां जब्त कीं; तीन शख्स गिरफ्तार",
@@ -29,176 +229,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-25T12:58:57.012960+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "efc204f27800a1273220",
-      "title": "प्रधानमंत्री ने भारत रत्न महामना पंडित मदन मोहन मालवीय को उनकी जयंती पर श्रद्धांजलि अर्पित की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355167",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T12:58:57.012952+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "d65d2de0f542ee275bae",
-      "title": "प्रधानमंत्री ने भौतिक संपदा से परे अमूल्य निधियों को रेखांकित करते हुए एक संस्कृत सुभाषितम् साझा किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355171",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T12:58:57.012944+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "5c0936da5826e3fb0cd6",
-      "title": "प्रधानमंत्री ने क्रिसमस के अवसर पर शुभकामनाएँ दीं",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355173",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T12:58:57.012935+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "3367ddf282f6a0c39e74",
-      "title": "उनकी प्रगति, भारत की प्रगति",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355143",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T12:58:57.012927+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "14dbc0e3868f4a783210",
-      "title": "शहरी अवसंरचना के वित्तपोषण के लिए कार्बन क्रेडिट का लाभ उठाने हेतु आवासन और शहरी कार्य मंत्रालय ने शहरी स्थानीय निकायों की क्षमता को मजबूत किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355176",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T12:58:57.012919+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "64109e68c180103b97b3",
-      "title": "वर्षांत समीक्षा 2026 - आयुष मंत्रालय",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355280",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T12:58:57.012906+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "966e76b65b9c2130dd77",
-      "title": "वर्षांत समीक्षा 2026: नवीन और नवीकरणीय ऊर्जा मंत्रालय",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355239",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T12:58:57.012854+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b5ad92bfdb5c8c9db210",
-      "title": "प्रधानमंत्री 26-27 दिसंबर को दिल्ली में मुख्य सचिवों के छठे राष्ट्रीय सम्मेलन की अध्यक्षता करेंगे",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355221",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T12:58:57.012846+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "2e1a45eb7ab4e6b3526d",
-      "title": "महिला एवं बाल विकास मंत्रालय राष्ट्रीय स्तर पर ‘वीर बाल दिवस’ मनाएगा; कल ‘प्रधानमंत्री राष्ट्रीय बाल पुरस्कार’ प्रदान किए जाएंगे",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355238",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T12:58:57.012838+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "220a1dec529a7437285e",
-      "title": "रक्षा अनुसंधान एवं विकास संगठन ने हाई एंड्योरेंस ऑटोनॉमस अंडरवाटर व्हीकल के गहरे समुद्र में सफल परीक्षण किए",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355222",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T12:58:57.012829+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "11fbe46aac4a2d91d984",
-      "title": "प्रधानमंत्री ने एक केस स्टडी साझा कर बताया कि कैसे भारत ने दुनिया की सबसे व्यापक डिजिटल गवर्नेंस प्रणालियों में से एक का निर्माण किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355246",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T12:58:57.012820+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b70823388e23e683c18a",
-      "title": "व्यापार और निवेश कानून केन्द्र तथा चाणक्य राष्ट्रीय विधि विश्वविदयालय ने जेंडर और अंतरराष्ट्रीय व्यापार पर पहली 'भारत-पेरू संयुक्त डब्ल्यूटीओ चेयर प्रोग्राम एकेडमिक रिसर्च कॉन्फ्रेंस' का आयोजन किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355277",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T12:58:57.012811+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "cbc5624b12708d32fbb5",
-      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह आज मध्य प्रदेश के भोपाल में सशस्त्र सीमा बल (SSB) के 63वें स्थापना दिवस समारोह में मुख्य अतिथि के रूप में शामिल हुए",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355236",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T12:58:57.012799+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "f991cf2f23fa286af518",
-      "title": "उपराष्ट्रपति ने बेंगलुरु में 'ग्लोबल एक्सेलेरेटर्स एंड विज़न समिट' (जीएवीएस) में युवाओं से सफल उद्यमों के निर्माता बनने का आह्वान किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355298",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T12:58:57.012789+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "d44ddb16dba0ef5a913f",
-      "title": "लोक सभा अध्यक्ष ने महामना पंडित मदन मोहन मालवीय और श्री अटल बिहारी वाजपेयी को पुष्पांजलि अर्पित की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355289",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T12:58:57.012777+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "66cbe3760c23e0f35289",
-      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज मध्य प्रदेश के नीमच में असम के वीर अहोम सेनापति लाचित बरफुकन की प्रतिमा का अनावरण किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355300",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T12:58:57.012764+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "4cfe2a5d236af2a9f82c",
-      "title": "अटल जी की जयंती पर तेलंगाना को बड़ी सौगात: केंद्रीय मंत्री श्री शिवराज सिंह चौहान ने सौंपी 401 करोड़ रुपए की ग्रामीण सड़कें और 43 पुलों की स्वीकृति",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355309",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T12:58:57.012732+00:00",
       "kind": "automatic"
     },
     {
@@ -2469,36 +2499,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-22T11:52:27.576146+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "33f2978cbb7e48d987ac",
-      "title": "पीएम मित्र पार्कों में निवेश",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353049",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-22T11:52:27.576136+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "dc95492e5c924d1a8ed3",
-      "title": "दुर्लभ बीमारियों से संबंधित राष्ट्रीय नीति विस्तारित कर 68 बीमारियां शामिल की गई; पांच और बीमारियां सरकारी सहायता के दायरे में लाई गई",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353090",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-22T11:52:27.576126+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "a1c1ca4fc798bb41eb39",
-      "title": "प्रधानमंत्री श्री नरेंद्र मोदी के नेतृत्व में खेती-किसानी ने रचा इतिहास, खाद्यान्न व बागवानी में टूटे सारे रिकॉर्ड- श्री शिवराज सिंह चौहान",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352968",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-22T11:52:27.576114+00:00",
       "kind": "automatic"
     }
   ],
