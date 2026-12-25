@@ -1,6 +1,196 @@
 {
-  "updatedAt": "2026-12-25T03:59:11.394649+00:00",
+  "updatedAt": "2026-12-25T05:03:34.208216+00:00",
   "items": [
+    {
+      "id": "fae14fb43a3011be696a",
+      "title": "गुजरात ने ECOFIX® तकनीक पर त्रिपक्षीय समझौते के माध्यम से टिकाऊ सड़क अवसंरचना को आगे बढ़ाया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354972",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T05:03:32.613796+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "d40bd537c3c4ba033eb6",
+      "title": "संसदीय प्रश्न: सार्वजनिक धन से वित्तपोषित अनुसंधान परियोजनाओं के लिए जारी अनुदान के उपयोगिता प्रमाण-पत्र प्रस्तुत न किए जाने का मामला",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355017",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-25T05:03:32.613789+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "0e5d418cf8eb86ec64a4",
+      "title": "संसदीय प्रश्न: राष्ट्रीय क्वांटम मिशन के तहत हुई प्रगति की स्थिति",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354956",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T05:03:32.613781+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "5707ca9690b6adb1e621",
+      "title": "ट्राई ने अक्टूबर 2026 के दौरान तिरुपति शहर और आस-पास के इलाकों में किए गए ‘इंडिपेंडेंट ड्राइव टेस्ट’ (आईडीटी) के निष्कर्षों को जारी किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355001",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T05:03:32.613774+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "844f9c985bd08e3d616b",
+      "title": "संसद में प्रश्न: सार्वजनिक वित्तपोषण से किए गए अनुसंधान को व्यावसायिक उपयोगों में बदलना",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354981",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T05:03:32.613766+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "4a0fb5a1c695b4e10510",
+      "title": "कोलकाता में प्रथम विश्व गिरमिटिया खेलों के शुभारंभ पर पश्चिम बंगाल के मुख्यमंत्री शुभेंदु अधिकारी ने कहा ‘भारतीय विरासत को प्रमुखता से सामने लाने का एक बड़ा प्रयास’",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355014",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T05:03:32.613759+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "4ce3c87c69c631285689",
+      "title": "उर्वरक विभाग की राजभाषा हिंदी के क्षेत्र में उल्लेखनीय प्रगति एवं उपलब्धियां",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354914",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T05:03:32.613751+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "4833f65454084c04bd38",
+      "title": "स्मारक डाक टिकट जारी करने और पेसा ऐप के शुभारंभ के साथ पेसा अधिनियम के 30 वर्ष पूरे होने पर समारोह आयोजित",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354993",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T05:03:32.613738+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "2cca6c1e27f672c83709",
+      "title": "पूरे भारत में घरेलू एलपीजी की निर्बाध आपूर्ति सुनिश्चित करने के लिए पेट्रोलियम एवं प्राकृतिक गैस मंत्रालय द्वारा किए गए व्यापक उपाय",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354963",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T05:03:32.613731+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "660003d6cd7b4f12c8cd",
+      "title": "भारत ने सांस्कृतिक सहयोग को मजबूत करने के लिए ब्रिक्स कलाकार पंजीकरण की पायलट पहल की शुरुआत की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355047",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T05:03:32.613723+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "3adce40cee98822782c2",
+      "title": "भारत की राष्ट्रपति की क्रिसमस की पूर्व संध्या पर शुभकामनाएं",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354958",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T05:03:32.613716+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "e1005d16aa742395b777",
+      "title": "सीएक्यूएम की संरक्षण एवं प्रवर्तन संबंधी उप-समिति ने दिल्ली-एनसीआर और आसपास के क्षेत्रों में वायु प्रदूषण के विरुद्ध की गई कार्रवाई की व्यापक समीक्षा की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355116",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T05:03:32.613709+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "80fbc7f720f269e3c80d",
+      "title": "नवंबर 2026 के अंत में दूरसंचार ग्राहक डेटा की मुख्य बातें",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355142",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T05:03:32.613700+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "44507d2a3d0c3112c3f6",
+      "title": "राष्ट्रीय मानव अधिकार आयोग, भारत की पूर्ण आयोग जूरी ने वैध पाई गई 328 प्रविष्टियों में से छह पुरस्कार-विजेता फिल्मों का चयन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355119",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T05:03:32.613693+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "265af8d2b4344c7b0277",
+      "title": "पेट्रोलियम एवं प्राकृतिक गैस राज्य मंत्री श्री सुरेश गोपी ने डीपीएनजी कनेक्शन की प्रगति को लेकर बिना विधायिका वाले केन्द्र शासित प्रदेशों के साथ पहली निगरानी और समीक्षा बैठक की अध्यक्षता की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355121",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T05:03:32.613685+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "0c727332afc6084055ad",
+      "title": "मत्स्यपालन, पशुपालन और डेयरी मंत्रालय, भारत सरकार की संयुक्त हिंदी सलाहकार समिति की चतुर्थ बैठक का आयोजन",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355098",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T05:03:32.613676+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "99ee1a951308ee238e53",
+      "title": "डीआरआई ने असम में 18 किलोग्राम मेथंफेटामाइन की गोलियां जब्त कीं; तीन शख्स गिरफ्तार",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355139",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T05:03:32.613667+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "856368ed2d138e1d66df",
+      "title": "डीआरआई ने 615 किलोग्राम से अधिक स्यूडोएफेड्रिन/ एफेड्रिन, 2 किलोग्राम एम्फेटामाइन और 41 किलोग्राम से अधिक ब्यूटालबिटल फॉर्मूलेशन जब्त किए; एक शख्स को गिरफ्तार किया गया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355144",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T05:03:32.613656+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "3367ddf282f6a0c39e74",
+      "title": "उनकी प्रगति, भारत की प्रगति",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355143",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-25T05:03:32.613622+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "3610ee1dea639c723898",
       "title": "सामाजिक न्याय और अधिकारिता मंत्रालय ने भर्तियों में आरक्षण संबंधी प्रावधानों को लागू करने की राज्य सरकारों की जिम्मेदारी के संबंध में स्पष्टीकरण दिया",
@@ -49,146 +239,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-25T03:59:09.698404+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "fae14fb43a3011be696a",
-      "title": "गुजरात ने ECOFIX® तकनीक पर त्रिपक्षीय समझौते के माध्यम से टिकाऊ सड़क अवसंरचना को आगे बढ़ाया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354972",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T03:59:09.698394+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "d40bd537c3c4ba033eb6",
-      "title": "संसदीय प्रश्न: सार्वजनिक धन से वित्तपोषित अनुसंधान परियोजनाओं के लिए जारी अनुदान के उपयोगिता प्रमाण-पत्र प्रस्तुत न किए जाने का मामला",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355017",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-25T03:59:09.698385+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "0e5d418cf8eb86ec64a4",
-      "title": "संसदीय प्रश्न: राष्ट्रीय क्वांटम मिशन के तहत हुई प्रगति की स्थिति",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354956",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T03:59:09.698375+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "5707ca9690b6adb1e621",
-      "title": "ट्राई ने अक्टूबर 2026 के दौरान तिरुपति शहर और आस-पास के इलाकों में किए गए ‘इंडिपेंडेंट ड्राइव टेस्ट’ (आईडीटी) के निष्कर्षों को जारी किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355001",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T03:59:09.698366+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "844f9c985bd08e3d616b",
-      "title": "संसद में प्रश्न: सार्वजनिक वित्तपोषण से किए गए अनुसंधान को व्यावसायिक उपयोगों में बदलना",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354981",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T03:59:09.698356+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "4a0fb5a1c695b4e10510",
-      "title": "कोलकाता में प्रथम विश्व गिरमिटिया खेलों के शुभारंभ पर पश्चिम बंगाल के मुख्यमंत्री शुभेंदु अधिकारी ने कहा ‘भारतीय विरासत को प्रमुखता से सामने लाने का एक बड़ा प्रयास’",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355014",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T03:59:09.698346+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "4ce3c87c69c631285689",
-      "title": "उर्वरक विभाग की राजभाषा हिंदी के क्षेत्र में उल्लेखनीय प्रगति एवं उपलब्धियां",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354914",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T03:59:09.698336+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "4833f65454084c04bd38",
-      "title": "स्मारक डाक टिकट जारी करने और पेसा ऐप के शुभारंभ के साथ पेसा अधिनियम के 30 वर्ष पूरे होने पर समारोह आयोजित",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354993",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T03:59:09.698317+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "2cca6c1e27f672c83709",
-      "title": "पूरे भारत में घरेलू एलपीजी की निर्बाध आपूर्ति सुनिश्चित करने के लिए पेट्रोलियम एवं प्राकृतिक गैस मंत्रालय द्वारा किए गए व्यापक उपाय",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354963",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T03:59:09.698308+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "3adce40cee98822782c2",
-      "title": "भारत की राष्ट्रपति की क्रिसमस की पूर्व संध्या पर शुभकामनाएं",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354958",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T03:59:09.698297+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "e1005d16aa742395b777",
-      "title": "सीएक्यूएम की संरक्षण एवं प्रवर्तन संबंधी उप-समिति ने दिल्ली-एनसीआर और आसपास के क्षेत्रों में वायु प्रदूषण के विरुद्ध की गई कार्रवाई की व्यापक समीक्षा की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355116",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T03:59:09.698287+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "44507d2a3d0c3112c3f6",
-      "title": "राष्ट्रीय मानव अधिकार आयोग, भारत की पूर्ण आयोग जूरी ने वैध पाई गई 328 प्रविष्टियों में से छह पुरस्कार-विजेता फिल्मों का चयन किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355119",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T03:59:09.698275+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "265af8d2b4344c7b0277",
-      "title": "पेट्रोलियम एवं प्राकृतिक गैस राज्य मंत्री श्री सुरेश गोपी ने डीपीएनजी कनेक्शन की प्रगति को लेकर बिना विधायिका वाले केन्द्र शासित प्रदेशों के साथ पहली निगरानी और समीक्षा बैठक की अध्यक्षता की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355121",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T03:59:09.698254+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "0c727332afc6084055ad",
-      "title": "मत्स्यपालन, पशुपालन और डेयरी मंत्रालय, भारत सरकार की संयुक्त हिंदी सलाहकार समिति की चतुर्थ बैठक का आयोजन",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355098",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-25T03:59:09.698207+00:00",
       "kind": "automatic"
     },
     {
@@ -2449,56 +2499,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-22T09:56:38.594293+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "c6ad2e46b5fdd4297d60",
-      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज वीडियो कॉन्फ्रेंसिंग के माध्यम से श्री स्वामीनारायण गुरुकुल, मेमनगर के स्वर्ण जयंती महोत्सव को संबोधित किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352646",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-22T09:56:38.594283+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "7359fe3a5d1fe47ac7fd",
-      "title": "वित्तीय अनिश्चितता से एक सुरक्षित भविष्य तक",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352696",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-22T09:56:38.594270+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "53782ad554a845d57ec6",
-      "title": "भारत की राष्ट्रपति ने राष्ट्रपति निलयम में उद्यान उत्सव-2027 के तृतीय संस्करण का उद्घाटन किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352673",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-22T09:56:38.594260+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "a6e127c49b44e6fbaa1e",
-      "title": "रक्षा मंत्री ने बहुआयामी रक्षा साझेदारी को और सशक्त करने के लिए अपने मिस्र के समकक्ष के साथ द्विपक्षीय वार्ता की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352860",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-22T09:56:38.594248+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "6669dc61b10b66f30c1d",
-      "title": "नशा मुक्त भारत के लक्ष्य की दिशा में सामाजिक न्याय एवं अधिकारिता मंत्रालय ने मादक पदार्थों की मांग में कमी लाने संबंधी राष्ट्रीय कार्य योजना के माध्यम से देशव्यापी प्रयासों को मजबूती दी",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352743",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-22T09:56:38.594235+00:00",
       "kind": "automatic"
     }
   ],
