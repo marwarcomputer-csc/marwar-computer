@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-27T05:51:11.196883+00:00",
+  "updatedAt": "2026-12-27T07:03:18.712521+00:00",
   "items": [
+    {
+      "id": "88bb55ba6d2eff3fb913",
+      "title": "प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026 के पुरस्कार विजेताओं की सूची",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355470",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-27T07:03:17.053719+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "cac9581e12ef3ca48f18",
+      "title": "केंद्रीय नारकोटिक्स ब्यूरो (सीबीएन) की मध्य प्रदेश इकाई ने जब्त किए गए 16.8 मीट्रिक टन से अधिक नशीले पदार्थों और साइकोट्रोपिक पदार्थों को नष्ट किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355608",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-27T07:03:17.053711+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "46dd26aeff49abaa3704",
+      "title": "भारत के सभ्यतागत मूलभावना और धर्म को कभी मिटाया नहीं जा सकता : उपराष्ट्रपति",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355522",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-27T07:03:17.053702+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "15213ead247425b44b16",
+      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज गुजरात के गांधीनगर में चतुर्वेद युवा सम्मेलन एवं चतुर्वेद ग्रंथों के विमोचन समारोह को संबोधित किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355464",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-27T07:03:17.053694+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "74e27e12d9072cea1f29",
+      "title": "भारत की राष्ट्रपति ने आज विज्ञान भवन में प्रधानमंत्री राष्ट्रीय बाल पुरस्कार (पीएमआरबीपी) 2026 प्रदान किए",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355563",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-27T07:03:17.053686+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "6fe040d92ca104240270",
+      "title": "केंद्रीय मंत्री श्री राजीव रंजन सिंह ने लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकालने की ऐतिहासिक उपलब्धि के लिए आयोजित समारोह की मेजबानी की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355568",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-27T07:03:17.053677+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "6b1d83e98d0dcc62b719",
+      "title": "भारत की राष्‍ट्रपति ने प्रधानमंत्री राष्‍ट्रीय बाल पुरस्‍कार प्रदान किए",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355484",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-27T07:03:17.053668+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "32e1977811bd95d9bb0f",
+      "title": "उपराष्ट्रपति ने कर्नाटक में नेहरू मेमोरियल कॉलेज के स्वर्ण जयंती समारोह में शिक्षण संस्थानों से विद्यार्थियों को एआई एवं तकनीक के क्षेत्र में उभरते अवसरों के लिए तैयार करने का आह्वान किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355557",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-27T07:03:17.053660+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "3eaa57830459f5ca8231",
+      "title": "सामाजिक न्याय एवं अधिकारिता मंत्रालय ने एनएसएफडीसी शिक्षा ऋण योजना से अनुसूचित जाति के विद्यार्थियों का शैक्षिक सशक्तिकरण किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355556",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-27T07:03:17.053650+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "0caf4547fb0b4295a043",
+      "title": "केन्द्रीय मंत्री डॉ. जितेन्द्र सिंह ने कहा, एसपीओ के मानदेय में बढ़ोतरी जम्मू-कश्मीर के प्रति प्रधानमंत्री श्री नरेन्द्र मोदी की निरंतर संवेदनशीलता को दर्शाती है",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355529",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-27T07:03:17.053641+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "029fd7df63929b77611f",
+      "title": "वीर बाल दिवस 2026: चारों साहिबजादों का बलिदान पीढ़ियों तक प्रेरणा देता रहेगा – रक्षा मंत्री श्री राजनाथ सिंह का वक्तव्य",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355560",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-27T07:03:17.053632+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "e6ab276cd7edd29a302d",
+      "title": "वर्षांत समीक्षा 2026",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355618",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-27T07:03:17.053623+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "104e7785739d7303a92c",
+      "title": "पंचायती राज मंत्रालय और मत्स्य पालन विभाग ने मिलकर भारत की उस सफलता का उत्सव मनाया, जिसके तहत लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकाला गया है",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355559",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-27T07:03:17.053615+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "be4a968d62f9ed0877f0",
+      "title": "एमओएसजेई ने नशा मुक्त भारत अभियान के तहत आध्यत्मिक संगठनों के साथ साझेदारी को मजबूत किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355609",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-27T07:03:17.053606+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "c55c4a99c02fc3b6e27f",
+      "title": "गुजरात की गांधीनगर तहसील देश की पहली ऐसी तहसील बनी, जिसके शत-प्रतिशत गाँव पाइप्ड नेचुरल गैस (PNG) नेटवर्क से जुड़ गए हैं",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355532",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-27T07:03:17.053597+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "292fec38f3c3f4cd6b16",
+      "title": "युवा कार्यक्रम और खेल मंत्रालय ने देहरादून में उत्तराखंड माय भारत युवा स्वयंसेवक सम्मेलन का आयोजन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355575",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-27T07:03:17.053587+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "bf45f46b500d3e8e3646",
+      "title": "राष्ट्रीय वीर बाल दिवस 2026 कार्यक्रम का नई दिल्ली के भारत मंडपम में आयोजन",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355598",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-27T07:03:17.053577+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "bb88f68d3e7f82ef362d",
+      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज अहमदाबाद में गुजरात आर्ट्स एंड साइंस कॉलेज के नवनिर्माणाधीन भवन का शिलान्यास किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355583",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-27T07:03:17.053567+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "874935f033bdd5f1fa96",
+      "title": "2026 में भारत का निर्यात",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355605",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-27T07:03:17.053554+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "38e954be4999e142b9be",
+      "title": "मन की बात की 141वीं कड़ी में प्रधानमंत्री के सम्बोधन का मूल पाठ (27.12.2026)",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355617",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-27T07:03:17.053523+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "4e5393aca205446dfc87",
       "title": "पेसा (PESA) के 30 वर्ष",
@@ -19,186 +219,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-27T05:51:09.447423+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "88bb55ba6d2eff3fb913",
-      "title": "प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026 के पुरस्कार विजेताओं की सूची",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355470",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-27T05:51:09.447412+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "cac9581e12ef3ca48f18",
-      "title": "केंद्रीय नारकोटिक्स ब्यूरो (सीबीएन) की मध्य प्रदेश इकाई ने जब्त किए गए 16.8 मीट्रिक टन से अधिक नशीले पदार्थों और साइकोट्रोपिक पदार्थों को नष्ट किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355608",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-27T05:51:09.447403+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "46dd26aeff49abaa3704",
-      "title": "भारत के सभ्यतागत मूलभावना और धर्म को कभी मिटाया नहीं जा सकता : उपराष्ट्रपति",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355522",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-27T05:51:09.447393+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "15213ead247425b44b16",
-      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज गुजरात के गांधीनगर में चतुर्वेद युवा सम्मेलन एवं चतुर्वेद ग्रंथों के विमोचन समारोह को संबोधित किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355464",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-27T05:51:09.447384+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "74e27e12d9072cea1f29",
-      "title": "भारत की राष्ट्रपति ने आज विज्ञान भवन में प्रधानमंत्री राष्ट्रीय बाल पुरस्कार (पीएमआरबीपी) 2026 प्रदान किए",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355563",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-27T05:51:09.447374+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "6fe040d92ca104240270",
-      "title": "केंद्रीय मंत्री श्री राजीव रंजन सिंह ने लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकालने की ऐतिहासिक उपलब्धि के लिए आयोजित समारोह की मेजबानी की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355568",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-27T05:51:09.447365+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "6b1d83e98d0dcc62b719",
-      "title": "भारत की राष्‍ट्रपति ने प्रधानमंत्री राष्‍ट्रीय बाल पुरस्‍कार प्रदान किए",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355484",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-27T05:51:09.447354+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "32e1977811bd95d9bb0f",
-      "title": "उपराष्ट्रपति ने कर्नाटक में नेहरू मेमोरियल कॉलेज के स्वर्ण जयंती समारोह में शिक्षण संस्थानों से विद्यार्थियों को एआई एवं तकनीक के क्षेत्र में उभरते अवसरों के लिए तैयार करने का आह्वान किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355557",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-27T05:51:09.447335+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "3eaa57830459f5ca8231",
-      "title": "सामाजिक न्याय एवं अधिकारिता मंत्रालय ने एनएसएफडीसी शिक्षा ऋण योजना से अनुसूचित जाति के विद्यार्थियों का शैक्षिक सशक्तिकरण किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355556",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-27T05:51:09.447325+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "0caf4547fb0b4295a043",
-      "title": "केन्द्रीय मंत्री डॉ. जितेन्द्र सिंह ने कहा, एसपीओ के मानदेय में बढ़ोतरी जम्मू-कश्मीर के प्रति प्रधानमंत्री श्री नरेन्द्र मोदी की निरंतर संवेदनशीलता को दर्शाती है",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355529",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-27T05:51:09.447314+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "029fd7df63929b77611f",
-      "title": "वीर बाल दिवस 2026: चारों साहिबजादों का बलिदान पीढ़ियों तक प्रेरणा देता रहेगा – रक्षा मंत्री श्री राजनाथ सिंह का वक्तव्य",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355560",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-27T05:51:09.447304+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "104e7785739d7303a92c",
-      "title": "पंचायती राज मंत्रालय और मत्स्य पालन विभाग ने मिलकर भारत की उस सफलता का उत्सव मनाया, जिसके तहत लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकाला गया है",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355559",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-27T05:51:09.447293+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "be4a968d62f9ed0877f0",
-      "title": "एमओएसजेई ने नशा मुक्त भारत अभियान के तहत आध्यत्मिक संगठनों के साथ साझेदारी को मजबूत किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355609",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-27T05:51:09.447282+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "c55c4a99c02fc3b6e27f",
-      "title": "गुजरात की गांधीनगर तहसील देश की पहली ऐसी तहसील बनी, जिसके शत-प्रतिशत गाँव पाइप्ड नेचुरल गैस (PNG) नेटवर्क से जुड़ गए हैं",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355532",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-27T05:51:09.447272+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "292fec38f3c3f4cd6b16",
-      "title": "युवा कार्यक्रम और खेल मंत्रालय ने देहरादून में उत्तराखंड माय भारत युवा स्वयंसेवक सम्मेलन का आयोजन किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355575",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-27T05:51:09.447262+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "bf45f46b500d3e8e3646",
-      "title": "राष्ट्रीय वीर बाल दिवस 2026 कार्यक्रम का नई दिल्ली के भारत मंडपम में आयोजन",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355598",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-27T05:51:09.447250+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "bb88f68d3e7f82ef362d",
-      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज अहमदाबाद में गुजरात आर्ट्स एंड साइंस कॉलेज के नवनिर्माणाधीन भवन का शिलान्यास किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355583",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-27T05:51:09.447234+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "874935f033bdd5f1fa96",
-      "title": "2026 में भारत का निर्यात",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355605",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-27T05:51:09.447155+00:00",
       "kind": "automatic"
     },
     {
@@ -2479,26 +2499,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-22T14:58:22.184358+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "83fc3f9c76dee398c235",
-      "title": "प्रधानमंत्री आवास योजना-ग्रामीण के अंतर्गत 3डी कंक्रीट प्रिंटिंग प्रौद्योगिकी का उपयोग",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353374",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-22T14:58:22.184352+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "3e11e22fd60815dac02c",
-      "title": "मिशन अंत्योदय का कार्यान्वयन",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353366",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-22T14:58:22.184344+00:00",
       "kind": "automatic"
     }
   ],
