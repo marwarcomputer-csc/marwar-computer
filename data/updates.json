@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-28T11:55:30.788485+00:00",
+  "updatedAt": "2026-12-28T13:11:15.382981+00:00",
   "items": [
+    {
+      "id": "1336cfb2d544191ab0d6",
+      "title": "एआई कंपनियों को अपने उत्पादों की सुरक्षा की जिम्मेदारी अवश्य लेनी चाहिए: श्री अश्विनी वैष्णव",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355929",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-28T13:11:13.667480+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "7092d5df0f188e13d7c9",
+      "title": "केंद्रीय इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्री श्री अश्विनी वैष्णव ने कहा, नागरिकों की सुरक्षा प्लेटफॉर्म के मुनाफे और राजस्व से ऊपर",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355940",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-28T13:11:13.667473+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "45d5d32ada3abb4c07b7",
+      "title": "संसद प्रश्न: चिड़ियाघरों और वन्यजीव उद्यानों से जंगली जानवरों के बाहर निकलने की घटनाओं की रोकथाम",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355931",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-28T13:11:13.667467+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "9c963ab37cfcf771e4db",
+      "title": "संसद प्रश्‍न : अत्यधिक प्रदूषित औद्योगिक क्लस्टर",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355942",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-28T13:11:13.667461+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "84c971f1ace85a2c22af",
+      "title": "नगर वन योजना के तहत स्वीकृत और विकसित नगर वन",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355956",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-28T13:11:13.667455+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "544eed8d284593d80071",
+      "title": "देशभर में मेट्रो रेल नेटवर्क",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355946",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-28T13:11:13.667450+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b77886d5590bc02a4822",
+      "title": "ग्लोबल हाउसिंग टेक्नोलॉजी चैलेंज के तहत लाइट हाउस परियोजनाएं",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355958",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-28T13:11:13.667444+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "8018cd5b0b5ee9752ad1",
+      "title": "डीपीए कांडला ने टूना टेकरा, कांडला में बहुउद्देशीय कार्गो टर्मिनल के लिए 30 वर्ष का रियायत समझौता किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356004",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-28T13:11:13.667439+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "4c3231fd2e2db8924b37",
+      "title": "भारत के औद्योगिक उत्पादन सूचकांक में नवंबर 2026 में 2.8 % की वृद्धि दर्ज",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356078",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-28T13:11:13.667433+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "8d70088f5cee13d45ea9",
+      "title": "वर्षांत समीक्षा : भारत के मौसम के अनुकूल, महासागर की खोज, भूकंप विज्ञान अनुसंधान, ध्रुवीय विज्ञान और समुद्र जनित अर्थव्‍यवस्‍था को आगे बढ़ाना",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356085",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-28T13:11:13.667427+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "ce69542321abeffd1feb",
+      "title": "भारत की राष्ट्रपति ने सातवें राष्ट्रीय जल पुरस्कार प्रदान किए",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355913",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-28T13:11:13.667420+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "0cbfd74cf1f8483734ca",
+      "title": "केंद्रीय मंत्री श्री राजीव रंजन सिंह ने नई दिल्ली में राज्यों और केंद्रशासित प्रदेशों के साथ प्रधानमंत्री मत्स्य संपदा योजना (पीएमएमएसवाई) के कार्यान्वयन की व्यापक समीक्षा की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356042",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-28T13:11:13.667414+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "9a437f128fe63f3d535e",
+      "title": "आर्थिक कठिनाइयों से शैक्षणिक आकांक्षाओं तक",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356018",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-28T13:11:13.667406+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "a78b6deaa778c6a0f850",
+      "title": "प्रौद्योगिकी, शासन, उद्योग और आर्थिक विकास के लिए एक फोर्स मल्टीप्लायर के रूप में उभर रही है, भारत की वैज्ञानिक क्षमताएं विभिन्न क्षेत्रों में प्रगति को गति दे रही हैं: विज्ञान मंत्रालय की उपलब्धियों पर साल के अंत में आयोजित प्रेस ब्रीफिंग ",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356029",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-28T13:11:13.667400+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "290ce84cb41ac87c7ada",
+      "title": "संसद प्रश्न : स्कूली शिक्षा की गुणवत्ता और शैक्षणिक मानकों को मजबूत करना",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356036",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-28T13:11:13.667391+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "51e626bbc0496cd37199",
+      "title": "संसद प्रश्न: उच्च शिक्षा में सरकारी स्कूलों के विद्यार्थियों के लिए प्राथमिकता के अवसर",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356074",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-28T13:11:13.667384+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "4f25ea4b3ff9656e15fe",
+      "title": "पेट्रोलियम एवं प्राकृतिक गैस मंत्रालय",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356001",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-28T13:11:13.667377+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b7d686dbe45afd417c65",
+      "title": "सर्वोच्च न्यायालय द्वारा गठित विशेष जांच आयोग ने वंतारा से संबंधित मामलों पर आम जनता से सुझाव एवं जानकारी मांगी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356021",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-28T13:11:13.667370+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "cdfe7b056d40716278a6",
+      "title": "सूक्ष्म और लघु उद्यमों को विलंबित भुगतान",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356044",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-28T13:11:13.667360+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "93d45515f3c4cc54b7de",
+      "title": "आधार ऐप 10 करोड़ डाउनलोड के साथ व्यापक रूप से अपनाया गया, इससे लोगों को उंगलियों पर सेवाएं उपलब्ध हुईं",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356066",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-28T13:11:13.667335+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "3e49a32a9b6e93297e0c",
       "title": "भारत में लगभग 50 करोड़ लोगों को गरीबी से बाहर निकालने की ऐतिहासिक उपलब्धि माननीय प्रधानमंत्री श्री नरेन्द्र मोदी के दूरदर्शी नेतृत्व का परिणाम है– श्री राजीव रंजन सिंह, केन्द्रीय मत्स्य पालन, पशुपालन और डेयरी मंत्री",
@@ -119,86 +319,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-28T11:55:29.255305+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "1336cfb2d544191ab0d6",
-      "title": "एआई कंपनियों को अपने उत्पादों की सुरक्षा की जिम्मेदारी अवश्य लेनी चाहिए: श्री अश्विनी वैष्णव",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355929",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-28T11:55:29.255295+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "7092d5df0f188e13d7c9",
-      "title": "केंद्रीय इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्री श्री अश्विनी वैष्णव ने कहा, नागरिकों की सुरक्षा प्लेटफॉर्म के मुनाफे और राजस्व से ऊपर",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355940",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-28T11:55:29.255285+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "45d5d32ada3abb4c07b7",
-      "title": "संसद प्रश्न: चिड़ियाघरों और वन्यजीव उद्यानों से जंगली जानवरों के बाहर निकलने की घटनाओं की रोकथाम",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355931",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-28T11:55:29.255274+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "9c963ab37cfcf771e4db",
-      "title": "संसद प्रश्‍न : अत्यधिक प्रदूषित औद्योगिक क्लस्टर",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355942",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-28T11:55:29.255263+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "84c971f1ace85a2c22af",
-      "title": "नगर वन योजना के तहत स्वीकृत और विकसित नगर वन",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355956",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-28T11:55:29.255252+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "544eed8d284593d80071",
-      "title": "देशभर में मेट्रो रेल नेटवर्क",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355946",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-28T11:55:29.255241+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b77886d5590bc02a4822",
-      "title": "ग्लोबल हाउसिंग टेक्नोलॉजी चैलेंज के तहत लाइट हाउस परियोजनाएं",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355958",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-28T11:55:29.255227+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ce69542321abeffd1feb",
-      "title": "भारत की राष्ट्रपति ने सातवें राष्ट्रीय जल पुरस्कार प्रदान किए",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355913",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-28T11:55:29.255189+00:00",
       "kind": "automatic"
     },
     {
@@ -2379,126 +2499,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-23T10:54:43.211341+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ee904436512a63bda1a4",
-      "title": "पीएलआई-एमडी 2.0 के तहत निवेश के अवसरों और क्रियान्वयन की रूपरेखा पर कोच्चि फोरम का जोर",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353589",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T10:54:43.211333+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "23cd2a03df4e0b225784",
-      "title": "भारत की राष्ट्रपति खेलो इंडिया यूथ गेम्स के समापन समारोह में शामिल हुईं",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353455",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T10:54:43.211324+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "5b05cbece6b8a6c76b91",
-      "title": "कोयला कंपनियों के लिए सुरक्षा सर्वोपरि है; फंड की उपलब्धता कोई बाधा नहीं है",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353593",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T10:54:43.211316+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "9f10d3db6d9f9fffab88",
-      "title": "खेलो इंडिया यूथ गेम्स 2026 के समापन समारोह में राष्ट्रपति द्रौपदी मुर्मु ने कहा कि बेटी की जीत परिवार और समाज का नजरिया बदल देती है",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353587",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T10:54:43.211308+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "2a48e74c557a526ee971",
-      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने किसान दिवस पर नागरिकों को शुभकामनाएं दीं, कृषि और जीवन के आधार माता पृथ्वी के प्रति श्रद्धा व्यक्त करते हुए संस्कृत सुभाषित साझा किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353614",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T10:54:43.211300+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "e9e8c557435c64c51007",
-      "title": "मुख्य श्रम आयुक्त (केन्द्रीय) ने श्रम संहिताओं के प्रभावी कार्यान्वयन और अनुपालन को मजबूत करने के लिए केन्द्रीय लोक निर्माण विभाग के साथ चर्चा की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353613",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T10:54:43.211291+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "464096aa3e8b111c6c1c",
-      "title": "ईपीएफओ ने राष्ट्रीय सामाजिक सुरक्षा कोष (एनएसएसएफ) यूगांडा के प्रतिनिधिमंडल के लिए बेंचमार्किंग और ज्ञान आदान-प्रदान कार्यक्रम की मेजबानी की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353622",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T10:54:43.211282+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "4372bccbf44ae30668b4",
-      "title": "उत्तर प्रदेश के गाजियाबाद में 22 दिसंबर को श्रम संहिताओं पर श्रम संवाद के अंतर्गत “जिला स्तरीय क्षमता निर्माण एवं जागरूकता कार्यक्रम” आयोजित किया गया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353679",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T10:54:43.211274+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "422020a05d994f24652d",
-      "title": "केंद्रीय मंत्री श्री मनोहर लाल ने ‘ऊर्जा से उत्कर्ष तक’ उत्सव में घरेलू विद्युतीकरण योजनाओं के लाभार्थियों की मेजबानी की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353642",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-23T10:54:43.211265+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "2a0266fe88ebfe8834a7",
-      "title": "सरकार ने उन्नत ऑटोमोटिव उत्पादों (एएटी) के क्षेत्र में भारत की मैन्यूफैक्चरिंग क्षमताओं को बढ़ाने हेतु 25,938 करोड़ रुपये के बजटीय परिव्यय के साथ पीएलआई-ऑटो को मंजूरी दी",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353640",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T10:54:43.211257+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "989bf6fccaf27ab9044d",
-      "title": "भारी उद्योग मंत्रालय (एमएचआई) ने ‘भारत में इलेक्ट्रिक पैसेंजर कारों के निर्माण को प्रोत्साहन देने की योजना’ (एसपीएमईपीसीआई) को अधिसूचित किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353685",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-23T10:54:43.211247+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "c1d352ccd202b3bfa8c8",
-      "title": "कोच्चि फोरम में पीएलआई-एमडी 2.0 के तहत निवेश के अवसरों और कार्यान्वयन की रूपरेखा पर चर्चा की गई",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353751",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T10:54:43.211238+00:00",
       "kind": "automatic"
     }
   ],
