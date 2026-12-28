@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:50:40.825375+00:00",
+  "updatedAt": "2026-12-28T23:49:35.994886+00:00",
   "items": [
     {
       "id": "290ce84cb41ac87c7ada",
@@ -2513,7 +2513,6 @@
     }
   ],
   "feedErrors": [
-    "PIB Hindi: ParseError: not well-formed (invalid token): line 8, column 766",
-    "PIB English: ParseError: not well-formed (invalid token): line 8, column 766"
+    "PIB Hindi: ParseError: not well-formed (invalid token): line 8, column 766"
   ]
 }
