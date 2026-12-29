@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-29T05:57:12.657288+00:00",
+  "updatedAt": "2026-12-29T07:29:46.813170+00:00",
   "items": [
+    {
+      "id": "93d45515f3c4cc54b7de",
+      "title": "आधार ऐप 10 करोड़ डाउनलोड के साथ व्यापक रूप से अपनाया गया, इससे लोगों को उंगलियों पर सेवाएं उपलब्ध हुईं",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356066",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T07:29:45.209207+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "7698d48451c9afc677a0",
+      "title": "एनएचआरसी ने दिल्ली के द्वारका क्षेत्र में मोटरसाइकिल सवार तीन हमलावरों द्वारा एक आरटीआई कार्यकर्ता की हत्या का स्वतः संज्ञान लिया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356102",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T07:29:45.209196+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "89193bb52e30e33e4f2d",
+      "title": "राज्य मंत्री (नागरिक उड्डयन) मुरलीधर मोहोल ने केंद्र शासित प्रदेशों में संपर्क और विकास को मज़बूत करने के लिए पहली वर्चुअल प्रवास (PRAVAS) बैठक की अध्यक्षता की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356099",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T07:29:45.209184+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "37abf8f43a95d0b66824",
+      "title": "भारत के डिज़ाइन संरक्षण ढाँचे को मज़बूत करने के लिए सरकार ने डिज़ाइन (संशोधन) विधेयक, 2026 पेश किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356134",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T07:29:45.209172+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "e6221390a991ce5890be",
+      "title": "भारत में ब्रांड संरक्षण के परिवेश को सुदृढ़ बनाने के लिए सरकार ने ट्रेड मार्क्स (संशोधन) विधेयक 2026 पेश किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356327",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T07:29:45.209161+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "e10e31a4090b1f9a0cb6",
+      "title": "सरकार ने भारत के पारंपरिक उत्पादों के संरक्षण को सुदृढ़ करने के लिए 'वस्तुओं के भौगोलिक संकेतक (पंजीकरण और संरक्षण) (संशोधन) विधेयक, 2026' पेश किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356325",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T07:29:45.209149+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "5af431d480669ce3b670",
+      "title": "वर्ष 2026 के अंत के लिए इनपुट",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356309",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T07:29:45.209137+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "883ba718865020d10ad5",
+      "title": "‘प्रशासन गांव की ओर’ 2026 अभियान सुशासन दिवस के अवसर पर उल्लेखनीय उपलब्धियों के साथ संपन्न",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356181",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T07:29:45.209127+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "387644a0eed5e6323b41",
+      "title": "माननीय प्रधानमंत्री श्री नरेन्द्र मोदी के नेतृत्व में, 28 दिसंबर 2026 तक दर्ज आँकड़ों के अनुसार नशा मुक्त भारत अभियान(एनएमबीए) 14.84 करोड़ युवाओं और 11.78 करोड़ महिलाओं सहित 36.82 करोड़ से अधिक लोगों तक पहुँचा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356209",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T07:29:45.209115+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b685c70e52d9866b4478",
+      "title": "उच्च न्यायालयों में अधिवक्ताओं/न्यायिक अधिकारियों की न्यायाधीशों/अपर न्यायाधीशों के रूप में नियुक्ति",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356150",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T07:29:45.209103+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "ac499be58c39fed51e43",
+      "title": "वाइस एडमिरल राहुल विलास गोखले ने कार्मिक सेवाओं के नियंत्रक के रूप में कार्यभार ग्रहण किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356192",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T07:29:45.209091+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "816069d6536db106b010",
+      "title": "सरकार ने धोखाधड़ी वाले डिजिटल लेंडिंग ऐप्स पर लगाम लगाने और कर्ज लेने वालों को शोषण से बचाने के लिए बड़े कदम अपनाए",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356315",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T07:29:45.209079+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b3766ff1b554bf51c7cc",
+      "title": "27 दिसंबर 2026 को ताप ऊर्जा संयंत्रों में कोयले की रिकॉर्ड प्राप्ति",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356310",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T07:29:45.209067+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "46d3b4a27cd1f48e6c27",
+      "title": "2026 में नमस्ते योजना के विभिन्न घटकों के तहत 91.46 करोड़ रुपये वितरित किए गए",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356183",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-29T07:29:45.209055+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "dcc37e4fb861521abf1f",
+      "title": "डीएफएस सचिव ने सार्वजनिक क्षेत्र के बैंकों के प्रदर्शन और तैयारियों की समीक्षा की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356312",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T07:29:45.209043+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "94248b52917f95c3655e",
+      "title": "केन्द्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने केन्द्रीय जल शक्ति मंत्री श्री सी. आर. पाटिल की उपस्थिति में ओडिशा और छत्तीसगढ़ के बीच महानदी जल बंटवारे पर बैठक की अध्यक्षता की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356173",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T07:29:45.209031+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "c57234d560e22b68a5ba",
+      "title": "सीएलसी (सी) के फील्ड अधिकारियों ने दिसंबर 2026 में जामनगर, मंगलुरु, भोपाल और कोयंबटूर में 'इंडस्ट्रियल टेक्नोलॉजी एक्सपोजर प्रोग्राम' (औद्योगिक प्रौद्योगिकी अनुभव कार्यक्रम) में हिस्सा लिया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356318",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T07:29:45.209017+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "dca674b7dbb0b7eb2b22",
+      "title": "विकसित भारत युवा संवाद - नारी शक्ति संस्करण उत्तर प्रदेश के सभी 75 जिलों में संपन्न हुआ",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356317",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T07:29:45.209001+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "461e71a130630e1540a4",
+      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी की अध्यक्षता में प्रधानमंत्री की आर्थिक सलाहकार परिषद (ईएसी-पीएम) की बैठक",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356301",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T07:29:45.208985+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "61291faa8a63557e400a",
+      "title": "भारत की राष्ट्रपति 29 दिसंबर से 2 जनवरी तक उत्तराखंड और ओड़िशा का दौरा करेंगी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356291",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T07:29:45.208947+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "d933119e6b35d067628e",
       "title": "राष्ट्रपति श्रीमती द्रौपदी मुर्मु ने 7वें राष्ट्रीय जल पुरस्कार, 2025 प्रदान किए",
@@ -49,156 +249,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-29T05:57:11.153267+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "93d45515f3c4cc54b7de",
-      "title": "आधार ऐप 10 करोड़ डाउनलोड के साथ व्यापक रूप से अपनाया गया, इससे लोगों को उंगलियों पर सेवाएं उपलब्ध हुईं",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356066",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T05:57:11.153260+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "7698d48451c9afc677a0",
-      "title": "एनएचआरसी ने दिल्ली के द्वारका क्षेत्र में मोटरसाइकिल सवार तीन हमलावरों द्वारा एक आरटीआई कार्यकर्ता की हत्या का स्वतः संज्ञान लिया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356102",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T05:57:11.153253+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "89193bb52e30e33e4f2d",
-      "title": "राज्य मंत्री (नागरिक उड्डयन) मुरलीधर मोहोल ने केंद्र शासित प्रदेशों में संपर्क और विकास को मज़बूत करने के लिए पहली वर्चुअल प्रवास (PRAVAS) बैठक की अध्यक्षता की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356099",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T05:57:11.153245+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "37abf8f43a95d0b66824",
-      "title": "भारत के डिज़ाइन संरक्षण ढाँचे को मज़बूत करने के लिए सरकार ने डिज़ाइन (संशोधन) विधेयक, 2026 पेश किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356134",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T05:57:11.153236+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "5af431d480669ce3b670",
-      "title": "वर्ष 2026 के अंत के लिए इनपुट",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356309",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T05:57:11.153224+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "883ba718865020d10ad5",
-      "title": "‘प्रशासन गांव की ओर’ 2026 अभियान सुशासन दिवस के अवसर पर उल्लेखनीय उपलब्धियों के साथ संपन्न",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356181",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T05:57:11.153217+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "387644a0eed5e6323b41",
-      "title": "माननीय प्रधानमंत्री श्री नरेन्द्र मोदी के नेतृत्व में, 28 दिसंबर 2026 तक दर्ज आँकड़ों के अनुसार नशा मुक्त भारत अभियान(एनएमबीए) 14.84 करोड़ युवाओं और 11.78 करोड़ महिलाओं सहित 36.82 करोड़ से अधिक लोगों तक पहुँचा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356209",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T05:57:11.153204+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b685c70e52d9866b4478",
-      "title": "उच्च न्यायालयों में अधिवक्ताओं/न्यायिक अधिकारियों की न्यायाधीशों/अपर न्यायाधीशों के रूप में नियुक्ति",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356150",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T05:57:11.153167+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ac499be58c39fed51e43",
-      "title": "वाइस एडमिरल राहुल विलास गोखले ने कार्मिक सेवाओं के नियंत्रक के रूप में कार्यभार ग्रहण किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356192",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T05:57:11.153159+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b3766ff1b554bf51c7cc",
-      "title": "27 दिसंबर 2026 को ताप ऊर्जा संयंत्रों में कोयले की रिकॉर्ड प्राप्ति",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356310",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T05:57:11.153151+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "46d3b4a27cd1f48e6c27",
-      "title": "2026 में नमस्ते योजना के विभिन्न घटकों के तहत 91.46 करोड़ रुपये वितरित किए गए",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356183",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-29T05:57:11.153143+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "dcc37e4fb861521abf1f",
-      "title": "डीएफएस सचिव ने सार्वजनिक क्षेत्र के बैंकों के प्रदर्शन और तैयारियों की समीक्षा की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356312",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T05:57:11.153135+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "94248b52917f95c3655e",
-      "title": "केन्द्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने केन्द्रीय जल शक्ति मंत्री श्री सी. आर. पाटिल की उपस्थिति में ओडिशा और छत्तीसगढ़ के बीच महानदी जल बंटवारे पर बैठक की अध्यक्षता की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356173",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T05:57:11.153126+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "461e71a130630e1540a4",
-      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी की अध्यक्षता में प्रधानमंत्री की आर्थिक सलाहकार परिषद (ईएसी-पीएम) की बैठक",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356301",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T05:57:11.153114+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "61291faa8a63557e400a",
-      "title": "भारत की राष्ट्रपति 29 दिसंबर से 2 जनवरी तक उत्तराखंड और ओड़िशा का दौरा करेंगी",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356291",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T05:57:11.153080+00:00",
       "kind": "automatic"
     },
     {
@@ -2449,56 +2499,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-23T14:08:17.016299+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "964bed7bf6cbbae8983b",
-      "title": "डीआरआई ने कोलकाता हवाईअड्डे पर अंतर्राष्ट्रीय तस्करी गिरोह का भंडाफोड़ किया; 3 किलोग्राम सोना, 110 आईफोन, 40 ड्रोन और अन्य सामान जब्त किया, जिनकी कीमत करीब 6 करोड़ रुपए है; चार लोगों को गिरफ्तार किया गया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354058",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T14:08:17.016293+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "a8950e3678e3119f8415",
-      "title": "सहारा रिफंड पोर्टल",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353912",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T14:08:17.016286+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "eeea1c1f764433b6159f",
-      "title": "श्रमजीवी पत्रकार: सेवा शर्तें और अन्य मामले ओएसएच संहिता, 2020 द्वारा शासित",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354006",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T13:07:22.948639+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "e9c91cb28cc1dbb04d58",
-      "title": "पीएम जनमन और धरती आबा जनजातीय ग्राम उत्कर्ष अभियान (DAJGUA): वर्षांत समीक्षा 2026",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354020",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T13:07:22.948626+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "7767b4290a2d7dc3e388",
-      "title": "फर्जी ख़बरों, ग़लत सूचनाओं और ग़ैर-क़ानूनी सामग्री पर अंकुश लगाने के नियामक सुरक्षा उपायों के बारे में सरकार ने संसद को सूचित किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354013",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T13:07:22.948613+00:00",
       "kind": "automatic"
     }
   ],
