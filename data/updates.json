@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-29T11:53:37.379734+00:00",
+  "updatedAt": "2026-12-29T13:06:01.284177+00:00",
   "items": [
+    {
+      "id": "6805c01d020f72271f96",
+      "title": "आपदा प्रबंधन प्रकोष्ठ",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356610",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T13:05:59.260618+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "f4a8e290530aad62c774",
+      "title": "जनगणना की स्थिति",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356606",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T13:05:59.260611+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "d382b570d0d46b885da7",
+      "title": "मेफेड्रोन का अवैध विनिर्माण",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356611",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T13:05:59.260604+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "1f3758f4af6cbf6e8b03",
+      "title": "मेघालय सीमा पर बाड़बंदी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356609",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T13:05:59.260596+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "0371e17cfd959a2b0401",
+      "title": "नागरिक सुरक्षा मास्टर प्रशिक्षक",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356607",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T13:05:59.260590+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "c96111c6c71a76e70f82",
+      "title": "पंचायतों के राजस्व में वृद्धि",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356459",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T13:05:59.260582+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "2aa0bdde7410d8bb962e",
+      "title": "लघु और गैर-प्रमुख बंदरगाहों का आधुनिकीकरण",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356602",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T13:05:59.260575+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "a0346fa6744c8a85f699",
+      "title": "क्रूज पर्यटन अवसंरचना और तटीय यात्री नौका सेवाएं",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356604",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T13:05:59.260567+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "c33558ec783d21274609",
+      "title": "‘एक राष्ट्र, एक पत्तन’ प्रक्रिया सुधारों का कार्यान्वयन",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356605",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T13:05:59.260559+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "ef6b94369570b1501756",
+      "title": "स्वामित्व योजना",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356511",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-29T13:05:59.260551+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "9225ec2c028390600258",
+      "title": "सहकारी आवास समितियां",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356549",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T13:05:59.260544+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "d334d758d72df8beabf2",
+      "title": "मराठवाड़ा में प्राथमिक कृषि ऋण समितियों की कार्यप्रणाली",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356551",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T13:05:59.260536+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "d87fed1be029f7c1ff88",
+      "title": "कार्बी आंगलोंग और दीमा हसाओ में सहकारी समितियों का सुदृढ़ीकरण",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356555",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T13:05:59.260528+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b54c4dcd1dbfed02a36e",
+      "title": "खादर क्षेत्र में सहकारी बैंक की शाखाएँ",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356559",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T13:05:59.260519+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "3cc6b37cfc704baa4d31",
+      "title": "सरकार ने 7,280 करोड़ रुपये की योजना के अंतर्गत 5,400 मीट्रिक टन प्रति वर्ष की क्षमता के लिए 5 चयनित लाभार्थियों के बल पर दुर्लभ मृदा स्थायी चुंबकों (आरईपीएम) के घरेलू विनिर्माण को सुदृढ़ किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356628",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-29T13:05:59.260511+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "6ae314b0035a1f735462",
+      "title": "सहकारी संस्थाओं में दीर्घकालिक ऋण संरचना का सुदृढ़ीकरण",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356564",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T13:05:59.260499+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "9ac10d2bcc3e1ca5687d",
+      "title": "असम में सहकारी समितियों को सहायता",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356567",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T13:05:59.260490+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "bd3ea649cc395deede04",
+      "title": "सहकारी बैंकों में आधार सक्षम भुगतान प्रणाली",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356573",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T13:05:59.260479+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "e4a607f061d8071aff2f",
+      "title": "राजस्थान में प्राथमिक कृषि ऋण समितियों की उपलब्धि",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356575",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T13:05:59.260468+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "d3ce4ab2c67dd17d4eaf",
+      "title": "भारत की राष्‍ट्रपति ने देहरादून में राष्‍ट्रपति उद्यान का उद्घाटन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356597",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T13:05:59.260438+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "4a4beddf736f9bfa5d1b",
       "title": "कृषि पृष्ठभूमि से वित्तीय आत्मनिर्भरता तक",
@@ -179,26 +379,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-29T11:53:35.055598+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "c96111c6c71a76e70f82",
-      "title": "पंचायतों के राजस्व में वृद्धि",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356459",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T11:53:35.055579+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ef6b94369570b1501756",
-      "title": "स्वामित्व योजना",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356511",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-29T11:53:35.055544+00:00",
       "kind": "automatic"
     },
     {
@@ -2319,186 +2499,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-24T09:57:30.070441+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "c8d950b32b05ff15449f",
-      "title": "एमएसएमई के लिए ऋण सुविधा और वित्तीय सहायता",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354548",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T09:57:30.070435+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "f91f2e11a0c5887f6549",
-      "title": "केंद्रीय मंत्री श्री शिवराज सिंह चौहान 25 दिसंबर को तेलंगाना प्रवास पर रहेंगे",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354474",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T09:57:30.070428+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b8a41672f670a80f4e34",
-      "title": "प्रधानमंत्री ने एक लेख साझा किया, जिसमें बताया गया है कि वैश्विक बाजारों के साथ भारत का बढ़ता एकीकरण विनिर्माताओं, निर्यातकों और कारोबारियों के लिए नए अवसर खोल रहा है",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354576",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T09:57:30.070421+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b3d8872daec0798b12b3",
-      "title": "यात्रियों के लिए त्वरित आप्रवासन",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354307",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T08:23:27.533421+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "9c69bca9851b0c8afc6e",
-      "title": "जनगणना 2027 में दिव्यांगता की गणना",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354308",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T08:23:27.533410+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "7fb2dd773500ffb77b03",
-      "title": "लद्दाख की कृषि, बागवानी और ग्रामीण विकास को नई गति देने के लिए केंद्र सरकार मिशन मोड में करेगी काम: शिवराज सिंह चौहान",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354068",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T08:23:27.533397+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "0d3fdee212cae88df609",
-      "title": "सामाजिक न्याय और अधिकारिता मंत्रालय ने पोस्ट-मैट्रिक छात्रवृत्ति योजना के माध्यम से अनुसूचित जाति के विद्यार्थियों के शैक्षिक सशक्तीकरण को और मजबूत किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354205",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-24T08:23:27.533386+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "939b924228fce947959b",
-      "title": "व्यापक कल्याणकारी योजनाओं के माध्यम से अनुसूचित जातियों और अन्य पिछड़े वर्गों के शैक्षिक एवं आर्थिक सशक्तिकरण को मजबूती",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354208",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-24T08:23:27.533375+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "7922f6e1f103114ba61f",
-      "title": "वाइस एडमिरल अनिल जग्गी ने पश्चिमी नौसेना कमान के चीफ ऑफ स्टाफ के रूप में पदभार संभाला",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354196",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T08:23:27.533364+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "87062fbc427141ebde37",
-      "title": "सामाजिक न्याय और अधिकारिता मंत्रालय(एमओएसजेई) ने अन्य पिछड़ा वर्ग के कल्याण और सामाजिक-आर्थिक सशक्तीकरण के प्रति अपनी प्रतिबद्धता दोहराई",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354247",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T08:23:27.533353+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "0fe2826f41e7c3380930",
-      "title": "एमओएसजेई वेंचर कैपिटल फंड के माध्यम से अनुसूचित जातियों में उद्यमिता व आर्थिक सशक्तिकरण को कर रहा मजबूत",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354303",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T08:23:27.533340+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "5cea304f248479018b3b",
-      "title": "राष्ट्रीय मानवाधिकार आयोग-एनएचआरसी, ने पश्चिम बंगाल के बर्धमान जिले में एक खदान में 42 कोयला खदान श्रमिकों की मौत के परिणामस्वरूप ईसीएल और डीजीएमएस द्वारा लापरवाही के आरोपों की शिकायत पर संज्ञान लिया है",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354314",
-      "source": "PIB Hindi",
-      "category": "results",
-      "publishedAt": "2026-12-24T08:23:27.533316+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "6778db2b8bfceae5610f",
-      "title": "नीति आयोग ने भारत में अनुसंधान के व्यावहारिक उपयोग और नवाचार व्यवस्था को मजबूत करने के लिए संस्थागत अनुसंधान रूपांतरण स्कोर (आईआरटीएस) रिपोर्ट जारी की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354353",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T07:15:24.008427+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "e2cf632cfc11f845150f",
-      "title": "राष्ट्रीय मादक पदार्थ नियंत्रण दृष्टि दस्तावेज",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354348",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T07:15:24.008418+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "28bfb346bbf961d0cf75",
-      "title": "आपदा प्रबंधन (संशोधन) अधिनियम, 2025 का कार्यान्वयन",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354260",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T07:15:24.008410+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "beb748a03a811087598d",
-      "title": "महिलाओं के खिलाफ साइबर अपराध और ऑनलाइन उत्पीड़न की रोकथाम",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354345",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T07:15:24.008402+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "d410c9e41c306593de0e",
-      "title": "धोखाधड़ी वाले डिजिटल ऋण देने वाले एप्लिकेशन से संबंधित साइबर अपराध की शिकायतें",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354352",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T05:57:19.409552+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "10eed814d5bba76c8ca8",
-      "title": "बीएनएस में न्याय-केंद्रित दृष्टिकोण",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354349",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T05:57:19.409544+00:00",
       "kind": "automatic"
     }
   ],
