@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-29T13:06:01.284177+00:00",
+  "updatedAt": "2026-12-29T14:07:39.595491+00:00",
   "items": [
+    {
+      "id": "d87fed1be029f7c1ff88",
+      "title": "कार्बी आंगलोंग और दीमा हसाओ में सहकारी समितियों का सुदृढ़ीकरण",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356555",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T14:07:37.463742+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "bb00279f6a9f7d519017",
+      "title": "सरकार की 18,100 करोड़ रुपये की एसीसी बैटरी भंडारण के लिए पीएलआई योजना से भारत का घरेलू बैटरी विनिर्माण तंत्र सुदृढ़, 1,371 प्रत्यक्ष रोजगार सृजित और 5,491 करोड़ रुपये का निवेश आकर्षित",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356630",
+      "source": "PIB Hindi",
+      "category": "jobs",
+      "publishedAt": "2026-12-29T14:07:37.463730+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b54c4dcd1dbfed02a36e",
+      "title": "खादर क्षेत्र में सहकारी बैंक की शाखाएँ",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356559",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T14:07:37.463722+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "3cc6b37cfc704baa4d31",
+      "title": "सरकार ने 7,280 करोड़ रुपये की योजना के अंतर्गत 5,400 मीट्रिक टन प्रति वर्ष की क्षमता के लिए 5 चयनित लाभार्थियों के बल पर दुर्लभ मृदा स्थायी चुंबकों (आरईपीएम) के घरेलू विनिर्माण को सुदृढ़ किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356628",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-29T14:07:37.463713+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "6ae314b0035a1f735462",
+      "title": "सहकारी संस्थाओं में दीर्घकालिक ऋण संरचना का सुदृढ़ीकरण",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356564",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T14:07:37.463703+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "f1394a1bf2031aed1a67",
+      "title": "पीएलआई-ऑटो और पीएम ई-ड्राइव योजनाओं से तमिलनाडु के इलेक्ट्रिक वाहन और उन्नत ऑटोमोटिव विनिर्माण क्षेत्र को बढ़ावा, 2.71 लाख इलेक्ट्रिक वाहनों को प्रोत्साहन और 498 सार्वजनिक चार्जिंग स्टेशन स्‍वीकृत",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356653",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-29T14:07:37.463693+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "9ac10d2bcc3e1ca5687d",
+      "title": "असम में सहकारी समितियों को सहायता",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356567",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T14:07:37.463683+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "ecd191eff0b72d63ab83",
+      "title": "पीएलआई एसीसी योजना से भारत के घरेलू बैटरी विनिर्माण इकोसिस्टम को बढ़ावा; चार लाभार्थियों को 40 गीगावाट घंटे (जीडब्ल्यूएच) क्षमता आवंटित, स्वदेशी घटक विनिर्माण और आयात पर निर्भरता कम करने पर बल",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356669",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-29T14:07:37.463674+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "bd3ea649cc395deede04",
+      "title": "सहकारी बैंकों में आधार सक्षम भुगतान प्रणाली",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356573",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T14:07:37.463662+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "e4a607f061d8071aff2f",
+      "title": "राजस्थान में प्राथमिक कृषि ऋण समितियों की उपलब्धि",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356575",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T14:07:37.463653+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "4f4509894f404211d6e2",
+      "title": "कपास की कमी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356700",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T14:07:37.463644+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "294c0e90d2160a1e3149",
+      "title": "खाद्य और सार्वजनिक वितरण विभाग ने थोक उपभोक्ताओं के लिए चीनी स्टॉक रखने की सीमा बढ़ाई; आयातित चीनी के लिए दी गई छूट",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356666",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T14:07:37.463635+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "03373bfa7359a6b38450",
+      "title": "खाद उत्पादन में आत्मनिर्भरता को बढ़ावा देने के लिए सरकार ने एनआईपी-2012 एनयूपी-2015 और एनआईपीयू-2026 रुपये की योजनाएं शुरू की हैं: केंद्रीय राज्य मंत्री श्रीमती अनुप्रिया पटेल",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356661",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-29T14:07:37.463625+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "3c51cf88a68fb49d36ad",
+      "title": "आईसीएआर के प्रथम वर्ष के अध्ययनों में नैनो उर्वरकों के साथ पारंपरिक नाइट्रोजन और फॉस्फोरस के उपयोग में कमी की संभावना: श्री जगत प्रकाश नड्डा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356649",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T14:07:37.463613+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "d3ce4ab2c67dd17d4eaf",
+      "title": "भारत की राष्‍ट्रपति ने देहरादून में राष्‍ट्रपति उद्यान का उद्घाटन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356597",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T14:07:37.463603+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "59ffb462e8a8f71317fd",
+      "title": "असम में घटिया उर्वरकों के विरुद्ध सख्त कार्रवाई और मृदा-अनुकूल कृषि पद्धतियों को बढ़ावा: श्रीमती अनुप्रिया पटेल",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356698",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T14:07:37.463592+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "ce3f71ae41d2720b27de",
+      "title": "पिछले तीन खेती के मौसम में ओडिशा में खाद की कोई कमी नहीं रही: श्रीमती अनुप्रिया पटेल",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356690",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T14:07:37.463582+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "4b371e638d8814605b06",
+      "title": "प्रधानमंत्री ने अर्थशास्त्री श्रीमती शमिका रवि की पुस्तक प्राप्त होने पर प्रसन्नता व्यक्त की, विधायी निकायों में महिला आरक्षण के साकार होने के संदर्भ में इसकी प्रासंगिकता बताई",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356644",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T14:07:37.463570+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "7b7bc36b44f8f2e439a8",
+      "title": "बुनकरों, कारीगरों और किसानों की आय में सुधार आर्थिक सशक्तिकरण की कुंजी: श्री गिरिराज सिंह",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356697",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T14:07:37.463545+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "295c0cd69b51b2efd8c3",
+      "title": "लोक सभा अध्यक्ष ने श्री के. आर. मलकानी की स्मृति में स्मारक डाक टिकट जारी किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356695",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T14:07:37.463512+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "6805c01d020f72271f96",
       "title": "आपदा प्रबंधन प्रकोष्ठ",
@@ -119,86 +319,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-29T13:05:59.260536+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "d87fed1be029f7c1ff88",
-      "title": "कार्बी आंगलोंग और दीमा हसाओ में सहकारी समितियों का सुदृढ़ीकरण",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356555",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T13:05:59.260528+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b54c4dcd1dbfed02a36e",
-      "title": "खादर क्षेत्र में सहकारी बैंक की शाखाएँ",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356559",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T13:05:59.260519+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "3cc6b37cfc704baa4d31",
-      "title": "सरकार ने 7,280 करोड़ रुपये की योजना के अंतर्गत 5,400 मीट्रिक टन प्रति वर्ष की क्षमता के लिए 5 चयनित लाभार्थियों के बल पर दुर्लभ मृदा स्थायी चुंबकों (आरईपीएम) के घरेलू विनिर्माण को सुदृढ़ किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356628",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-29T13:05:59.260511+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "6ae314b0035a1f735462",
-      "title": "सहकारी संस्थाओं में दीर्घकालिक ऋण संरचना का सुदृढ़ीकरण",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356564",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T13:05:59.260499+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "9ac10d2bcc3e1ca5687d",
-      "title": "असम में सहकारी समितियों को सहायता",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356567",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T13:05:59.260490+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "bd3ea649cc395deede04",
-      "title": "सहकारी बैंकों में आधार सक्षम भुगतान प्रणाली",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356573",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T13:05:59.260479+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "e4a607f061d8071aff2f",
-      "title": "राजस्थान में प्राथमिक कृषि ऋण समितियों की उपलब्धि",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356575",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T13:05:59.260468+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "d3ce4ab2c67dd17d4eaf",
-      "title": "भारत की राष्‍ट्रपति ने देहरादून में राष्‍ट्रपति उद्यान का उद्घाटन किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356597",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T13:05:59.260438+00:00",
       "kind": "automatic"
     },
     {
@@ -2380,126 +2500,6 @@
       "category": "news",
       "publishedAt": "2026-12-24T10:58:27.867086+00:00",
       "kind": "automatic"
-    },
-    {
-      "id": "829fc3a4b8a0a99df3e7",
-      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी से आज कैप्टन स्मित मच्छार ने भेंट की, श्री मोदी ने कैप्टन स्मित के साहस की प्रशंसा की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354313",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T09:57:30.070546+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "6add4310b0c79e0828d9",
-      "title": "डीपीडीपी अधिनियम, 2023 के तहत बच्चों के व्यक्तिगत डेटा को प्रोसेस करने से पहले माता-पिता की सत्यापन योग्य सहमति लेना अनिवार्य",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354369",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T09:57:30.070540+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "895ab3bbf8badd6f13b7",
-      "title": "भारत ने राष्ट्रीय सुपरकंप्यूटिंग मिशन के तहत 100 पेटाफ्लॉप्स की कंप्यूटिंग क्षमता वाले 43 स्वदेशी सुपरकंप्यूटर स्थापित किए",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354376",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T09:57:30.070532+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "08f31debe1eb0f66c7ce",
-      "title": "विद्युत क्षेत्र को कोयले की आपूर्ति 512 रेक प्रतिदिन तक पहुँचने से ताप विद्युत संयंत्रों में कोयले का भंडार बढ़कर 25.87 मिलियन टन हुआ",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354381",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T09:57:30.070525+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "3d9e6e375f033e57029b",
-      "title": "प्रधानमंत्री ने सामाजिक कल्याण के लिए सत्य, सरलता और धर्मपरायणता की प्रेरणा देने वाला एक संस्कृत सुभाषितम् साझा किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354379",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T09:57:30.070490+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "85299c7b6da3ebe6e0b6",
-      "title": "श्री तोखन साहू ने पांच केंद्रशासित प्रदेशों में प्रमुख शहरी मिशनों की प्रगति की समीक्षा की; योजनाओं का शत-प्रतिशत लाभ सुनिश्चित करने तथा परियोजनाओं को समय पर पूरा करने का आह्वान किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354409",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-24T09:57:30.070483+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "22ea59cfb9d70461bf55",
-      "title": "राष्ट्रीय मानवाधिकार आयोग भारत ने मई 2026 में दिल्ली में आग लगने की घटना में नौ लोगों की मृत्‍यु के मामले में न्‍यायायिक जांच में सामने आई एमसीडी एवं अन्य अधिकारियों की कथित लापरवाही पर स्वतः संज्ञान लिया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354435",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T09:57:30.070476+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "2e340e73cb9109af7e9c",
-      "title": "संकेतक सुधार, पटरियों के नवीनीकरण और निवारक रखरखाव जैसे तकनीकी सुधारों से रेल यात्राएं अधिक सुरक्षित हुईं",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354522",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T09:57:30.070467+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "e61ea91253b5bd547398",
-      "title": "भविष्य निधि न्यासों के लिए आम माफी योजना, 2026 की अवधि छह महीने बढ़ाई गई",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354451",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-24T09:57:30.070461+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "f720df4da493d5333683",
-      "title": "भारत और त्रिनिदाद एवं टोबैगो ने भू-स्थानिक प्रौद्योगिकियों और भूमि प्रशासन के क्षेत्र में तकनीकी सहयोग की संभावनाओं पर विचार-विमर्श किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354490",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T09:57:30.070455+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "85354fc146d1de96832d",
-      "title": "कम ब्याज दर पर ऋण योजना की स्थापना",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354518",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-24T09:57:30.070448+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "4f7d454b308b6f464c2b",
-      "title": "व्यापार प्राप्य राशि बट्टाकरण प्रणाली (टीआरईडीएस)",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354525",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T09:57:30.070441+00:00",
-      "kind": "automatic"
     }
   ],
   "sources": [
@@ -2512,7 +2512,5 @@
       "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1"
     }
   ],
-  "feedErrors": [
-    "PIB English: ParseError: not well-formed (invalid token): line 8, column 766"
-  ]
+  "feedErrors": []
 }
