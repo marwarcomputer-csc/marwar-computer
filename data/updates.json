@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-29T09:59:04.220141+00:00",
+  "updatedAt": "2026-12-29T10:58:39.183972+00:00",
   "items": [
+    {
+      "id": "dca674b7dbb0b7eb2b22",
+      "title": "विकसित भारत युवा संवाद - नारी शक्ति संस्करण उत्तर प्रदेश के सभी 75 जिलों में संपन्न हुआ",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356317",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T10:58:37.670509+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "461e71a130630e1540a4",
+      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी की अध्यक्षता में प्रधानमंत्री की आर्थिक सलाहकार परिषद (ईएसी-पीएम) की बैठक",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356301",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T10:58:37.670497+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "61291faa8a63557e400a",
+      "title": "भारत की राष्ट्रपति 29 दिसंबर से 2 जनवरी तक उत्तराखंड और ओड़िशा का दौरा करेंगी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356291",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T10:58:37.670484+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "ec68fc52a7f5d0b865fa",
+      "title": "एनटीएच जयपुर में नई पेंट परीक्षण प्रयोगशाला स्थापित, पश्चिमी और उत्तरी भारत में एमएसएमई निर्माताओं को गुणवत्ता संबंधी आश्वासन में वृद्धि और सहायता प्रदान करेगी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356363",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T10:58:37.670464+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "e5b51568c3aea97f8275",
+      "title": "डिजिटल गिरफ्तारी की ठगी से वरिष्ठ नागरिकों की सुरक्षा के लिए ऑनलाइन प्लेटफॉर्म सुरक्षा उपायों को मजबूत करना जरूरी : श्री अश्विनी वैष्णव",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356372",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T10:58:37.670419+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b68c253f73a7309b3978",
+      "title": "सुरक्षित डिजिटल परिवेश में नागरिकों की निजता और स्वतंत्रता का भी सम्मान होना चाहिए : श्री अश्विनी वैष्णव",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356381",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T10:58:37.670407+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "f0f01c3282267af322dc",
+      "title": "ऑनलाइन प्लेटफॉर्म के दायित्व समाज पर उनके प्रभाव के अनुरूप होने चाहिए : श्री अश्विनी वैष्णव",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356382",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T10:58:37.670395+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "02fef70ff353c494e686",
+      "title": "प्रधानमंत्री ने संस्कृत सुभाषितम् साझा किया जिसमें सत्य को सबसे बड़ी शक्ति और समाज का आधार बताया गया है",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356365",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T10:58:37.670384+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "4a4beddf736f9bfa5d1b",
+      "title": "कृषि पृष्ठभूमि से वित्तीय आत्मनिर्भरता तक",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356394",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T10:58:37.670373+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "6fc837f0e17d591a02cf",
+      "title": "सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय ने एनएचआईएस व्लॉग/रील मेकिंग प्रतियोगिता के विजेताओं की घोषणा की, 30 प्रतिभागियों को नकद पुरस्कार मिलेंगे",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356386",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T10:58:37.670363+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "1b58599ecb01d883c4a2",
+      "title": "टीआरईडीएस प्राप्यों के प्रतिभूतिकरण संबंधी केंद्रीय बजट 2026–27 की घोषणा पहली एसेट-बैक्ड सिक्योरिटीज (एबीएस) लेनदेन के साथ लागू",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356454",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T10:58:37.670351+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "e59797291ee09f0b3a08",
+      "title": "प्रधानमंत्री ने प्रणव वी. को फिडे विश्व रैपिड शतरंज खिताब जीतने पर बधाई दी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356438",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T10:58:37.670338+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "06b16f5103f16c58b49b",
+      "title": "तमिलनाडु में पिछले तीन वर्षों में पीएम-अजय और पीएम-यशस्वी योजनाओं के तहत 1,305 करोड़ रुपये से अधिक राशि जारी/आवंटित",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356474",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-29T10:58:37.670326+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "4461c3c4091cea7fcfdf",
+      "title": "वर्ष 2025-26 में भारत का इलेक्ट्रॉनिक्स निर्यात बढ़कर 4.24 लाख करोड़ रुपये हुआ",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356436",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T10:58:37.670314+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "3c1ab0a874a9ccc418ef",
+      "title": "टेली-मानस पर नवीनतम विवरण",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356479",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T10:58:37.670302+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "d1d4cdea5a324e8b4d25",
+      "title": "समग्र शिशु बाल स्वास्थ्य कार्यक्रम (एसएसबीएसके) पर नवीनतम विवरण",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356478",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T10:58:37.670290+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "fe7e8b1079a244efc1ef",
+      "title": "राष्ट्रीय कुष्ठ उन्मूलन कार्यक्रम पर नवीनतम विवरण",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356475",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T10:58:37.670277+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "4b08ab9d28435c54f35f",
+      "title": "आयुष्मान वय वंदना योजना का नवीनतम विवरण",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356477",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-29T10:58:37.670264+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "0079ae585b48b4d1bdaf",
+      "title": "टीडीबी-डीएसटी ने नोएडा की मेसर्स इन्क्रेडिबल डिवाइसेज़ प्राइवेट लिमिटेड को उन्नत स्वास्थ्य सेवा उपकरण पुनर्संसाधन हेतु स्वदेशी मेगासोनिक वॉशर के व्यावसायीकरण के लिए टीडीबी की कोर निधि के जरिए सहायता प्रदान की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356472",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T10:58:37.670247+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "c96111c6c71a76e70f82",
+      "title": "पंचायतों के राजस्व में वृद्धि",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356459",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-29T10:58:37.670202+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "b685c70e52d9866b4478",
       "title": "उच्च न्यायालयों में अधिवक्ताओं/न्यायिक अधिकारियों की न्यायाधीशों/अपर न्यायाधीशों के रूप में नियुक्ति",
@@ -79,126 +279,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-29T09:59:03.042065+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "dca674b7dbb0b7eb2b22",
-      "title": "विकसित भारत युवा संवाद - नारी शक्ति संस्करण उत्तर प्रदेश के सभी 75 जिलों में संपन्न हुआ",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356317",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T09:59:03.042057+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "461e71a130630e1540a4",
-      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी की अध्यक्षता में प्रधानमंत्री की आर्थिक सलाहकार परिषद (ईएसी-पीएम) की बैठक",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356301",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T09:59:03.042050+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "61291faa8a63557e400a",
-      "title": "भारत की राष्ट्रपति 29 दिसंबर से 2 जनवरी तक उत्तराखंड और ओड़िशा का दौरा करेंगी",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356291",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T09:59:03.042043+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ec68fc52a7f5d0b865fa",
-      "title": "एनटीएच जयपुर में नई पेंट परीक्षण प्रयोगशाला स्थापित, पश्चिमी और उत्तरी भारत में एमएसएमई निर्माताओं को गुणवत्ता संबंधी आश्वासन में वृद्धि और सहायता प्रदान करेगी",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356363",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T09:59:03.042036+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "e5b51568c3aea97f8275",
-      "title": "डिजिटल गिरफ्तारी की ठगी से वरिष्ठ नागरिकों की सुरक्षा के लिए ऑनलाइन प्लेटफॉर्म सुरक्षा उपायों को मजबूत करना जरूरी : श्री अश्विनी वैष्णव",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356372",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T09:59:03.042027+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b68c253f73a7309b3978",
-      "title": "सुरक्षित डिजिटल परिवेश में नागरिकों की निजता और स्वतंत्रता का भी सम्मान होना चाहिए : श्री अश्विनी वैष्णव",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356381",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T09:59:03.042018+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "f0f01c3282267af322dc",
-      "title": "ऑनलाइन प्लेटफॉर्म के दायित्व समाज पर उनके प्रभाव के अनुरूप होने चाहिए : श्री अश्विनी वैष्णव",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356382",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T09:59:03.042010+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "02fef70ff353c494e686",
-      "title": "प्रधानमंत्री ने संस्कृत सुभाषितम् साझा किया जिसमें सत्य को सबसे बड़ी शक्ति और समाज का आधार बताया गया है",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356365",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T09:59:03.041999+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "4a4beddf736f9bfa5d1b",
-      "title": "कृषि पृष्ठभूमि से वित्तीय आत्मनिर्भरता तक",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356394",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T09:59:03.041967+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "6fc837f0e17d591a02cf",
-      "title": "सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय ने एनएचआईएस व्लॉग/रील मेकिंग प्रतियोगिता के विजेताओं की घोषणा की, 30 प्रतिभागियों को नकद पुरस्कार मिलेंगे",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356386",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T09:59:03.041958+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "e59797291ee09f0b3a08",
-      "title": "प्रधानमंत्री ने प्रणव वी. को फिडे विश्व रैपिड शतरंज खिताब जीतने पर बधाई दी",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356438",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T09:59:03.041947+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "4461c3c4091cea7fcfdf",
-      "title": "वर्ष 2025-26 में भारत का इलेक्ट्रॉनिक्स निर्यात बढ़कर 4.24 लाख करोड़ रुपये हुआ",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356436",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T09:59:03.041914+00:00",
       "kind": "automatic"
     },
     {
@@ -2419,86 +2499,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-24T03:58:05.643506+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "9644408cce64182c2e1a",
-      "title": "एआई भाषा प्लेटफॉर्म के माध्यम से भारतीय भाषाओं को प्रोत्साहन",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354108",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-24T02:58:13.750428+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "f3e1d627248a3713f53d",
-      "title": "रखरखाव कमान, कमांडरों का सम्मेलन",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354113",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T15:55:52.114408+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "3c7b9d509f1250370273",
-      "title": "बहुराज्यीय सहकारी समितियों में विनियामक अनुपालन और वित्तीय रक्षोपाय",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353927",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T15:55:52.114402+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "4a641fe185662e0790a8",
-      "title": "वन नेशन वन सब्सक्रिप्शन",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354202",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T15:55:52.114395+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "968f20cd54f595ceeb61",
-      "title": "उच्च शिक्षा संस्थानों द्वारा अनुसंधान और विकास (आरएंडडी) के क्षेत्र में की गई प्रगति",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354215",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T15:55:52.114389+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "378d6ce5cf98c67f34ac",
-      "title": "दक्षता-आधारित शिक्षा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354176",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T15:55:52.114382+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "cc382901ce4f7efa758f",
-      "title": "एनसीडीसी का 25 वर्षीय रोडमैप",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353918",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T15:00:25.162630+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "0b6be9def9ff39eb5737",
-      "title": "पंजाब की सहकारी समितियों द्वारा सृजित अनाज भंडारण क्षमता",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353921",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-23T15:00:25.162624+00:00",
       "kind": "automatic"
     }
   ],
