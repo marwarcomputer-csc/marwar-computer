@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026-12-31T07:19:59.502511+00:00",
+  "updatedAt": "2026-12-31T08:57:02.842508+00:00",
   "items": [
+    {
+      "id": "319f74c52bb5f219d0c9",
+      "title": "संसदीय प्रश्न : राष्ट्रीय साधन-सह-योग्यता छात्रवृत्ति के अंतर्गत निधियों का उपयोग",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357464",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-31T08:57:00.962327+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "00ea0a2e87a8616dcb70",
+      "title": "संसद प्रश्न: छात्रों के लिए छात्रवृत्ति",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357429",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-31T08:57:00.962319+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "15f5db089090808c30ba",
+      "title": "संसदीय प्रश्न: शिक्षा में लैंगिक अंतर",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357401",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-31T08:57:00.962312+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "92195b16dcc8cb486678",
+      "title": "चेन्नई में डीआरआई ने अवैध रूप से दूसरे कार्य के लिए भेजे जा रहे 146,000 किलोग्राम सब्सिडी वाले यूरिया को जब्त किया; श्रीलंका में अवैध निर्यात की कोशिश नाकाम",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357461",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-31T08:57:00.962304+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "42eb7f7cb3fc0c9a810d",
+      "title": "केन्द्रीय मंत्री डॉ. वीरेंद्र कुमार 1 जनवरी, 2027 को पंजाब के लुधियाना में नमस्ते (NAMASTE) योजना के तहत पीपीई किट, आयुष्मान कार्ड और व्यावसायिक सुरक्षा प्रशिक्षण प्रमाणपत्र वितरित करेंगे",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357519",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-31T08:57:00.962296+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "580937e1ebf8aef8f5ac",
+      "title": "भारत सरकार और एडीबी ने पुडुचेरी में शहरी सेवा अदायगी को बेहतर बनाने के लिए 139.55 मिलियन डॉलर के ऋण समझौते पर हस्ताक्षर किए",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357439",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-31T08:57:00.962286+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "ca50e634fba81cb50563",
+      "title": "डाक विभाग - वर्षांत समीक्षा 2026",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357419",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-31T08:57:00.962278+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "8788e99248ae22826ae8",
+      "title": "वर्षांत समीक्षा 2026: पंचायती राज मंत्रालय",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357526",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-31T08:57:00.962270+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "5b71b0eea136da1c6ac3",
+      "title": "एनबीए (एनबीए) ने अभिगम और लाभ-साझाकरण प्रणाली के तहत 6 करोड़ रुपये वितरित किए; संचयी वितरण 250.08 करोड़ रुपये तक पहुँचा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357440",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-31T08:57:00.962262+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "790e6a757fa6a358af59",
+      "title": "पिछले तीन वित्त वर्षों के दौरान एससी छात्रों और अन्य छात्रों के लिए मैट्रिक-पूर्व और मैट्रिक-बाद छात्रवृत्ति योजनाओं के तहत 18,694 करोड़ रुपये से अधिक की राशि जारी की गई",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357518",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-31T08:57:00.962254+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "78da964252a24dab486d",
+      "title": "पुडुचेरी में भीख मांगने वाले लोगों के पुनर्वास के लिए स्माइल-भिक्षावृत्ति उप-योजना के तहत 90.65 लाख रुपए मंजूर और जारी किए गए",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357471",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2026-12-31T08:57:00.962245+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "8799a0be2e35acf59375",
+      "title": "भारतीय वायुसेना ने कश्मीर और लद्दाख में मानवीय सहायता एवं आपदा राहत अभियान तेज किए, 195 नागरिकों को बचाया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357521",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-31T08:57:00.962236+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "aec84b64ba2b20144532",
+      "title": "भारतीय सेना ने द्रास के मीनामार्ग में हिमस्खलन बचाव और राहत अभियान तेज किए",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357522",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-31T08:57:00.962228+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "2c3b2ac47142e9274b5b",
+      "title": "सीसीआई ने एसटीपीएल ट्रेडिंग एंड सर्विसेज प्राइवेट लिमिटेड, होम क्रेडिट इंडिया फाइनेंस प्राइवेट लिमिटेड, टीवीएस हाउसिंग फाइनेंस प्राइवेट लिमिटेड और टीवीएस क्रेडिट सर्विसेज लिमिटेड के प्रस्तावित विलय को मंजूरी दे दी है",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357520",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-31T08:57:00.962219+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "6a50bcc02ee67ede2610",
+      "title": "सीसीआई ने एएसके इन्वेस्टमेंट मैनेजर्स लिमिटेड द्वारा सेजवन इन्वेस्टमेंट मैनेजर्स एलएलपी में कुछ हिस्सेदारी के अधिग्रहण और श्री समित वर्तक द्वारा एएसके आईएम में कुछ हिस्सेदारी के अधिग्रहण को मंजूरी दे दी है",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357525",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-31T08:57:00.962209+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "f9b140f453ca444a4521",
+      "title": "सीसीआई ने एपीआई होल्डिंग्स लिमिटेड द्वारा अकना मेडिकल प्राइवेट लिमिटेड में लाइटरॉक ग्रोथ फंड I एसए, एसआईसीएवी-आरएआईएफ की हिस्सेदारी के प्रस्तावित अधिग्रहण और इससे जुड़े लेन-देन को मंजूरी दे दी है",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357523",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-31T08:57:00.962199+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "66190338bd49cad48c74",
+      "title": "वर्ष 2029 तक नशा मुक्त भारत के लक्ष्य को लेकर केंद्रीय स्वास्थ्य मंत्री श्री जे.पी. नड्डा के निरंतर प्रयास : स्वास्थ्य मंत्रालय ने राज्यों/केंद्र शासित प्रदेशों को औषधि नियामक प्रवर्तन तंत्र मजबूत करने का निर्देश दिया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357576",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-31T08:57:00.962188+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "2ae90cae56b78eb618f6",
+      "title": "ऑनलाइन सुरक्षा के मूलभूत सिद्धांतों में से एक है स्व-नियमन: श्री अश्विनी वैष्णव",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357596",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-31T08:57:00.962176+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "20f129dc2426c5c74be8",
+      "title": "केंद्रीय मंत्री श्री अश्विनी वैष्णव ने साइबर स्टॉकिंग और ऑनलाइन उत्पीड़न के विरुद्ध सुरक्षा उपायों को सुदृढ़ करने का आह्वान किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357597",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-31T08:57:00.962163+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b2a0ff75baf22cbe3dfb",
+      "title": "सीएसआईआर-सीआरआरआई द्वारा उन्नत नेटवर्क सर्वेक्षण वाहन के माध्यम से दिल्ली में सड़कों की विस्तृत सूची तैयार करने और फुटपाथ की स्थिति का सर्वेक्षण जारी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357611",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2026-12-31T08:57:00.962132+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "fcf5eb0f5af3722ad8b9",
       "title": "संसदीय प्रश्न: शिक्षा का अधिकार अधिनियम, 2009 के अंतर्गत प्रवेश",
@@ -39,166 +239,6 @@
       "source": "PIB Hindi",
       "category": "schemes",
       "publishedAt": "2026-12-31T05:59:15.186854+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "319f74c52bb5f219d0c9",
-      "title": "संसदीय प्रश्न : राष्ट्रीय साधन-सह-योग्यता छात्रवृत्ति के अंतर्गत निधियों का उपयोग",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357464",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-31T05:59:15.186846+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "00ea0a2e87a8616dcb70",
-      "title": "संसद प्रश्न: छात्रों के लिए छात्रवृत्ति",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357429",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-31T05:59:15.186838+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "15f5db089090808c30ba",
-      "title": "संसदीय प्रश्न: शिक्षा में लैंगिक अंतर",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357401",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-31T05:59:15.186831+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "92195b16dcc8cb486678",
-      "title": "चेन्नई में डीआरआई ने अवैध रूप से दूसरे कार्य के लिए भेजे जा रहे 146,000 किलोग्राम सब्सिडी वाले यूरिया को जब्त किया; श्रीलंका में अवैध निर्यात की कोशिश नाकाम",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357461",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-31T05:59:15.186823+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "42eb7f7cb3fc0c9a810d",
-      "title": "केन्द्रीय मंत्री डॉ. वीरेंद्र कुमार 1 जनवरी, 2027 को पंजाब के लुधियाना में नमस्ते (NAMASTE) योजना के तहत पीपीई किट, आयुष्मान कार्ड और व्यावसायिक सुरक्षा प्रशिक्षण प्रमाणपत्र वितरित करेंगे",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357519",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-31T05:59:15.186814+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "580937e1ebf8aef8f5ac",
-      "title": "भारत सरकार और एडीबी ने पुडुचेरी में शहरी सेवा अदायगी को बेहतर बनाने के लिए 139.55 मिलियन डॉलर के ऋण समझौते पर हस्ताक्षर किए",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357439",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-31T05:59:15.186805+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ca50e634fba81cb50563",
-      "title": "डाक विभाग - वर्षांत समीक्षा 2026",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357419",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-31T05:59:15.186796+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "8788e99248ae22826ae8",
-      "title": "वर्षांत समीक्षा 2026: पंचायती राज मंत्रालय",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357526",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-31T05:59:15.186788+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "5b71b0eea136da1c6ac3",
-      "title": "एनबीए (एनबीए) ने अभिगम और लाभ-साझाकरण प्रणाली के तहत 6 करोड़ रुपये वितरित किए; संचयी वितरण 250.08 करोड़ रुपये तक पहुँचा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357440",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-31T05:59:15.186780+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "790e6a757fa6a358af59",
-      "title": "पिछले तीन वित्त वर्षों के दौरान एससी छात्रों और अन्य छात्रों के लिए मैट्रिक-पूर्व और मैट्रिक-बाद छात्रवृत्ति योजनाओं के तहत 18,694 करोड़ रुपये से अधिक की राशि जारी की गई",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357518",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-31T05:59:15.186770+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "78da964252a24dab486d",
-      "title": "पुडुचेरी में भीख मांगने वाले लोगों के पुनर्वास के लिए स्माइल-भिक्षावृत्ति उप-योजना के तहत 90.65 लाख रुपए मंजूर और जारी किए गए",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357471",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2026-12-31T05:59:15.186760+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "8799a0be2e35acf59375",
-      "title": "भारतीय वायुसेना ने कश्मीर और लद्दाख में मानवीय सहायता एवं आपदा राहत अभियान तेज किए, 195 नागरिकों को बचाया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357521",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-31T05:59:15.186750+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "aec84b64ba2b20144532",
-      "title": "भारतीय सेना ने द्रास के मीनामार्ग में हिमस्खलन बचाव और राहत अभियान तेज किए",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357522",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-31T05:59:15.186740+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "2c3b2ac47142e9274b5b",
-      "title": "सीसीआई ने एसटीपीएल ट्रेडिंग एंड सर्विसेज प्राइवेट लिमिटेड, होम क्रेडिट इंडिया फाइनेंस प्राइवेट लिमिटेड, टीवीएस हाउसिंग फाइनेंस प्राइवेट लिमिटेड और टीवीएस क्रेडिट सर्विसेज लिमिटेड के प्रस्तावित विलय को मंजूरी दे दी है",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357520",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-31T05:59:15.186729+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "6a50bcc02ee67ede2610",
-      "title": "सीसीआई ने एएसके इन्वेस्टमेंट मैनेजर्स लिमिटेड द्वारा सेजवन इन्वेस्टमेंट मैनेजर्स एलएलपी में कुछ हिस्सेदारी के अधिग्रहण और श्री समित वर्तक द्वारा एएसके आईएम में कुछ हिस्सेदारी के अधिग्रहण को मंजूरी दे दी है",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357525",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-31T05:59:15.186716+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "f9b140f453ca444a4521",
-      "title": "सीसीआई ने एपीआई होल्डिंग्स लिमिटेड द्वारा अकना मेडिकल प्राइवेट लिमिटेड में लाइटरॉक ग्रोथ फंड I एसए, एसआईसीएवी-आरएआईएफ की हिस्सेदारी के प्रस्तावित अधिग्रहण और इससे जुड़े लेन-देन को मंजूरी दे दी है",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357523",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-31T05:59:15.186681+00:00",
       "kind": "automatic"
     },
     {
@@ -2460,46 +2500,6 @@
       "category": "news",
       "publishedAt": "2026-12-27T04:57:22.464366+00:00",
       "kind": "automatic"
-    },
-    {
-      "id": "5a4f880262c1140ac38c",
-      "title": "वाल्वों और नलों के लिए डायनामिक हाइड्रोस्टैटिक दबाव परीक्षण सुविधा का एनटीएच, चेन्नई में उद्घाटन",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355450",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-27T04:57:22.464356+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "972f9cd3e5e03f509ca8",
-      "title": "प्रधानमंत्री ने वीर बाल दिवस पर वीर साहिबजादों और माता गुजरी जी को श्रद्धांजलि अर्पित की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355434",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-27T03:57:10.491994+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "04f518aaaf4cca9dfd38",
-      "title": "पूर्वोत्तर क्षेत्र विकास मंत्रालय ने पूर्वोत्तर राज्यों के मुख्य सचिवों के साथ विचार-मंथन सत्र आयोजित किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355435",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-26T15:42:01.341068+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "d81add72da6668df4b6e",
-      "title": "पूंजीगत वस्तुएं: भारत की औद्योगिक प्रगति की शक्ति",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355431",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-26T15:42:01.341060+00:00",
-      "kind": "automatic"
     }
   ],
   "sources": [
@@ -2512,7 +2512,5 @@
       "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1"
     }
   ],
-  "feedErrors": [
-    "PIB Hindi: ParseError: not well-formed (invalid token): line 8, column 766"
-  ]
+  "feedErrors": []
 }
