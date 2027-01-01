@@ -1,16 +1,6 @@
 {
-  "updatedAt": "2027-01-01T05:07:28.185933+00:00",
+  "updatedAt": "2027-01-01T06:03:16.896782+00:00",
   "items": [
-    {
-      "id": "38f07c2ff526df9a5335",
-      "title": "वर्षांत समीक्षा 2026",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357999",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T05:07:26.573944+00:00",
-      "kind": "automatic"
-    },
     {
       "id": "8378a0d09f879f9fdfb9",
       "title": "नवंबर 2026 (वित्त वर्ष 2026-27) तक भारत सरकार के खातों की मासिक समीक्षा",
@@ -18,7 +8,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357832",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2027-01-01T05:07:26.573937+00:00",
+      "publishedAt": "2027-01-01T06:03:15.549584+00:00",
       "kind": "automatic"
     },
     {
@@ -28,7 +18,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357723",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2027-01-01T05:07:26.573929+00:00",
+      "publishedAt": "2027-01-01T06:03:15.549574+00:00",
       "kind": "automatic"
     },
     {
@@ -38,7 +28,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357837",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2027-01-01T05:07:26.573921+00:00",
+      "publishedAt": "2027-01-01T06:03:15.549562+00:00",
       "kind": "automatic"
     },
     {
@@ -48,7 +38,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357830",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2027-01-01T05:07:26.573913+00:00",
+      "publishedAt": "2027-01-01T06:03:15.549552+00:00",
       "kind": "automatic"
     },
     {
@@ -58,7 +48,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357825",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2027-01-01T05:07:26.573905+00:00",
+      "publishedAt": "2027-01-01T06:03:15.549541+00:00",
       "kind": "automatic"
     },
     {
@@ -68,7 +58,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357834",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2027-01-01T05:07:26.573896+00:00",
+      "publishedAt": "2027-01-01T06:03:15.549529+00:00",
       "kind": "automatic"
     },
     {
@@ -78,7 +68,17 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357812",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2027-01-01T05:07:26.573887+00:00",
+      "publishedAt": "2027-01-01T06:03:15.549518+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "f7d0bf2a76a30bf18704",
+      "title": "एनएचआरसी, भारत ने बठिंडा जेल, पंजाब में 32 किसानों को 11 दिनों तक अदालत में पेश किए बिना निवारक हिरासत में रखे जाने की कथित घटना का स्वतः संज्ञान लिया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358020",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T06:03:15.549507+00:00",
       "kind": "automatic"
     },
     {
@@ -88,7 +88,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357843",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2027-01-01T05:07:26.573879+00:00",
+      "publishedAt": "2027-01-01T06:03:15.549495+00:00",
       "kind": "automatic"
     },
     {
@@ -98,7 +98,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357806",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2027-01-01T05:07:26.573870+00:00",
+      "publishedAt": "2027-01-01T06:03:15.549483+00:00",
       "kind": "automatic"
     },
     {
@@ -108,7 +108,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357847",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2027-01-01T05:07:26.573862+00:00",
+      "publishedAt": "2027-01-01T06:03:15.549472+00:00",
       "kind": "automatic"
     },
     {
@@ -118,7 +118,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357811",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2027-01-01T05:07:26.573852+00:00",
+      "publishedAt": "2027-01-01T06:03:15.549459+00:00",
       "kind": "automatic"
     },
     {
@@ -128,7 +128,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357998",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2027-01-01T05:07:26.573844+00:00",
+      "publishedAt": "2027-01-01T06:03:15.549448+00:00",
       "kind": "automatic"
     },
     {
@@ -138,7 +138,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357862",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2027-01-01T05:07:26.573835+00:00",
+      "publishedAt": "2027-01-01T06:03:15.549436+00:00",
       "kind": "automatic"
     },
     {
@@ -148,7 +148,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357887",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2027-01-01T05:07:26.573825+00:00",
+      "publishedAt": "2027-01-01T06:03:15.549425+00:00",
       "kind": "automatic"
     },
     {
@@ -158,7 +158,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357934",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2027-01-01T05:07:26.573816+00:00",
+      "publishedAt": "2027-01-01T06:03:15.549413+00:00",
       "kind": "automatic"
     },
     {
@@ -168,7 +168,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357893",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2027-01-01T05:07:26.573807+00:00",
+      "publishedAt": "2027-01-01T06:03:15.549400+00:00",
       "kind": "automatic"
     },
     {
@@ -178,7 +178,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357944",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2027-01-01T05:07:26.573796+00:00",
+      "publishedAt": "2027-01-01T06:03:15.549385+00:00",
       "kind": "automatic"
     },
     {
@@ -188,7 +188,7 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357894",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2027-01-01T05:07:26.573783+00:00",
+      "publishedAt": "2027-01-01T06:03:15.549367+00:00",
       "kind": "automatic"
     },
     {
@@ -198,7 +198,17 @@
       "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358015",
       "source": "PIB Hindi",
       "category": "news",
-      "publishedAt": "2027-01-01T05:07:26.573749+00:00",
+      "publishedAt": "2027-01-01T06:03:15.549332+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "38f07c2ff526df9a5335",
+      "title": "वर्षांत समीक्षा 2026",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357999",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T05:07:26.573944+00:00",
       "kind": "automatic"
     },
     {
@@ -2489,16 +2499,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-28T11:55:29.255355+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "afdc291dd330648878eb",
-      "title": "प्रधानमंत्री ने आंध्र प्रदेश के कुर्नूल जिले में हुई दुर्घटना में लोगों की मृत्यु पर शोक व्यक्त किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355802",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-28T11:55:29.255344+00:00",
       "kind": "automatic"
     }
   ],
