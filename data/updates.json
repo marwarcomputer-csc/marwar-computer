@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2027-01-01T06:03:16.896782+00:00",
+  "updatedAt": "2027-01-01T07:21:27.824629+00:00",
   "items": [
+    {
+      "id": "1b65c26b722d94ed1e77",
+      "title": "प्रगति -50 की राष्ट्रीय समीक्षा बैठक",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357837",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T07:21:26.086435+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "7cca32e2fdbfade43a34",
+      "title": "केंद्रीय सूचना और प्रसारण मंत्री श्री अश्विनी वैष्णव ने भारत सरकार के कैलेंडर 2027 का अनावरण किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357830",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T07:21:26.086425+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "3045921eb3c3dc1db68b",
+      "title": "केंद्रीय मंत्री डॉ. जितेंद्र सिंह ने सीएसआईआर के सेवानिवृत्त वैज्ञानिकों के प्रतिनिधिमंडल से भेंट की; उनके सुझावों को संबंधित स्वास्थ्य अधिकारियों के समक्ष रखने का आश्वासन दिया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357825",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T07:21:26.086415+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b837437a4ebc387cc226",
+      "title": "पिछले पांच वित्तीय वर्षों के दौरान वेंचर कैपिटल फंड और अंबेडकर सोशल इनोवेशन एंड इनक्यूबेशन मिशन के तहत 399.18 करोड़ रुपये स्वीकृत",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357834",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T07:21:26.086399+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "6ac7be77d1a9b664b417",
+      "title": "भारतीय विशिष्ट पहचान प्राधिकरण ने आधार मोबाइल ऐप के ज़रिए ईमेल एड्रेस अपडेट करने पर लगने वाले शुल्क की छूट 31 दिसंबर 2027 तक बढ़ाई",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357812",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T07:21:26.086390+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "39a2c5fe3c326f4dc06e",
+      "title": "एनटीएच कोलकाता में घरेलू विद्युत उपकरण परीक्षण सुविधा का उद्घाटन",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358041",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T07:21:26.086380+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "f7d0bf2a76a30bf18704",
+      "title": "एनएचआरसी, भारत ने बठिंडा जेल, पंजाब में 32 किसानों को 11 दिनों तक अदालत में पेश किए बिना निवारक हिरासत में रखे जाने की कथित घटना का स्वतः संज्ञान लिया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358020",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T07:21:26.086371+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "75bd6c9a7812f2152c9e",
+      "title": "हरियाणा एलएसए में अक्टूबर 2026 के दौरान चरखी दादरी और भिवानी सहित आसपास के क्षेत्रों में मोबाइल नेटवर्क की गुणवत्ता का ट्राई ने आकलन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357843",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T07:21:26.086360+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "05cae275004a9be9b3ce",
+      "title": "भारत की राष्ट्रपति भुवनेश्वर, ओड़िशा में 25वीं जनजाति राष्ट्रीय खेलकूद प्रतियोगिता के उद्घाटन समारोह में शामिल हुईं",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357806",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T07:21:26.086341+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b8abde350e778390a636",
+      "title": "केंद्रीय स्वास्थ्य मंत्री श्री जगत प्रकाश नड्डा ने एनडीडीटीसी (एम्स), गाजियाबाद की यात्रा के दौरान वर्ष 2026-29 के मादक द्रव्य नियंत्रण पर दृष्टि पत्र के अंतर्गत प्रगति की समीक्षा की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357847",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T07:21:26.086331+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "66948001f97167210b9d",
+      "title": "भारत की राष्ट्रपति की नव वर्ष की पूर्व संध्या पर शुभकामनाएं",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357811",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T07:21:26.086320+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "81ab5e24d223088dd6dd",
+      "title": "प्रसार भारती के पीबी-शब्द ने भारत की विकास यात्रा को दिखाने के लिए देश भर में फोटोग्राफी कॉन्टेस्ट 'Republic@78' शुरू किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357998",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T07:21:26.086310+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "864af36234577757ad3e",
+      "title": "आईआईएमसी ने शैक्षणिक सत्र 2026-27 के लिए पीएचडी प्रवेश की घोषणा की; आवेदन 1 जनवरी से शुरू होंगे",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357862",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T07:21:26.086299+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "65a47313bd310837240e",
+      "title": "प्रधानमंत्री ने डॉ. भारतीबेन भट्ट के निधन पर शोक व्यक्त किया, समाज में उनके योगदान को याद किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357887",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T07:21:26.086288+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "66e97ec2658f870f5892",
+      "title": "उपराष्ट्रपति ने नववर्ष के संबोधन में 'विकसित भारत @2047' के विजन को साकार करने के लिए सामूहिक प्रयासों का आह्वान किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357934",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T07:21:26.086278+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "10dc7558306f736dd29f",
+      "title": "2026: दिल्ली में कोविड वर्ष 2020 को छोड़कर 2018 के बाद सबसे कम औसत AQI (187) दर्ज; केवल 2 दिन 'गंभीर से अति गंभीर' श्रेणी में रहे",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357893",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T07:21:26.086267+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "ff55e561db904b614bc6",
+      "title": "सीएक्यूएम की 146वीं प्रवर्तन कार्यबल बैठक में एनसीआर में प्रवर्तन कार्रवाइयों और अनुपालन स्थिति की समीक्षा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357944",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T07:21:26.086256+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "e18a763a55c477ef0e06",
+      "title": "राष्ट्रीय प्राणी उद्यान ने वर्ष 2026 में सहयोग के लिए 21 लाख से अधिक आगंतुकों का आभार व्यक्त किया, और अब वर्ष 2027 में सभी के स्वागत के लिए तैयार",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357894",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T07:21:26.086243+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "ee2a60800de8ff65c8a9",
+      "title": "महामहिम राष्ट्रपति बादामपहाड़-पुरी एक्सप्रेस को हरी झंडी दिखाएंगी और पुनर्विकसित बादामपहाड़ तथा राइरंगपुर रेलवे स्टेशनों का उद्घाटन करेंगी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358057",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T07:21:26.086227+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "96b61193983fda8f8de7",
+      "title": "वर्षांत समीक्षा – 2026",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358015",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T07:21:26.086188+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "8378a0d09f879f9fdfb9",
       "title": "नवंबर 2026 (वित्त वर्ष 2026-27) तक भारत सरकार के खातों की मासिक समीक्षा",
@@ -19,186 +219,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2027-01-01T06:03:15.549574+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "1b65c26b722d94ed1e77",
-      "title": "प्रगति -50 की राष्ट्रीय समीक्षा बैठक",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357837",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T06:03:15.549562+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "7cca32e2fdbfade43a34",
-      "title": "केंद्रीय सूचना और प्रसारण मंत्री श्री अश्विनी वैष्णव ने भारत सरकार के कैलेंडर 2027 का अनावरण किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357830",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T06:03:15.549552+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "3045921eb3c3dc1db68b",
-      "title": "केंद्रीय मंत्री डॉ. जितेंद्र सिंह ने सीएसआईआर के सेवानिवृत्त वैज्ञानिकों के प्रतिनिधिमंडल से भेंट की; उनके सुझावों को संबंधित स्वास्थ्य अधिकारियों के समक्ष रखने का आश्वासन दिया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357825",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T06:03:15.549541+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b837437a4ebc387cc226",
-      "title": "पिछले पांच वित्तीय वर्षों के दौरान वेंचर कैपिटल फंड और अंबेडकर सोशल इनोवेशन एंड इनक्यूबेशन मिशन के तहत 399.18 करोड़ रुपये स्वीकृत",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357834",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T06:03:15.549529+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "6ac7be77d1a9b664b417",
-      "title": "भारतीय विशिष्ट पहचान प्राधिकरण ने आधार मोबाइल ऐप के ज़रिए ईमेल एड्रेस अपडेट करने पर लगने वाले शुल्क की छूट 31 दिसंबर 2027 तक बढ़ाई",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357812",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T06:03:15.549518+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "f7d0bf2a76a30bf18704",
-      "title": "एनएचआरसी, भारत ने बठिंडा जेल, पंजाब में 32 किसानों को 11 दिनों तक अदालत में पेश किए बिना निवारक हिरासत में रखे जाने की कथित घटना का स्वतः संज्ञान लिया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358020",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T06:03:15.549507+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "75bd6c9a7812f2152c9e",
-      "title": "हरियाणा एलएसए में अक्टूबर 2026 के दौरान चरखी दादरी और भिवानी सहित आसपास के क्षेत्रों में मोबाइल नेटवर्क की गुणवत्ता का ट्राई ने आकलन किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357843",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T06:03:15.549495+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "05cae275004a9be9b3ce",
-      "title": "भारत की राष्ट्रपति भुवनेश्वर, ओड़िशा में 25वीं जनजाति राष्ट्रीय खेलकूद प्रतियोगिता के उद्घाटन समारोह में शामिल हुईं",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357806",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T06:03:15.549483+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b8abde350e778390a636",
-      "title": "केंद्रीय स्वास्थ्य मंत्री श्री जगत प्रकाश नड्डा ने एनडीडीटीसी (एम्स), गाजियाबाद की यात्रा के दौरान वर्ष 2026-29 के मादक द्रव्य नियंत्रण पर दृष्टि पत्र के अंतर्गत प्रगति की समीक्षा की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357847",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T06:03:15.549472+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "66948001f97167210b9d",
-      "title": "भारत की राष्ट्रपति की नव वर्ष की पूर्व संध्या पर शुभकामनाएं",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357811",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T06:03:15.549459+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "81ab5e24d223088dd6dd",
-      "title": "प्रसार भारती के पीबी-शब्द ने भारत की विकास यात्रा को दिखाने के लिए देश भर में फोटोग्राफी कॉन्टेस्ट 'Republic@78' शुरू किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357998",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T06:03:15.549448+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "864af36234577757ad3e",
-      "title": "आईआईएमसी ने शैक्षणिक सत्र 2026-27 के लिए पीएचडी प्रवेश की घोषणा की; आवेदन 1 जनवरी से शुरू होंगे",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357862",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T06:03:15.549436+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "65a47313bd310837240e",
-      "title": "प्रधानमंत्री ने डॉ. भारतीबेन भट्ट के निधन पर शोक व्यक्त किया, समाज में उनके योगदान को याद किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357887",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T06:03:15.549425+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "66e97ec2658f870f5892",
-      "title": "उपराष्ट्रपति ने नववर्ष के संबोधन में 'विकसित भारत @2047' के विजन को साकार करने के लिए सामूहिक प्रयासों का आह्वान किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357934",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T06:03:15.549413+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "10dc7558306f736dd29f",
-      "title": "2026: दिल्ली में कोविड वर्ष 2020 को छोड़कर 2018 के बाद सबसे कम औसत AQI (187) दर्ज; केवल 2 दिन 'गंभीर से अति गंभीर' श्रेणी में रहे",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357893",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T06:03:15.549400+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ff55e561db904b614bc6",
-      "title": "सीएक्यूएम की 146वीं प्रवर्तन कार्यबल बैठक में एनसीआर में प्रवर्तन कार्रवाइयों और अनुपालन स्थिति की समीक्षा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357944",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T06:03:15.549385+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "e18a763a55c477ef0e06",
-      "title": "राष्ट्रीय प्राणी उद्यान ने वर्ष 2026 में सहयोग के लिए 21 लाख से अधिक आगंतुकों का आभार व्यक्त किया, और अब वर्ष 2027 में सभी के स्वागत के लिए तैयार",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357894",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T06:03:15.549367+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "96b61193983fda8f8de7",
-      "title": "वर्षांत समीक्षा – 2026",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358015",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T06:03:15.549332+00:00",
       "kind": "automatic"
     },
     {
@@ -2479,26 +2499,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-28T11:55:29.255375+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "a09869138ad86059039d",
-      "title": "प्रधानमंत्री ने नई दिल्ली में आयोजित मुख्य सचिवों के छठे राष्ट्रीय सम्मेलन की अध्यक्षता की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355776",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-28T11:55:29.255364+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "e1fce51a439aa95fcb19",
-      "title": "प्रधानमंत्री ने एक संस्कृत सुभाषितम् साझा किया, जिसमें बताया गया है कि शासन और नीति-निर्माण में व्यक्तिगत हितों के बजाय सदैव जनकल्याण को प्राथमिकता दी जानी चाहिए",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355803",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-28T11:55:29.255355+00:00",
       "kind": "automatic"
     }
   ],
