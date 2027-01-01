@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2027-01-01T14:01:42.399759+00:00",
+  "updatedAt": "2027-01-01T14:56:14.590532+00:00",
   "items": [
+    {
+      "id": "c6307a7472e24f682fb4",
+      "title": "केन्द्रीय गृह मंत्री श्री अमित शाह ने आज नई दिल्ली में गृह मंत्रालय की विभिन्न योजनाओं, परियोजनाओं, नागरिक-केंद्रित पहलों (Citizen-Centric Initiatives) तथा सेवा वितरण (Service Deliveries) की रियल टाइम मॉनिटरिंग के लिए विकसित किए गए MHA Dash",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358138",
+      "source": "PIB Hindi",
+      "category": "schemes",
+      "publishedAt": "2027-01-01T14:56:12.771631+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "273f0457c6bc1d2944a9",
+      "title": "राष्ट्रीय उपभोक्ता हेल्पलाइन के जरिए शिकायतों की निगरानी और विश्लेषण को बेहतर बनाने के लिए 'सजग डैशबोर्ड' की शुरुआत",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358182",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T14:56:12.771620+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "3f940abecd656b274ae9",
+      "title": "गुणवत्ता और वित्तीय व्यवहार्यता सुनिश्चित करने के लिए एनएचएआई ने बार–बिलाड़ा–जोधपुर राजमार्ग रखरखाव अनुबंध की असामान्य रूप से कम बोली खारिज की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358211",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T14:56:12.771611+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "fbb9194ee47e1a036d36",
+      "title": "सरकार ने कपास के आयात पर सीमा शुल्क में छूट 30 जून 2027 तक बढ़ाई",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358184",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T14:56:12.771602+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "ec9de749d6ff5a232b68",
+      "title": "केंद्रीय राज्य मंत्री श्रीमती रक्षा खडसे ने RGNIYD में समीक्षा बैठक की अध्यक्षता की; युवा नेतृत्व, अनुसंधान और जमीनी स्तर पर क्षमता निर्माण को मजबूत करने का आह्वान किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358247",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T14:56:12.771594+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "cf065cd2332e176864bb",
+      "title": "भारत मौसम विज्ञान विभाग (आईएमडी) के अराजपत्रित कर्मचारी संघ के एक प्रतिनिधिमंडल के सदस्यों ने केन्द्रीय मंत्री डॉ. जितेंद्र सिंह से मुलाकात की; उन्होंने प्रधानमंत्री श्री नरेन्द्र मोदी के नेतृत्व में आईएमडी द्वारा दी जाने वाली सेवाओं के तेज",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358307",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T14:56:12.771569+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "2ab8e7046b610c70281a",
+      "title": "डिजिटल क्षेत्र में नागरिकों को अपना पक्ष रखने का अवसर होना चाहिए: श्री अश्विनी वैष्णव ने मजबूत कानूनी ढाँचे की आवश्यकता पर दिया जोर",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358342",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T14:56:12.771517+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "8c15384ed2ddf9118b2c",
+      "title": "केंद्रीय मंत्री अश्विनी वैष्णव ने बच्चों के डिजिटल अनुभव को आकार देने में विशेषज्ञ मार्गदर्शन की आवश्यकता पर बल दिया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358279",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T14:56:12.771508+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "aef04b5f5de848f43acb",
+      "title": "केंद्रीय मंत्री अश्विनी वैष्णव ने डिजिटल इकोसिस्टम में भरोसा बहाल करने की आवश्यकता पर बल दिया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358292",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T14:56:12.771499+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "533226cfb76ec35164c4",
+      "title": "प्रधानमंत्री ने वर्ष 2027 में सुख और कल्याण की कामना व्यक्त करने वाला संस्कृत सुभाषित साझा किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358276",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T14:56:12.771491+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "15d4a4c021a398c6f513",
+      "title": "प्रधानमंत्री ने अभिनेता अनुपम खेर की माता जी को हार्दिक शुभकामनाएँ दीं और उनका आशीर्वाद प्राप्त होने पर आभार व्यक्त किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358284",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T14:56:12.771483+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "ec584d605d00617a830a",
+      "title": "उपराष्ट्रपति श्री सी.पी.राधाकृष्णन 2 जनवरी, 2027 को मध्य प्रदेश जाएंगे",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358275",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T14:56:12.771474+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "1c6fa8572238a7579efa",
+      "title": "दिसंबर 2026 में कोयला प्रेषण में 16.46 प्रतिशत की उल्लेखनीय वृद्धि दर्ज, 104.95 मिलियन टन तक पहुंचा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358306",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T14:56:12.771466+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "73416ca5866c2445cbcb",
+      "title": "अध्यक्ष न्यायमूर्ति सतीश चंद्र शर्मा (सेवानिवृत्त) ने लोकसभा अध्यक्षों तथा राज्यों और केंद्रशासित प्रदेशों की विधानसभाओं के अध्यक्षों को सहयोगी सदस्यों के नामांकन के लिए पत्र लिखा",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358315",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T14:56:12.771457+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "f2172b562b1af024bc34",
+      "title": "कुनो राष्ट्रीय उद्यान में नव वर्ष के पहले दिन पांच चीता शावकों का जन्म; भारत में चीतों की संख्या बढ़कर 68 हुई",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358309",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T14:56:12.771448+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "e1e8e6dc2dba0d90fda6",
+      "title": "केन्द्रीय मंत्री डॉ. वीरेंद्र कुमार ने पंजाब के लुधियाना में आयोजित ‘सफाई मित्र सुरक्षा एवं सम्मान कार्यक्रम’ में सफाई मित्रों की सुरक्षा, गरिमा और सशक्तिकरण पर जोर दिया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358338",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T14:56:12.771438+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "a181ba5f4778f1e638cb",
+      "title": "ज़िम्मेदार ड्राइविंग को पुरस्कृत करने और सड़क सुरक्षा को मज़बूत करने के लिए थर्ड-पार्टी मोटर बीमा में प्रस्तावित संशोधन",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358341",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T14:56:12.771428+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "350afe5b4496e3f66fec",
+      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने बांग्लादेश के प्रधानमंत्री तारिक रहमान को नव वर्ष की शुभकामनाओं के लिए धन्यवाद दिया और द्विपक्षीय संबंधों को मजबूत करने की प्रतिबद्धता दोहराई",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358323",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T14:56:12.771416+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "c2b0cc9b465fe8c3ec24",
+      "title": "पिछले पांच वित्तीय वर्षों के दौरान एनएसएफडीसी के माध्यम से केरल में 428 अनुसूचित जाति के युवा कौशल विकास प्रशिक्षण कार्यक्रमों में नामांकित हुए",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358334",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T14:56:12.771402+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "2f99813b2e5e0f61fe6d",
+      "title": "आईईपीएफए ने लाभांश भुगतान के लंबित मामलों का निपटारा किया; दो महीने में 188 करोड़ रुपये का वितरण",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358344",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-01T14:56:12.771369+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "de7f965e482a48e0ab8a",
       "title": "मोढेरा सूर्य मंदिर के एक हजार वर्ष पर आस्था और स्वाभिमान का उत्सव बना ‘स्वाभिमान सूर्योत्सव’",
@@ -49,156 +249,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2027-01-01T14:01:40.823759+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "c6307a7472e24f682fb4",
-      "title": "केन्द्रीय गृह मंत्री श्री अमित शाह ने आज नई दिल्ली में गृह मंत्रालय की विभिन्न योजनाओं, परियोजनाओं, नागरिक-केंद्रित पहलों (Citizen-Centric Initiatives) तथा सेवा वितरण (Service Deliveries) की रियल टाइम मॉनिटरिंग के लिए विकसित किए गए MHA Dash",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358138",
-      "source": "PIB Hindi",
-      "category": "schemes",
-      "publishedAt": "2027-01-01T14:01:40.823747+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "273f0457c6bc1d2944a9",
-      "title": "राष्ट्रीय उपभोक्ता हेल्पलाइन के जरिए शिकायतों की निगरानी और विश्लेषण को बेहतर बनाने के लिए 'सजग डैशबोर्ड' की शुरुआत",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358182",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T14:01:40.823733+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "3f940abecd656b274ae9",
-      "title": "गुणवत्ता और वित्तीय व्यवहार्यता सुनिश्चित करने के लिए एनएचएआई ने बार–बिलाड़ा–जोधपुर राजमार्ग रखरखाव अनुबंध की असामान्य रूप से कम बोली खारिज की",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358211",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T14:01:40.823721+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "fbb9194ee47e1a036d36",
-      "title": "सरकार ने कपास के आयात पर सीमा शुल्क में छूट 30 जून 2027 तक बढ़ाई",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358184",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T14:01:40.823709+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ec9de749d6ff5a232b68",
-      "title": "केंद्रीय राज्य मंत्री श्रीमती रक्षा खडसे ने RGNIYD में समीक्षा बैठक की अध्यक्षता की; युवा नेतृत्व, अनुसंधान और जमीनी स्तर पर क्षमता निर्माण को मजबूत करने का आह्वान किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358247",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T14:01:40.823696+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "cf065cd2332e176864bb",
-      "title": "भारत मौसम विज्ञान विभाग (आईएमडी) के अराजपत्रित कर्मचारी संघ के एक प्रतिनिधिमंडल के सदस्यों ने केन्द्रीय मंत्री डॉ. जितेंद्र सिंह से मुलाकात की; उन्होंने प्रधानमंत्री श्री नरेन्द्र मोदी के नेतृत्व में आईएमडी द्वारा दी जाने वाली सेवाओं के तेज",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358307",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T14:01:40.823675+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "8c15384ed2ddf9118b2c",
-      "title": "केंद्रीय मंत्री अश्विनी वैष्णव ने बच्चों के डिजिटल अनुभव को आकार देने में विशेषज्ञ मार्गदर्शन की आवश्यकता पर बल दिया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358279",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T14:01:40.823619+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "aef04b5f5de848f43acb",
-      "title": "केंद्रीय मंत्री अश्विनी वैष्णव ने डिजिटल इकोसिस्टम में भरोसा बहाल करने की आवश्यकता पर बल दिया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358292",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T14:01:40.823607+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "533226cfb76ec35164c4",
-      "title": "प्रधानमंत्री ने वर्ष 2027 में सुख और कल्याण की कामना व्यक्त करने वाला संस्कृत सुभाषित साझा किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358276",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T14:01:40.823594+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "15d4a4c021a398c6f513",
-      "title": "प्रधानमंत्री ने अभिनेता अनुपम खेर की माता जी को हार्दिक शुभकामनाएँ दीं और उनका आशीर्वाद प्राप्त होने पर आभार व्यक्त किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358284",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T14:01:40.823582+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ec584d605d00617a830a",
-      "title": "उपराष्ट्रपति श्री सी.पी.राधाकृष्णन 2 जनवरी, 2027 को मध्य प्रदेश जाएंगे",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358275",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T14:01:40.823569+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "1c6fa8572238a7579efa",
-      "title": "दिसंबर 2026 में कोयला प्रेषण में 16.46 प्रतिशत की उल्लेखनीय वृद्धि दर्ज, 104.95 मिलियन टन तक पहुंचा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358306",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T14:01:40.823555+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "73416ca5866c2445cbcb",
-      "title": "अध्यक्ष न्यायमूर्ति सतीश चंद्र शर्मा (सेवानिवृत्त) ने लोकसभा अध्यक्षों तथा राज्यों और केंद्रशासित प्रदेशों की विधानसभाओं के अध्यक्षों को सहयोगी सदस्यों के नामांकन के लिए पत्र लिखा",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358315",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T14:01:40.823539+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "f2172b562b1af024bc34",
-      "title": "कुनो राष्ट्रीय उद्यान में नव वर्ष के पहले दिन पांच चीता शावकों का जन्म; भारत में चीतों की संख्या बढ़कर 68 हुई",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358309",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T14:01:40.823520+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "350afe5b4496e3f66fec",
-      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने बांग्लादेश के प्रधानमंत्री तारिक रहमान को नव वर्ष की शुभकामनाओं के लिए धन्यवाद दिया और द्विपक्षीय संबंधों को मजबूत करने की प्रतिबद्धता दोहराई",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358323",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-01T14:01:40.823481+00:00",
       "kind": "automatic"
     },
     {
@@ -2449,56 +2499,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-29T05:57:11.153281+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b231a6a5cba30f3b5975",
-      "title": "आर्थिक अनिश्चितता से बेहतर स्वास्थ्य तक",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356104",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T05:57:11.153274+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "a49666fe36ee747b6b81",
-      "title": "तंबाकू बोर्ड (संशोधन) विधेयक, 2026 लोकसभा में पेश तंबाकू बोर्ड में किसानों का प्रतिनिधित्व छह से बढ़ाकर आठ करने का प्रस्ताव",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356212",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T05:57:11.153267+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "336c32f7113ad72c7381",
-      "title": "संसदीय प्रश्न: तंबाकू-मुक्त शिक्षण संस्थान",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356092",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T01:57:53.583924+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "51e626bbc0496cd37199",
-      "title": "संसद प्रश्न: उच्च शिक्षा में सरकारी स्कूलों के विद्यार्थियों के लिए प्राथमिकता के अवसर",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356074",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T01:57:53.583913+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "4f25ea4b3ff9656e15fe",
-      "title": "पेट्रोलियम एवं प्राकृतिक गैस मंत्रालय",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356001",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T01:57:53.583901+00:00",
       "kind": "automatic"
     }
   ],
