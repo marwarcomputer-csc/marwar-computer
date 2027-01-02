@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2027-01-02T10:44:05.061978+00:00",
+  "updatedAt": "2027-01-02T11:41:12.302652+00:00",
   "items": [
+    {
+      "id": "1ce074c9c660b6be9dc3",
+      "title": "केंद्रीय मंत्री डॉ. वीरेंद्र कुमार ने लुधियाना में 'सामाजिक अधिकारिता शिविर' का उद्घाटन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358416",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-02T11:41:10.692822+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b313471ea2692acf5a16",
+      "title": "गुरेज़ और कारगिल सेक्टरों में भारतीय वायु सेना के मानवीय सहायता एवं आपदा राहत अभियान लगातार जारी",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358411",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-02T11:41:10.692814+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "d98eb5267818106c5978",
+      "title": "भारत अंतरराष्ट्रीय विज्ञान महोत्सव 2026 के लिए डीएई के कर्टेन रेज़र में राष्ट्र निर्माण में परमाणु ऊर्जा के योगदान को रेखांकित किया गया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358414",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-02T11:41:10.692805+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "b9eb8ea228cc74547110",
+      "title": "भारत की राष्ट्रपति नव वर्ष के अवसर पर राइरंगपुर, ओड़िशा में विभिन्न कार्यक्रमों में शामिल हुईं",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358387",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-02T11:41:10.692797+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "2b51e5c6e8fe46966309",
+      "title": "प्रधानमंत्री ने गुजरात के प्रख्यात उद्योगपति श्री अनिलभाई बकेरी के निधन पर शोक व्यक्त किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358412",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-02T11:41:10.692788+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "e047c9e2c80a75d84324",
+      "title": "प्रधानमंत्री ने मन्नथु पद्मनाभन जी की जयंती पर उनका स्मरण किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358409",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-02T11:41:10.692780+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "a30f8bd7f2bd117d4cfc",
+      "title": "विश्व गिरमिटिया गेम्स 2027",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358415",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-02T11:41:10.692772+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "5ab2f9992d5d023b1753",
+      "title": "असामान्य ऑनलाइन गतिविधियों की पहचान करने और साइबर धोखाधड़ी रोकने में तकनीक सहायक हो सकती है: श्री अश्विनी वैष्णव",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358474",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-02T11:41:10.692765+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "0689aecb304f2a3ef48e",
+      "title": "सुरक्षित डिजिटल इकोसिस्टम के लिए संसाधन जुटाने के लिए ऑनलाइन सुरक्षा कोष का प्रस्ताव: श्री अश्विनी वैष्णव",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358457",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-02T11:41:10.692757+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "289e13740b42b2cf9cfb",
+      "title": "डिजिटल जीवन हमारी दिनचर्या का अभिन्न हिस्सा बन चुका है, जिससे ऑनलाइन नुकसान और जोखिमों की आशंका बढ़ गई है: श्री अश्विनी वैष्णव",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358454",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-02T11:41:10.692749+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "32d7d950daaadfddda1c",
+      "title": "राष्ट्रीय शक्ति का नया आधार",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358422",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-02T11:41:10.692740+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "4a964ec95f5c610452af",
+      "title": "डीआरडीओ ने मनाया अपना 69वां स्थापना दिवस",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358489",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-02T11:41:10.692733+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "c5b91aecbb20edb2c5e7",
+      "title": "प्रधानमंत्री ने पश्चिम एशिया में हाल के घटनाक्रमों पर गहरी चिंता व्‍यक्‍त की; संयम, संवाद और कूटनीति का मार्ग अपनाने का आग्रह किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358458",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-02T11:41:10.692725+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "409ba202c49a9ba3e203",
+      "title": "वीडियो कॉन्फ्रेंसिंग के जरिए 21वें रोजगार मेले में नियुक्ति पत्र वितरण के दौरान प्रधानमंत्री के संबोधन का मूल पाठ",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358443",
+      "source": "PIB Hindi",
+      "category": "jobs",
+      "publishedAt": "2027-01-02T11:41:10.692715+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "573b14372d80905382db",
+      "title": "बीआईएस ने स्कूल जूतों के लिए जारी किया पहला भारतीय मानक, बच्चों के फुटवियर की गुणवत्ता और सुरक्षा के तय किए मानक",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358509",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-02T11:41:10.692709+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "91cee0f6859498cce1f2",
+      "title": "प्रधानमंत्री ने 21वें रोजगार मेले में नए नियुक्त युवाओं को 71,000 से अधिक नियुक्ति पत्र सौंपे",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358521",
+      "source": "PIB Hindi",
+      "category": "jobs",
+      "publishedAt": "2027-01-02T11:41:10.692699+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "735618d85452c50e03e9",
+      "title": "प्रधानमंत्री ने पश्चिम एशिया में हाल के घटनाक्रमों का आकलन करने और नए सिरे से शुरू हुई शत्रुता के मद्देनजर भारत की तैयारियों की समीक्षा करने के लिए सीसीएस बैठक की अध्यक्षता की",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358527",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-02T11:41:10.692691+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "c59aec6ed65c3d38359a",
+      "title": "केन्द्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज नई दिल्ली में भारत वंदना पार्क का उद्घाटन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358502",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-02T11:41:10.692679+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "d550e5ac6bd5550bb990",
+      "title": "वार्षिक विवरणियों की जांच के आधार पर केंद्रीय सहकारी समिति पंजीयक (CRCS) की कार्रवाई, दो बहुराज्यीय सहकारी संस्थाओं के छह निदेशकों के पद रिक्त माने गए",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358512",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-02T11:41:10.692666+00:00",
+      "kind": "automatic"
+    },
+    {
+      "id": "8a3d46946d57512f2478",
+      "title": "केन्द्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने सरदार तेजा सिंह समुंद्री जी के जीवन पर लिखित पुस्तक ‘सरदार तेजासिंह समुंद्री जीवन और विरासत’ का विमोचन किया",
+      "summary": "",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358522",
+      "source": "PIB Hindi",
+      "category": "news",
+      "publishedAt": "2027-01-02T11:41:10.692636+00:00",
+      "kind": "automatic"
+    },
     {
       "id": "a181ba5f4778f1e638cb",
       "title": "ज़िम्मेदार ड्राइविंग को पुरस्कृत करने और सड़क सुरक्षा को मज़बूत करने के लिए थर्ड-पार्टी मोटर बीमा में प्रस्तावित संशोधन",
@@ -59,146 +259,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2027-01-02T10:44:03.508073+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "1ce074c9c660b6be9dc3",
-      "title": "केंद्रीय मंत्री डॉ. वीरेंद्र कुमार ने लुधियाना में 'सामाजिक अधिकारिता शिविर' का उद्घाटन किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358416",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-02T10:44:03.508063+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b313471ea2692acf5a16",
-      "title": "गुरेज़ और कारगिल सेक्टरों में भारतीय वायु सेना के मानवीय सहायता एवं आपदा राहत अभियान लगातार जारी",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358411",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-02T10:44:03.508052+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "d98eb5267818106c5978",
-      "title": "भारत अंतरराष्ट्रीय विज्ञान महोत्सव 2026 के लिए डीएई के कर्टेन रेज़र में राष्ट्र निर्माण में परमाणु ऊर्जा के योगदान को रेखांकित किया गया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358414",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-02T10:44:03.508041+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b9eb8ea228cc74547110",
-      "title": "भारत की राष्ट्रपति नव वर्ष के अवसर पर राइरंगपुर, ओड़िशा में विभिन्न कार्यक्रमों में शामिल हुईं",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358387",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-02T10:44:03.508029+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "2b51e5c6e8fe46966309",
-      "title": "प्रधानमंत्री ने गुजरात के प्रख्यात उद्योगपति श्री अनिलभाई बकेरी के निधन पर शोक व्यक्त किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358412",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-02T10:44:03.508018+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "e047c9e2c80a75d84324",
-      "title": "प्रधानमंत्री ने मन्नथु पद्मनाभन जी की जयंती पर उनका स्मरण किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358409",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-02T10:44:03.508007+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "a30f8bd7f2bd117d4cfc",
-      "title": "विश्व गिरमिटिया गेम्स 2027",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358415",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-02T10:44:03.507996+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "5ab2f9992d5d023b1753",
-      "title": "असामान्य ऑनलाइन गतिविधियों की पहचान करने और साइबर धोखाधड़ी रोकने में तकनीक सहायक हो सकती है: श्री अश्विनी वैष्णव",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358474",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-02T10:44:03.507986+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "0689aecb304f2a3ef48e",
-      "title": "सुरक्षित डिजिटल इकोसिस्टम के लिए संसाधन जुटाने के लिए ऑनलाइन सुरक्षा कोष का प्रस्ताव: श्री अश्विनी वैष्णव",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358457",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-02T10:44:03.507975+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "289e13740b42b2cf9cfb",
-      "title": "डिजिटल जीवन हमारी दिनचर्या का अभिन्न हिस्सा बन चुका है, जिससे ऑनलाइन नुकसान और जोखिमों की आशंका बढ़ गई है: श्री अश्विनी वैष्णव",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358454",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-02T10:44:03.507951+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "32d7d950daaadfddda1c",
-      "title": "राष्ट्रीय शक्ति का नया आधार",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358422",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-02T10:44:03.507939+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "4a964ec95f5c610452af",
-      "title": "डीआरडीओ ने मनाया अपना 69वां स्थापना दिवस",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358489",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-02T10:44:03.507926+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "c5b91aecbb20edb2c5e7",
-      "title": "प्रधानमंत्री ने पश्चिम एशिया में हाल के घटनाक्रमों पर गहरी चिंता व्‍यक्‍त की; संयम, संवाद और कूटनीति का मार्ग अपनाने का आग्रह किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358458",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2027-01-02T10:44:03.507910+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "409ba202c49a9ba3e203",
-      "title": "वीडियो कॉन्फ्रेंसिंग के जरिए 21वें रोजगार मेले में नियुक्ति पत्र वितरण के दौरान प्रधानमंत्री के संबोधन का मूल पाठ",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358443",
-      "source": "PIB Hindi",
-      "category": "jobs",
-      "publishedAt": "2027-01-02T10:44:03.507866+00:00",
       "kind": "automatic"
     },
     {
@@ -2439,66 +2499,6 @@
       "source": "PIB Hindi",
       "category": "news",
       "publishedAt": "2026-12-29T10:58:37.670407+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "f0f01c3282267af322dc",
-      "title": "ऑनलाइन प्लेटफॉर्म के दायित्व समाज पर उनके प्रभाव के अनुरूप होने चाहिए : श्री अश्विनी वैष्णव",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356382",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T10:58:37.670395+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "02fef70ff353c494e686",
-      "title": "प्रधानमंत्री ने संस्कृत सुभाषितम् साझा किया जिसमें सत्य को सबसे बड़ी शक्ति और समाज का आधार बताया गया है",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356365",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T10:58:37.670384+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b685c70e52d9866b4478",
-      "title": "उच्च न्यायालयों में अधिवक्ताओं/न्यायिक अधिकारियों की न्यायाधीशों/अपर न्यायाधीशों के रूप में नियुक्ति",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356150",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T09:59:03.042118+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "ac499be58c39fed51e43",
-      "title": "वाइस एडमिरल राहुल विलास गोखले ने कार्मिक सेवाओं के नियंत्रक के रूप में कार्यभार ग्रहण किया",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356192",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T09:59:03.042110+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "816069d6536db106b010",
-      "title": "सरकार ने धोखाधड़ी वाले डिजिटल लेंडिंग ऐप्स पर लगाम लगाने और कर्ज लेने वालों को शोषण से बचाने के लिए बड़े कदम अपनाए",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356315",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T09:59:03.042103+00:00",
-      "kind": "automatic"
-    },
-    {
-      "id": "b3766ff1b554bf51c7cc",
-      "title": "27 दिसंबर 2026 को ताप ऊर्जा संयंत्रों में कोयले की रिकॉर्ड प्राप्ति",
-      "summary": "",
-      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356310",
-      "source": "PIB Hindi",
-      "category": "news",
-      "publishedAt": "2026-12-29T09:59:03.042095+00:00",
       "kind": "automatic"
     }
   ],
